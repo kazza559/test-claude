@@ -1,6 +1,154 @@
 # Perp DEX: pattern TGE từ dữ liệu lịch sử và định giá Extended, Variational, nhóm new-gen
 
-*Số liệu chốt ngày 18/11/2026 (UTC). Nguồn chính: Polymarket (gamma API + lịch sử giá CLOB), CoinGecko, DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 17/11/2026) và tin tức của từng dự án (xem mục Nguồn). Các con số có ghi "ước tính" là suy luận của mình, không phải số công bố. Không phải lời khuyên đầu tư.*
+*Phân tích gốc chốt số liệu ngày 18/11/2026; phần “Cập nhật 24/11/2026” ngay dưới đây bổ sung dữ liệu đến 24/11/2026 (UTC). Số liệu gốc chốt ngày 18/11/2026 (UTC). Nguồn chính: Polymarket (gamma API + lịch sử giá CLOB), CoinGecko, DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 17/11/2026) và tin tức của từng dự án (xem mục Nguồn). Các con số có ghi "ước tính" là suy luận của mình, không phải số công bố. Không phải lời khuyên đầu tư.*
+
+---
+
+## Cập nhật 24/11/2026
+
+Sáu ngày sau bản gốc có bốn thay đổi lớn: Variational được định giá $1.5B ở vòng Series B, Extended chốt TGE ngày 30/11, thị trường chìm trong Extreme Fear, và Polymarket định giá lại cả hai dự án. Bản HTML có đầy đủ biểu đồ cho phần này.
+
+### Điểm tin chính
+
+- **18/11 · Variational gọi Series B $110M ở định giá $1.5B.**
+  - Bain Capital Crypto dẫn; Dragonfly, HSG, Peak XV, 50T Funds tham gia. Tiền dùng để nâng trần OI trên Omni và thêm hàng trăm thị trường TradFi.
+  - Công ty tự công bố: hơn $475B volume tích lũy, OI hơn $1.3B, hơn 100k tài khoản, hơn 550 thị trường, hơn $80B volume swap. Bloomberg đưa doanh thu ròng năm hóa khoảng $75M (theo AirdropAlert).
+  - Chưa công bố pre hay post-money, có token warrant hay không (vòng của Lighter năm 2025 có).
+  - Polymarket: median FDV D1 từ khoảng $938M (18/11) lên khoảng $1.35B (19/11), nay khoảng $1.24B.
+- **~21/11 · Extended chốt TGE ngày 30/11/2026.**
+  - Giờ và sàn chưa công bố. Ký điều khoản trước TGE để vào đợt chuyển đầu; ký sau thì nhận cuốn chiếu. Hạn cuối 31/12; phần không ký về Ecosystem Fund.
+  - Vì MiCA, user EU không giao dịch spot XTEN trên Extended lúc ra mắt. Staking mở cùng token.
+  - Polymarket: P(TGE trước 31/12) từ 93% lên 99%.
+- **Thị trường:** tháng 11 tệ nhất của BTC kể từ 2018. BTC giảm khoảng 29% trong 7 tuần, ETF BTC rút ròng khoảng $4.14B trong tháng, lo Fed tăng lãi suất tháng 12, Nasdaq −10% tuần trước. Fear & Greed ở 10–12 suốt từ 15/11 (24/11: 11).
+- **16/11 · Backpack** nhận chấp thuận CFTC cho DCM và DCO; chưa có ngày mở perps cho user Mỹ. BP vẫn −9.9% trong 7 ngày.
+- **27–30/12 · LIT hết cliff:** khoảng 500M LIT vest 3 năm (khoảng 13.5M/tháng); buyback chỉ hấp thụ khoảng 10%. LIT −17.4% trong 7 ngày.
+- **New-gen:**
+  - Bulk mainnet invite-only từ 5/9; AURA nay đến từ volume, giữ BulkSOL và referral.
+  - TxFlow phát 1.25M points/epoch cho khoảng 6.1k tài khoản (ngân sách S1 khoảng 36.6M).
+  - RISEx phát 200k/tuần cho khoảng 6.2k tài khoản; sự cố XLP vault mất 673k USDC (8/2026), đã bù bằng phí tháng 7.
+  - Arcus ra mắt pToken (vị thế perp token hóa); điều khoản points không đảm bảo có TGE.
+
+### Sentiment (24/11)
+
+| Chỉ số | Giá trị |
+|---|---|
+| Fear & Greed | 11 (Extreme Fear) |
+| BTC | $60,773 (−5.5% 7 ngày, −24.5% 30 ngày) |
+| ETH / SOL | $1,697 (−27.7% 30 ngày) / $71.6 (−29.9%) |
+| BTC dominance | 58.0%; tổng vốn hóa $2.11T |
+| OI perp on-chain (Castle Labs, 23/11) | $9.85B, −27% trong 30 ngày |
+| HYPE | $63.2 (−17% 30 ngày) |
+| Funding trên Hyperliquid (năm hóa) | BTC khoảng +5%, ETH khoảng −21% |
+| Token perp, 30 ngày | LIT −25.7%, ASTER −29.1%, GRVT −39.3%, AVNT −48.2%, EDGE −21%, BP −6% |
+
+### Polymarket: 18/11 so với 24/11
+
+| Kèo | 18/11 | 24/11 |
+|---|---|---|
+| Variational: median FDV D1 | $938M | $1.24B |
+| Variational: P(> $1B) | 45% | 66% |
+| Variational: P(TGE trước 31/12) | 60% | 70.6% (trước 30/11: 1.6%) |
+| Extended: median FDV D1 | $169M | $165M |
+| Extended: P(> $300M) | 17% | 12.5% |
+| Extended: P(TGE trước 31/12) | 94.7% | 99% |
+| RISE token trước 30/6/2027 | 34% | 22.5% |
+| BULK token trước 30/6/2027 | 29.5% | 16.5% |
+| HYPE chạm $50 trong 2026 | khoảng 23.5% | 32.5% |
+
+Đọc sổ lệnh:
+- Variational có tường mua khoảng $20.8k ở >$800M và tường bán khoảng $40k ở >$1B (trong ±5¢).
+- P(FDV D1 của VAR vượt $1.5B, giá vòng B) chỉ khoảng 36%.
+- Sổ lệnh Extended rất mỏng; kèo sàn niêm yết (Kraken 76%) có bid/ask 0.47/0.75 nên không đáng tin.
+- OI $1.3B mà Variational công bố nhiều khả năng tính cả phía OLP; DefiLlama và Castle Labs chỉ ghi khoảng $645–653M.
+
+### Pre-market và OTC
+
+- **XTEN trên Hyperliquid:** niêm yết 27/10 quanh $0.26, đóng cửa cao nhất $0.289 (30/10), thấp nhất $0.150. Ngày 24/11 là $0.189 (FDV ≈ $189M). OI khoảng $1.7M, funding khoảng +9.9%/năm. Polymarket thấp hơn pre-market khoảng 10–15% từ giữa tháng 11.
+- **VAR:** không có pre-market trên Hyperliquid. OTC points khoảng $40–48 (≈ FDV $1.33–1.62B), cao hơn mức Polymarket ngụ ý (khoảng $37/point) khoảng 7–30%. OTC thường cao hơn giá trị thực ở TGE.
+
+### Góc nhìn trên X và research
+
+- **Variational:**
+  - Tom Wan (Entropy Advisors): $1.15–1.85B so với Lighter.
+  - @0xBaseee: $20–60/point.
+  - Defi_Maestro: $1–2B.
+  - me_cool_off: trên $1B.
+  - AirdropAlert: base $40–50/point.
+  - BeInCrypto: TGE là phép thử định giá private.
+  - CryptoSlate phản biện: OLP là đối ứng duy nhất, có thể đóng vị thế cưỡng bức ở giá settlement, rủi ro không được trả lãi nếu OLP mất khả năng thanh toán, OI tính cả phía OLP.
+- **Extended:**
+  - Phân bổ chính thức: 30% cộng đồng, 25.14% founders & team, 24.86% nhà đầu tư, 20% hệ sinh thái.
+  - Một số holder kỳ vọng “không bán dưới $1B FDV”, cách rất xa pre-market.
+- **New-gen:**
+  - airdrops.io xếp Ondo Perps và Variational hạng S.
+  - perpfinder nghi volume RISEx bị thổi phồng bởi cuộc thi.
+  - CorgiI tính lại tổng points TxFlow S1 thấp hơn 40M.
+  - Castle Labs có làm việc với Variational và Ondo.
+
+### Định giá đã điều chỉnh
+
+| Dự án · kịch bản | Trước (18/11) | Nay (24/11) | Mỗi point (nay) |
+|---|---|---|---|
+| Variational · bear | $350–550M | $450–700M | khoảng $13–21 |
+| **Variational · base** | $600M–1.0B | **$800M–1.3B** (tâm khoảng $1.05B) | **khoảng $24–39** (khoảng $31 ở tâm) |
+| Variational · bull | $1.2–1.8B | $1.5–2.2B | khoảng $44–65 |
+| Extended · bear | $70–120M | $90–130M | khoảng $0.39–0.56 |
+| **Extended · base** | $130–220M | **$140–200M** (tâm khoảng $170M) | **khoảng $0.60–0.86** |
+| Extended · bull | $250–350M | $230–300M | khoảng $0.99–1.29 |
+
+VAR tính với khoảng 10.8M points lúc TGE, XTEN với khoảng 70M points.
+
+**Lý do nâng Variational:**
+- Neo vòng $1.5B nhân 0.6–1.0 vì thị trường đang Extreme Fear.
+- Polymarket $1.24B nhân 0.85–0.95.
+- OTC $40–48/point.
+- Doanh thu ròng khoảng $75M/năm nhân 12–18 lần.
+- Lực kéo xuống: OI phía trader chỉ khoảng $650M.
+
+**Lý do thu hẹp Extended:**
+- Pre-market $189M nhân 0.9.
+- Polymarket $165M, nhưng sổ lệnh mỏng.
+- User EU không mua spot được trên Extended; chưa có sàn lớn.
+- OI −22% trong 7 ngày.
+
+**Điểm scorecard mới:** Variational 3.85 (từ 3.70, nhờ vòng B), RISEx 2.75 (từ 2.85, vì sự cố XLP); các dự án khác giữ nguyên.
+
+### Lịch sự kiện
+
+- 30/11: Extended TGE.
+- 6/12: HYPE mở khóa team hằng tháng (khoảng 9.9M).
+- Tháng 12: FOMC; Variational TGE (Polymarket 70.6% trước 31/12).
+- 27–30/12: LIT hết cliff.
+- 31/12: hạn cuối ký điều khoản XTEN.
+- Q1/2027: TxFlow S1 kết thúc muộn nhất.
+- Q2/2027: RISEx S1 kết thúc muộn nhất.
+
+### Hành động cập nhật
+
+1. **Extended:** ký trước 30/11; chốt kế hoạch bán 24–48h đầu. Hedge bằng short pre-market quanh $0.19 (OI mỏng, dễ squeeze) hoặc NO cho “>$150M” (khoảng 44¢).
+2. **Variational:** chỉ farm tiếp khi chi phí mỗi point dưới khoảng $25–30. OTC $40–48 đang cao hơn mức Polymarket ngụ ý; hoặc hedge bằng NO cho “>$1B” (khoảng 34¢).
+3. Giảm rủi ro quanh 6/12, FOMC tháng 12 và 27–30/12.
+4. **New-gen:** OI đang giảm 10–22%/tuần; ít cạnh tranh hơn nhưng TGE nhiều khả năng sang 2027.
+
+### Nguồn cho phần cập nhật
+
+- [DeFiPrime: Variational raises $110M](https://defiprime.com/variational-series-b-omni-swaps)
+- [CryptoSlate: Variational's $1.5B business has a catch](https://cryptoslate.com/variationals-1-5-billion-trading-business-has-a-catch-even-profitable-traders-cannot-escape/)
+- [AirdropAlert: Variational points after the raise](https://airdropalert.com/blogs/variational-points/)
+- [BeInCrypto: Variational airdrop point worth](https://beincrypto.com/variational-airdrop-point-worth-after-raise/)
+- [Tom Wan trên X](https://x.com/tomwanhh/status/2008846925953397205)
+- [CoinGabbar: XTEN launch date Nov 30](https://www.coingabbar.com/en/xten-launch-date-confirmed-november-30-tge-price-slide)
+- [TokenPost: XTEN checker](https://www.tokenpost.com/news/business/55046)
+- [Extended: XTEN Tokenomics Breakdown](https://x.com/extendedapp/status/2117309226423108056)
+- [Yahoo Finance: worst November since 2018](https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-november-since-042648269.html)
+- [Coinranking: Backpack CFTC approval](https://coinranking.com/news/backpack-receives-cftc-approval-u-s-crypto-derivatives-exchange)
+- [Unlocks: LIT December 2026 cliff](https://insights.unlocks.app/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2/)
+- [KuCoin: RISEx white-hat offer](https://www.kucoin.com/news/flash/risex-offers-20-of-stolen-funds-to-attacker-in-white-hat-deal)
+- [TxFlow Season 1 Epoch 2](https://x.com/TxFlow_L1/status/2115080399848403175)
+- [builtonbulk: BULK mainnet](https://builtonbulk.xyz/bulk-airdrop/)
+- [Cointelegraph: Arcus pTokens](https://cointelegraph.com/news/arcus-tokenized-perp-positions-robinhood-chain)
+- [Castle Labs (23/11)](https://castlelabs.io/research/perp-dex-rankings)
+- Dữ liệu trực tiếp: Polymarket, Hyperliquid info API, CoinGecko, DefiLlama, alternative.me.
 
 ---
 
@@ -27,12 +175,12 @@
 6. **Chỉ số mới: "Breakeven FDV" = phí user đã trả trước TGE ÷ % airdrop.** Hệ số FDV D1 ÷ breakeven dự báo được tâm lý sau TGE.
    - Tích cực: ASTER khoảng 12x, LIT khoảng 17x (cận trên, vì DefiLlama thiếu dữ liệu phí trước 10/2025).
    - Tiêu cực: edgeX 0.55x, Paradex 0.42x. Farmer lỗ phí ròng nên xả mạnh.
-7. **Định giá D1, kịch bản cơ sở:**
-   - **Variational: $0.6–1.0B**, khoảng $17–29/point.
-   - **Extended: $130–220M**, khoảng $0.55–0.95/point.
-   - Đối chiếu Polymarket hiện tại: VAR median khoảng $930–950M, XTEN khoảng $170–185M. Pre-market XTEN $0.20–0.27.
-8. **Điểm chất lượng (thang 5):** Variational 3.70 > Arcus 3.00 ≈ QFEX 2.95 > RISEx 2.85 > TxFlow 2.55 ≈ Bulk 2.55 > Extended 2.50.
-   - Theo Polymarket, không dự án new-gen nào có khả năng cao TGE trước 2027: RISE 11% trước 31/12/2026, BULK 6%, RISEx 2.5%.
+7. **Định giá D1, kịch bản cơ sở (cập nhật 24/11):**
+   - **Variational: $0.8–1.3B**, khoảng $24–39/point (bản 18/11: $0.6–1.0B; nâng vì vòng Series B $1.5B).
+   - **Extended: $140–200M**, khoảng $0.60–0.86/point (bản 18/11: $130–220M). TGE ngày 30/11.
+   - Đối chiếu 24/11: Polymarket VAR median khoảng $1.24B, XTEN khoảng $165M. Pre-market XTEN $0.189.
+8. **Điểm chất lượng (thang 5, cập nhật 24/11):** Variational 3.85 > Arcus 3.00 ≈ QFEX 2.95 > RISEx 2.75 > TxFlow 2.55 ≈ Bulk 2.55 > Extended 2.50.
+   - Theo Polymarket (24/11), không dự án new-gen nào có khả năng cao TGE trước 2027: RISE 11% trước 31/12/2026, RISEx 1.9%, BULK 1.8%.
 9. **Narrative tăng trưởng của 2026 là TradFi perps 24/7** (cổ phiếu, chỉ số, hàng hóa, FX).
    - trade[XYZ] (HIP-3 trên Hyperliquid) có OI $4.15B.
    - 57–70% volume của Variational là TradFi.
@@ -251,6 +399,8 @@ Mình kéo toàn bộ ladder "FDV above $X one day after launch" của các perp
 
 ## 6. Extended (XTEN)
 
+*Số liệu mục này chốt ngày 18/11/2026. Định giá, Polymarket và pre-market mới nhất nằm ở phần “Cập nhật 24/11/2026” đầu báo cáo.*
+
 **Hồ sơ**
 - **Đội ngũ:** founder Ruslan Fakhrutdinov, cựu trưởng mảng vận hành crypto ở Revolut. Thành lập 2023.
 - **Vốn:** $6.5M từ Tioga, Semantic, StarkWare, Konstantin Lomashuk (Lido), Prelude, Cyber Fund.
@@ -316,6 +466,8 @@ Giá trị mỗi point theo FDV, với 300M XTEN chia cho khoảng 70M points: $
 ---
 
 ## 7. Variational (VAR)
+
+*Số liệu mục này chốt ngày 18/11/2026. Định giá, Polymarket và pre-market mới nhất nằm ở phần “Cập nhật 24/11/2026” đầu báo cáo.*
 
 **Hồ sơ**
 - **Đội ngũ:** Lucas Schuermann (CEO) và Edward Yu, nhiều năm làm quant và market making ở quỹ. Engine định giá OLP đã phát triển hơn 7 năm. Công ty đặt ở Cayman.

@@ -220,7 +220,7 @@ tr.em td{background:color-mix(in srgb,var(--accent-soft) 55%,var(--surface))}
 .fn+.fn{margin-top:-2px}
 
 /* ---------- figures ---------- */
-.fig{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:18px 18px 14px;box-shadow:var(--shadow);display:grid;gap:12px;min-width:0;margin:0}
+.fig{background:var(--surface);border:1px solid var(--border);border-radius:17px;padding:18px 18px 14px;box-shadow:var(--shadow);display:grid;gap:12px;min-width:0;margin:0;align-content:start}
 .fig-head{display:grid;gap:3px}
 .fig-title{font-weight:650;font-size:1.02rem;line-height:1.4}
 .fig-sub{font-size:13.5px;color:var(--ink-2);line-height:1.5}
@@ -459,6 +459,42 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
 .to-top svg{width:18px;height:18px}
 .to-top.show{opacity:1;transform:none;pointer-events:auto}
 
+/* ---------- update 24/11 ---------- */
+.upd{position:relative;border-radius:24px;padding:clamp(18px,3vw,30px);display:grid;gap:22px;border:1px solid color-mix(in srgb,var(--accent) 35%,var(--border));box-shadow:var(--shadow);
+  background:radial-gradient(80% 100% at 100% 0%,color-mix(in srgb,var(--s2) 10%,transparent) 0%,transparent 55%),linear-gradient(180deg,var(--accent-soft),var(--surface) 38%)}
+.sec-num.new{font-size:13px;letter-spacing:.02em;background:var(--accent);color:#fff;border-color:var(--accent)}
+.pill.new{background:var(--accent);border-color:var(--accent);color:#fff;text-decoration:none;font-weight:650}
+.pill.new:hover{background:var(--accent-ink)}
+.chips a.new{color:var(--accent-ink);font-weight:650}
+.news{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.nw-card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:16px 18px;box-shadow:var(--shadow);display:grid;gap:8px;align-content:start}
+.nw-card.key{border-color:color-mix(in srgb,var(--accent) 45%,var(--border))}
+.nw-date{justify-self:start;font-size:11.5px;font-weight:700;letter-spacing:.04em;color:var(--ink-2);background:var(--surface-3);padding:3px 8px;border-radius:7px;font-variant-numeric:tabular-nums}
+.nw-card.key .nw-date{background:var(--accent);color:#fff}
+.nw-card h4{font-size:1rem;font-weight:650;line-height:1.4}
+.nw-card ul{font-size:14.5px;color:var(--ink-2)}
+.nw-card li strong{color:var(--ink)}
+.views{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.vw-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.vw-list>li{margin:0;display:grid;grid-template-columns:116px minmax(0,1fr);gap:4px 12px;font-size:14.5px;color:var(--ink-2)}
+@media (max-width:640px){.vw-list>li{grid-template-columns:minmax(0,1fr)}.vw-who{grid-row:auto;justify-self:start}}
+.vw-who{grid-row:span 2;justify-self:start;font-size:12px;font-weight:700;color:var(--accent-ink);background:var(--accent-soft);border-radius:8px;padding:3px 8px;height:fit-content;max-width:116px;line-height:1.35;overflow-wrap:anywhere}
+.vw-what{color:var(--ink);font-weight:600;line-height:1.45}
+.vw-note{font-size:13.5px;line-height:1.5}
+.chg{display:inline-block;font-size:12.5px;font-weight:650;padding:1px 7px;border-radius:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.chg.up{background:var(--good-bg);color:var(--good-ink)}
+.chg.down{background:var(--crit-bg);color:var(--neg-ink)}
+.chg.flat{background:var(--surface-3);color:var(--ink-2)}
+.tline{list-style:none;padding:0;margin:0;display:grid;gap:0;border-left:2px solid var(--grid);margin-left:8px}
+.tline>li{margin:0;position:relative;padding:0 0 16px 22px}
+.tline>li:last-child{padding-bottom:0}
+.tline>li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--surface);border:2px solid var(--accent)}
+.tline>li.hot::before{background:var(--accent)}
+.tline .when{display:block;font-size:12.5px;font-weight:700;color:var(--accent-ink);font-variant-numeric:tabular-nums}
+.tline .what{display:block;font-weight:600}
+.tline .why{display:block;font-size:14px;color:var(--ink-2)}
+.ann-tag{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:#fff;background:var(--accent);padding:2px 7px;border-radius:6px;vertical-align:middle;margin-left:6px}
+
 /* ---------- small screens ---------- */
 @media (max-width:640px){
   body{font-size:15.5px}
@@ -521,6 +557,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <a class="brand" href="#top"><span class="brand-mark">TGE</span><span class="brand-text">Perp DEX playbook</span></a>
     <div class="now" id="nowReading" aria-live="polite"></div>
     <nav class="chips" aria-label="Mục lục nhanh">
+      <a href="#cap-nhat" class="new">Mới 24/11</a>
       <a href="#tldr">TL;DR</a>
       <a href="#boi-canh">1 · Bối cảnh</a>
       <a href="#lich-su">2 · Lịch sử TGE</a>
@@ -544,6 +581,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
   <aside class="toc" aria-label="Mục lục">
     <p class="toc-title">Mục lục</p>
     <ol>
+      <li><a href="#cap-nhat"><span class="n">★</span>Cập nhật 24/11</a></li>
       <li><a href="#tldr"><span class="n">0</span>TL;DR</a></li>
       <li><a href="#boi-canh"><span class="n">1</span>Bối cảnh thị trường</a></li>
       <li><a href="#lich-su"><span class="n">2</span>Lịch sử các perp đã TGE</a></li>
@@ -559,7 +597,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <li><a href="#nguon"><span class="n">↗</span>Nguồn</a></li>
     </ol>
     <div class="toc-meta">
-      <span>Dữ liệu chốt 18/11/2026 (UTC)</span>
+      <span>Dữ liệu gốc 18/11/2026, cập nhật 24/11/2026 (UTC)</span>
       <span>Không phải lời khuyên đầu tư</span>
     </div>
   </aside>
@@ -570,9 +608,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
   <header class="hero" id="top">
     <div class="eyebrow"><span class="dot"></span>Báo cáo nghiên cứu · Perp DEX airdrop</div>
     <h1>Perp DEX: pattern TGE từ dữ liệu lịch sử và định giá Extended, Variational, nhóm new-gen</h1>
-    <p class="lede">Số liệu chốt ngày 18/11/2026 (UTC). Nguồn chính: Polymarket (gamma API + lịch sử giá CLOB), CoinGecko, DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 17/11/2026) và tin tức của từng dự án (xem mục Nguồn). Các con số có ghi “ước tính” là suy luận của mình, không phải số công bố.</p>
+    <p class="lede">Phân tích gốc chốt số liệu ngày 18/11/2026; bản này cập nhật đến 24/11/2026 (UTC). Nguồn chính: Polymarket (gamma API, lịch sử giá và sổ lệnh CLOB), CoinGecko, Hyperliquid (pre-market, funding), DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 23/11/2026), chỉ số Fear &amp; Greed, tin tức và các thread phân tích trên X (xem mục Nguồn). Các con số có ghi “ước tính” là suy luận của mình, không phải số công bố.</p>
     <div class="meta-row">
-      <span class="pill"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Dữ liệu chốt 18/11/2026</span>
+      <a class="pill new" href="#cap-nhat">Mới 24/11: Variational định giá $1.5B, Extended TGE 30/11 →</a>
+      <span class="pill"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Dữ liệu gốc 18/11 · cập nhật 24/11/2026</span>
       <span class="pill">7 perp đã TGE làm mẫu</span>
       <span class="pill">7 dự án chưa TGE được định giá</span>
       <span class="pill warn"><svg class="ico ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>Không phải lời khuyên đầu tư</span>
@@ -583,19 +622,311 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <div class="kpi"><span class="k">Giá D30 sau TGE</span><span class="v">−27% → −39%</span><span class="d">ở 4/5 token (LIT, BP, DIME, GRVT)</span></div>
       <div class="kpi"><span class="k">Đáy sau TGE (trung vị)</span><span class="v">D91</span><span class="d">khoảng D34–D115</span></div>
       <div class="kpi"><span class="k">OI mất trong 90 ngày sau TGE</span><span class="v">59–98%</span><span class="d">với dự án sống nhờ points</span></div>
-      <div class="kpi em"><span class="k">Variational · FDV D1 cơ sở</span><span class="v">$0.6–1.0B</span><span class="d">≈ $17–29 mỗi point</span></div>
-      <div class="kpi em"><span class="k">Extended · FDV D1 cơ sở</span><span class="v">$130–220M</span><span class="d">≈ $0.55–0.95 mỗi point</span></div>
-      <div class="kpi"><span class="k">BTC hôm nay</span><span class="v">$63.9k</span><span class="d">giảm khoảng 20% so với giữa tháng 10</span></div>
+      <div class="kpi em"><span class="k">Variational · FDV D1 cơ sở (24/11)</span><span class="v">$0.8–1.3B</span><span class="d">≈ $24–39 mỗi point; trước đó $0.6–1.0B</span></div>
+      <div class="kpi em"><span class="k">Extended · FDV D1 cơ sở (24/11)</span><span class="v">$140–200M</span><span class="d">≈ $0.60–0.86 mỗi point; TGE 30/11</span></div>
+      <div class="kpi"><span class="k">BTC (24/11) · Fear &amp; Greed</span><span class="v">$60.8k · 11</span><span class="d">−24.5% trong 30 ngày; Extreme Fear</span></div>
     </div>
     <nav class="jump" aria-label="Đi nhanh tới">
       <span class="lab">Đi thẳng tới:</span>
-      <a class="btn primary" href="#tldr">Đọc TL;DR<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn primary" href="#cap-nhat">Cập nhật 24/11<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="#tldr">TL;DR</a>
       <a class="btn" href="#extended">Extended</a>
       <a class="btn" href="#variational">Variational</a>
       <a class="btn" href="#new-gen">New-gen</a>
       <a class="btn" href="#checklist">Checklist</a>
     </nav>
   </header>
+
+  <!-- ================= UPDATE 24/11 ================= -->
+  <section id="cap-nhat" aria-labelledby="h-upd">
+    <div class="upd">
+    <div class="sec-head">
+      <span class="sec-num new">Mới</span>
+      <h2 id="h-upd">Cập nhật 24/11/2026: những gì thay đổi sau 6 ngày</h2>
+      <p class="lede">Variational được định giá $1.5B ở vòng Series B, Extended chốt TGE ngày 30/11, thị trường chìm trong Extreme Fear, và Polymarket định giá lại cả hai dự án. Mục này gom số liệu mới, sentiment, Polymarket, pre-market, quan điểm trên X và định giá đã điều chỉnh.</p>
+    </div>
+
+    <h3 class="sub">Điểm tin chính</h3>
+    <div class="news">
+      <article class="nw-card key">
+        <span class="nw-date">18/11</span>
+        <h4>Variational gọi Series B $110M ở định giá $1.5B</h4>
+        <ul>
+          <li>Bain Capital Crypto dẫn; Dragonfly, HSG, Peak XV và 50T Funds tham gia. Vòng A (5/2026) là $50M.</li>
+          <li>Tiền dùng để nâng trần OI trên Omni và thêm hàng trăm thị trường cổ phiếu, chỉ số, hàng hóa, FX.</li>
+          <li>Số liệu công ty tự công bố: hơn $475B volume tích lũy, OI hơn $1.3B, hơn 100k tài khoản, hơn 550 thị trường, hơn $80B volume swap. Bloomberg đưa doanh thu ròng năm hóa khoảng $75M (theo AirdropAlert).</li>
+          <li>Chưa công bố: định giá là pre hay post-money, và vòng có kèm token warrant hay không (vòng của Lighter năm 2025 có).</li>
+          <li>Polymarket phản ứng ngay: median FDV D1 từ khoảng <strong>$938M</strong> (18/11) lên khoảng <strong>$1.35B</strong> (19/11), hiện khoảng <strong>$1.24B</strong>.</li>
+        </ul>
+      </article>
+      <article class="nw-card key">
+        <span class="nw-date">~21/11</span>
+        <h4>Extended chốt TGE ngày 30/11/2026</h4>
+        <ul>
+          <li>Giờ TGE và sàn niêm yết chưa công bố.</li>
+          <li>Ký điều khoản trước TGE để vào đợt chuyển token đầu tiên. Ký sau thì nhận cuốn chiếu, có thể phải kiểm tra compliance thêm. Hạn cuối 31/12; phần không ký chuyển về Ecosystem Fund.</li>
+          <li>Vì MiCA, user EU không giao dịch spot XTEN trên Extended lúc ra mắt (vẫn claim, giữ, stake, chuyển được).</li>
+          <li>Staking mở cùng token: từ 500 XTEN, giảm phí 5–30%, unstake 7 ngày.</li>
+          <li>Polymarket: P(TGE trước 31/12) từ 93% lên 99% trong ngày 21–22/11.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">Tháng 11</span>
+        <h4>Thị trường: tháng 11 tệ nhất của BTC kể từ 2018</h4>
+        <ul>
+          <li>BTC giảm khoảng 29% trong 7 tuần (khoảng $86.5k xuống khoảng $61.1k), chuỗi tuần giảm dài thứ hai trong lịch sử.</li>
+          <li>ETF BTC spot rút ròng khoảng $4.14B trong tháng 11, tuần thứ 4 liên tiếp rút.</li>
+          <li>Lý do được nêu: lo Fed tăng lãi suất tháng 12, lợi suất thực tăng, chuỗi thanh lý long, Nasdaq −10% và S&amp;P −8.6% tuần trước, lo ngại siết quản lý sau khi phe Dân chủ thắng Quốc hội.</li>
+          <li>Fear &amp; Greed ở mức 10–12 liên tục từ 15/11 (hôm nay 11).</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">16/11</span>
+        <h4>Backpack nhận chấp thuận CFTC cho DCM và DCO</h4>
+        <ul>
+          <li>Được vận hành sàn phái sinh và clearinghouse tại Mỹ; chưa có ngày mở perps cho user Mỹ (đang waitlist).</li>
+          <li>BP tăng mạnh ngày công bố nhưng hiện $0.926 (−9.9% trong 7 ngày): catalyst bị risk-off lấn át.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">27–30/12</span>
+        <h4>LIT sắp hết cliff 12 tháng</h4>
+        <ul>
+          <li>Khoảng 500M LIT của team và nhà đầu tư bắt đầu vest 3 năm từ 27–30/12/2026 (khoảng 13.5M LIT/tháng).</li>
+          <li>Buyback hiện chỉ hấp thụ khoảng 10% lượng mở khóa. LIT −17.4% trong 7 ngày, −25.7% trong 30 ngày.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">New-gen</span>
+        <h4>Cập nhật nhanh nhóm new-gen</h4>
+        <ul>
+          <li><strong>Bulk:</strong> mainnet invite-only từ 5/9, pre-deposit đã chuyển thành margin. AURA giờ đến từ volume giao dịch, giữ BulkSOL (lãi stake, MEV và 12.5% phí sàn) và referral; quy mô tiền gửi không còn quyết định AURA.</li>
+          <li><strong>TxFlow:</strong> mỗi epoch S1 phát 1.25M points cho khoảng 6.1k tài khoản; ngân sách S1 ước khoảng 36.6M points.</li>
+          <li><strong>RISEx:</strong> 200k points/tuần cho khoảng 6.2k tài khoản. Sự cố XLP vault (8/2026) mất 673k USDC do lỗi cấu hình, đã bù bằng phí tháng 7 và treo thưởng 20% cho kẻ tấn công.</li>
+          <li><strong>Arcus:</strong> ra mắt pToken (vị thế perp token hóa, ví dụ pBTC3x, pHOOD3x), tự báo cáo hơn $2B volume. Điều khoản ghi rõ points không đảm bảo có TGE.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub">Sentiment thị trường</h3>
+    <div class="kpis">
+      <div class="kpi em"><span class="k">Fear &amp; Greed</span><span class="v">11</span><span class="d">Extreme Fear; 10 ngày liền ở mức 10–12</span></div>
+      <div class="kpi"><span class="k">BTC</span><span class="v">$60.8k</span><span class="d">−5.5% 7 ngày, −24.5% 30 ngày</span></div>
+      <div class="kpi"><span class="k">BTC dominance</span><span class="v">58.0%</span><span class="d">ETH 9.8%; tổng vốn hóa $2.11T</span></div>
+      <div class="kpi"><span class="k">ETF BTC tháng 11</span><span class="v">−$4.14B</span><span class="d">rút ròng, 4 tuần liên tiếp</span></div>
+      <div class="kpi"><span class="k">OI perp on-chain</span><span class="v">$9.85B</span><span class="d">−27% trong 30 ngày (Castle Labs, 23/11)</span></div>
+      <div class="kpi"><span class="k">HYPE</span><span class="v">$63.2</span><span class="d">−17% 30 ngày, vẫn khá hơn altcoin</span></div>
+      <div class="kpi"><span class="k">Funding trên Hyperliquid</span><span class="v">BTC +5% · ETH −21%</span><span class="d">năm hóa; ETH âm sâu tức short đông</span></div>
+      <div class="kpi"><span class="k">Pre-market XTEN</span><span class="v">$0.189</span><span class="d">FDV ≈ $189M; −35% từ đỉnh</span></div>
+    </div>
+    <div class="grid-2">
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Chỉ số Fear &amp; Greed, 120 ngày</div>
+          <div class="fig-sub">Từ vùng Greed 71–78 cuối tháng 9 (lúc LIT, BP, HYPE lập đỉnh) xuống 10–12 suốt nửa cuối tháng 11.</div>
+        </div>
+        <div class="chart" id="c-fng" tabindex="0" aria-label="Biểu đồ chỉ số Fear and Greed 120 ngày"></div>
+        <figcaption class="fig-foot">Nguồn: alternative.me, đến 24/11/2026.</figcaption>
+      </figure>
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Lợi nhuận 7 ngày và 30 ngày</div>
+          <div class="fig-sub">Token perp so với BTC, ETH, SOL (tên in nhạt là tham chiếu). Số in là mức 30 ngày.</div>
+        </div>
+        <ul class="legend">
+          <li><span class="k-dot" style="background:var(--o1)"></span>7 ngày</li>
+          <li><span class="k-dot" style="background:var(--o3)"></span>30 ngày</li>
+        </ul>
+        <div class="chart" id="c-perf" tabindex="-1"></div>
+        <figcaption class="fig-foot">Nguồn: CoinGecko, 24/11/2026.</figcaption>
+      </figure>
+    </div>
+    <div class="card">
+      <h4><svg class="ico" aria-hidden="true"><use href="#i-bulb"/></svg>Đọc sentiment cho người farm airdrop</h4>
+      <ul>
+        <li>TGE trong Extreme Fear thường cho FDV thấp (P3). Ngược lại, LIT, BP và HYPE cùng lập đỉnh cuối tháng 9 khi chỉ số ở vùng 71–78.</li>
+        <li>Altcoin perp mất 18–48% trong 30 ngày, còn HYPE chỉ −17%: dòng tiền dồn về kẻ dẫn đầu.</li>
+        <li>Token sắp mở khóa bị bán trước: LIT −17% trong 7 ngày khi cliff cuối tháng 12 đến gần.</li>
+        <li>Hệ quả: airdrop nhận trong giai đoạn này nên chốt nhiều hơn ở D1. Cửa sổ mua lại D60–D110 (P4) có thể rẻ hơn nếu sentiment hồi về Neutral.</li>
+      </ul>
+    </div>
+
+    <h3 class="sub">Polymarket: thay đổi từ 18/11 đến 24/11</h3>
+    <div class="tbl">
+      <div class="table-wrap">
+        <table class="sticky w-lg">
+          <thead><tr><th>Kèo</th><th class="n">18/11</th><th class="n">24/11</th><th class="n">Thay đổi</th><th class="n">Volume 1 tuần</th><th>Ghi chú</th></tr></thead>
+          <tbody>
+            <tr class="em"><td><strong>Variational: median FDV D1</strong></td><td class="n">$938M</td><td class="n">$1.24B</td><td class="n"><span class="chg up">+33%</span></td><td class="n">$555k (cả event)</td><td>Nhảy ngay sau Series B</td></tr>
+            <tr><td>Variational: P(FDV &gt; $1B)</td><td class="n">45%</td><td class="n">66%</td><td class="n"><span class="chg up">+21 điểm</span></td><td class="n">$229k</td><td></td></tr>
+            <tr><td>Variational: P(FDV &gt; $2B)</td><td class="n">15.5%</td><td class="n">15.2%</td><td class="n"><span class="chg flat">≈ 0</span></td><td class="n">$102k</td><td>Đuôi trên gần như không đổi</td></tr>
+            <tr><td>Variational: P(TGE trước 31/12)</td><td class="n">60%</td><td class="n">70.6%</td><td class="n"><span class="chg up">+10.6 điểm</span></td><td class="n">$42.6k</td><td>Trước 30/11 chỉ 1.6%</td></tr>
+            <tr class="em"><td><strong>Extended: median FDV D1</strong></td><td class="n">$169M</td><td class="n">$165M</td><td class="n"><span class="chg down">−2%</span></td><td class="n">$54.8k (cả event)</td><td>Thấp hơn pre-market khoảng 13%</td></tr>
+            <tr><td>Extended: P(FDV &gt; $300M)</td><td class="n">17%</td><td class="n">12.5%</td><td class="n"><span class="chg down">−4.5 điểm</span></td><td class="n">$8.3k</td><td></td></tr>
+            <tr><td>Extended: P(TGE trước 31/12)</td><td class="n">94.7%</td><td class="n">99%</td><td class="n"><span class="chg up">+4.3 điểm</span></td><td class="n">$37.2k</td><td>TGE 30/11 đã chốt</td></tr>
+            <tr><td>QFEX: P(có token và FDV &gt; $200M, hạn 2027)</td><td class="n">48%</td><td class="n">51%</td><td class="n"><span class="chg up">+3 điểm</span></td><td class="n">≈ 0</td><td>Kèo mỏng</td></tr>
+            <tr><td>RISE: token trước 30/6/2027</td><td class="n">34%</td><td class="n">22.5%</td><td class="n"><span class="chg down">−11.5 điểm</span></td><td class="n">—</td><td>RISEx trước 30/6/2027: 38.5%</td></tr>
+            <tr><td>BULK: token trước 30/6/2027</td><td class="n">29.5%</td><td class="n">16.5%</td><td class="n"><span class="chg down">−13 điểm</span></td><td class="n">—</td><td>Trước 31/12/2026: 1.8%</td></tr>
+            <tr><td>Hibachi: token trước 31/12/2026</td><td class="n">22.5%</td><td class="n">15.5%</td><td class="n"><span class="chg down">−7 điểm</span></td><td class="n">$3.3k</td><td></td></tr>
+            <tr><td>HYPE chạm $50 trong 2026</td><td class="n">≈ 23.5%</td><td class="n">32.5%</td><td class="n"><span class="chg up">+9 điểm</span></td><td class="n">$7.2k</td><td>Thị trường lo HYPE giảm tiếp</td></tr>
+            <tr><td>HYPE chạm $100 trước 31/3/2027</td><td class="n">≈ 36.5%</td><td class="n">33.5%</td><td class="n"><span class="chg down">−3 điểm</span></td><td class="n">—</td><td>Trước 31/12/2026: 10%</td></tr>
+            <tr><td>HIP-3 OI đạt $5B trong 2026</td><td class="n">≈ 29%</td><td class="n">34.9%</td><td class="n"><span class="chg up">+5.9 điểm</span></td><td class="n">$1.8k</td><td>Mốc $4B đã đạt</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
+      <p class="fn">Giá trị 18/11 lấy từ lịch sử giá đã lưu; các dòng có “≈” suy ra từ mức thay đổi 1 tuần do Polymarket báo. Polymarket ngày 24/11/2026 khoảng 02:00 UTC.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Đọc sổ lệnh (không chỉ nhìn giá)</h4>
+        <ul>
+          <li><strong>Variational &gt;$800M:</strong> tường mua khoảng $20.8k trong ±5¢ quanh giá, phía bán chỉ khoảng $1.8k.</li>
+          <li><strong>Variational &gt;$1B:</strong> ngược lại, khoảng $40k lệnh bán chặn trên, phía mua khoảng $9.3k. Thị trường tự tin vào vùng trên $800M nhưng còn giằng co quanh $1B.</li>
+          <li>Volume 1 tuần của event Variational khoảng $555k, bằng khoảng 11% tổng volume từ khi mở: tuần sôi động nhất.</li>
+          <li>P(FDV D1 của VAR vượt $1.5B, tức giá vòng B) chỉ khoảng 36% (nội suy log).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4><svg class="ico ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>Chỗ không nên tin con số</h4>
+        <ul>
+          <li><strong>Extended:</strong> sổ lệnh rất mỏng (dưới $5.6k trong ±5¢ ở mọi ngưỡng). Pre-market trên Hyperliquid có volume ngày khoảng $1.2M, nên neo theo pre-market.</li>
+          <li><strong>Kèo “Extended niêm yết ở đâu trong 30 ngày”:</strong> spread 7–28¢. Con số Kraken 76% chỉ là giá khớp cuối, bid/ask thực là 0.47/0.75. Dù vậy Kraken liên tục niêm yết token ngay ngày TGE trong tháng 11 (Xsolla ZK 17/11, BitFi 20/11), nên kịch bản này có cơ sở. Coinbase và Bybit khoảng 41.5%, Binance 6.6%.</li>
+          <li><strong>OI của Variational:</strong> công ty báo hơn $1.3B nhưng DefiLlama và Castle Labs chỉ ghi khoảng $645–653M. Theo CryptoSlate, API của Omni tính cả phía OLP vào OI toàn sàn, nên con số $1.3B có thể đếm hai lần.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Pre-market và OTC</h3>
+    <figure class="fig">
+      <div class="fig-head">
+        <div class="fig-title">XTEN: FDV pre-market trên Hyperliquid so với median Polymarket</div>
+        <div class="fig-sub">Cùng đơn vị FDV ($M). Từ giữa tháng 11, Polymarket đứng thấp hơn pre-market khoảng 10–15%, khớp pattern D1 thường dưới giá pre-market (P2).</div>
+      </div>
+      <ul class="legend" id="lg-xpre"></ul>
+      <div class="chart" id="c-xpre" tabindex="0" aria-label="Biểu đồ FDV pre-market XTEN so với median Polymarket"></div>
+      <figcaption class="fig-foot">Nguồn: Hyperliquid (giá đóng cửa ngày), Polymarket. Từ 27/10 đến 24/11/2026.</figcaption>
+    </figure>
+    <div class="grid-2">
+      <div class="card">
+        <h4>Extended (XTEN) trên pre-market</h4>
+        <ul>
+          <li>Niêm yết trên Hyperliquid 27/10 quanh $0.26. Cao nhất $0.325 trong phiên, đóng cửa cao nhất $0.289 (30/10), thấp nhất $0.150.</li>
+          <li>Hiện $0.189 (FDV ≈ $189M), thấp hơn đỉnh đóng cửa khoảng 35%; đi ngang $0.18–0.195 trong 10 ngày qua.</li>
+          <li>OI khoảng 9.2M XTEN (≈ $1.7M), volume 24h khoảng $1.2M: nhỏ, dễ bị đẩy giá.</li>
+          <li>Funding trung bình 14 ngày khoảng +9.9%/năm (phe long trả cho phe short).</li>
+          <li>Perp XTEN còn có trên Lighter, edgeX, Aster và Pacifica (theo CryptoRank).</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Variational (VAR): không có pre-market, chỉ có OTC</h4>
+        <ul>
+          <li>Hyperliquid chưa niêm yết pre-market VAR.</li>
+          <li>Giá OTC points khoảng <strong>$40–48</strong> (AirdropAlert, 19/11; không nêu tên desk), tương đương FDV khoảng $1.33–1.62B ở 10.6–10.8M points.</li>
+          <li>Median Polymarket ($1.24B) tương đương khoảng $37/point, tức OTC cao hơn khoảng 7–30%.</li>
+          <li>Diễn biến OTC: khoảng $21 (7/2026), $37.5–44 (cuối 9 đến đầu 10), $40–48 (sau Series B).</li>
+          <li>Bài học từ Lighter: giá OTC points thường cao hơn giá trị thực nhận được ở TGE.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Góc nhìn trên X và research</h3>
+    <div class="views">
+      <div class="card">
+        <h4>Variational</h4>
+        <ul class="vw-list">
+          <li><span class="vw-who">Tom Wan</span><span class="vw-what">$1.15–1.85B FDV, quy ra khoảng $12–20/point</span><span class="vw-note">Entropy Advisors. So với Lighter (FDV $2.9B lúc đó), VAR có 64% OI và 41% volume perp. Con số $/point dựa trên giả định 10% airdrop đã cũ.</span></li>
+          <li><span class="vw-who">@0xBaseee</span><span class="vw-what">$20–60/point nếu FDV $1–2B</span><span class="vw-note">Ước tính từ đầu mùa points.</span></li>
+          <li><span class="vw-who">Defi_Maestro</span><span class="vw-what">FDV $1–2B lúc ra mắt</span><span class="vw-note">Tự nhận là “bảo thủ hơn số đông”.</span></li>
+          <li><span class="vw-who">me_cool_off</span><span class="vw-what">Trên $1B FDV, khoảng $27/point</span><span class="vw-note">Giả định 25% airdrop (trước khi công bố 32%).</span></li>
+          <li><span class="vw-who">AirdropAlert</span><span class="vw-what">Base $40–50/point; $100/point là “kịch bản mơ”</span><span class="vw-note">19/11. Công thức: định giá × 32% ÷ tổng points; tác giả có giữ points và định bán lúc TGE.</span></li>
+          <li><span class="vw-who">BeInCrypto</span><span class="vw-what">TGE là phép thử xem public có chấp nhận định giá private</span><span class="vw-note">Vòng B không nói có token warrant, khác với Lighter.</span></li>
+          <li><span class="vw-who">CryptoSlate</span><span class="vw-what">Phản biện: “cái bẫy” cho cả trader có lời</span><span class="vw-note">21/11. OLP là đối ứng duy nhất; có thể đóng vị thế cưỡng bức ở giá settlement khi OLP thiếu margin; nếu OLP mất khả năng thanh toán, lãi có thể không được trả; swap đóng cuối tuần; OI toàn sàn có tính phía OLP.</span></li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4>Extended và nhóm new-gen</h4>
+        <ul class="vw-list">
+          <li><span class="vw-who">Extended</span><span class="vw-what">Chia token chính thức: 30% cộng đồng, 25.14% founders &amp; team, 24.86% nhà đầu tư, 20% hệ sinh thái</span><span class="vw-note">Float lúc TGE chỉ là phần airdrop đã claim (tối đa 300M); khoảng 32.9% cung mở khóa trên danh nghĩa.</span></li>
+          <li><span class="vw-who">Holder XTEN</span><span class="vw-what">“Không bán dưới $1B FDV”</span><span class="vw-note">Một bài cộng đồng trên KuCoin (23/11). Kỳ vọng lệch rất xa pre-market $189M, dễ thành bán tháo khi thực tế không đạt.</span></li>
+          <li><span class="vw-who">Thread cũ</span><span class="vw-what">Định giá XTEN/point dựa trên 60–80M points</span><span class="vw-note">Ra đời trước tokenomics chính thức, nên không còn dùng được.</span></li>
+          <li><span class="vw-who">airdrops.io</span><span class="vw-what">Tier list: Ondo Perps hạng S (“best fresh farm”), Variational hạng S</span><span class="vw-note">Bulk: asymmetry tốt nhưng “không còn vắng”. RISEx bị trừ điểm vì sự cố XLP.</span></li>
+          <li><span class="vw-who">perpfinder</span><span class="vw-what">Volume RISEx có thể bị thổi phồng bởi cuộc thi thưởng tiền mặt</span><span class="vw-note">OI nhỏ so với volume.</span></li>
+          <li><span class="vw-who">CorgiI</span><span class="vw-what">Tổng points TxFlow S1 thấp hơn con số 40M hay được nhắc</span><span class="vw-note">24 epoch × 1.25M = 30M cho pool trader; dashboard cộng đồng ghi ngân sách khoảng 36.6M.</span></li>
+          <li><span class="vw-who">Castle Labs</span><span class="vw-what">Tự công bố có làm việc với Variational và Ondo</span><span class="vw-note">Lưu ý xung đột lợi ích khi đọc xếp hạng của họ.</span></li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Định giá đã điều chỉnh</h3>
+    <div class="tbl">
+      <div class="table-wrap">
+        <table class="sticky w-lg">
+          <thead><tr><th>Dự án · kịch bản</th><th class="n">Trước (18/11)</th><th class="n">Nay (24/11)</th><th class="n">Mỗi point (nay)</th></tr></thead>
+          <tbody>
+            <tr><td>Variational · bear</td><td class="n">$350–550M</td><td class="n">$450–700M</td><td class="n">≈ $13–21</td></tr>
+            <tr class="em"><td><strong>Variational · base</strong></td><td class="n">$600M–1.0B</td><td class="n"><strong>$800M–1.3B</strong> <span class="sub">tâm ≈ $1.05B</span></td><td class="n">≈ $24–39 <span class="sub">≈ $31 ở tâm</span></td></tr>
+            <tr><td>Variational · bull</td><td class="n">$1.2–1.8B</td><td class="n">$1.5–2.2B</td><td class="n">≈ $44–65</td></tr>
+            <tr><td>Extended · bear</td><td class="n">$70–120M</td><td class="n">$90–130M</td><td class="n">≈ $0.39–0.56</td></tr>
+            <tr class="em"><td><strong>Extended · base</strong></td><td class="n">$130–220M</td><td class="n"><strong>$140–200M</strong> <span class="sub">tâm ≈ $170M</span></td><td class="n">≈ $0.60–0.86 <span class="sub">≈ $0.73 ở tâm</span></td></tr>
+            <tr><td>Extended · bull</td><td class="n">$250–350M</td><td class="n">$230–300M</td><td class="n">≈ $0.99–1.29</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
+      <p class="fn">Mỗi point của VAR tính với 32% cung chia cho khoảng 10.8M points (dự kiến lúc TGE cuối tháng 12); của XTEN là 300M XTEN chia cho khoảng 70M points.</p>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h4>Vì sao nâng Variational</h4>
+        <ol>
+          <li><strong>Neo vòng private $1.5B.</strong> Lighter TGE ở 1.8 lần vòng $1.5B, nhưng trong thị trường tốt hơn. Trong Extreme Fear mình dùng 0.6–1.0 lần, tức $0.9–1.5B.</li>
+          <li><strong>Polymarket $1.24B</strong>, nhân hệ số cho dự án top đầu 0.85–0.95, ra khoảng $1.05–1.18B.</li>
+          <li><strong>OTC $40–48/point</strong>, tương đương $1.33–1.62B, nhưng OTC thường cao hơn thực tế.</li>
+          <li><strong>OI phía trader chỉ khoảng $650M</strong> (không phải $1.3B), nên bội số theo OI vẫn chỉ ra $0.4–0.5B ở trung vị. Đây là lực kéo xuống.</li>
+          <li><strong>Doanh thu ròng khoảng $75M/năm</strong> (nếu đúng) nhân 12–18 lần, ra $0.9–1.35B.</li>
+        </ol>
+      </div>
+      <div class="card">
+        <h4>Vì sao thu hẹp Extended</h4>
+        <ol>
+          <li><strong>Pre-market $189M</strong> nhân 0.9 (pattern D1 dưới pre-market 5–10%), ra khoảng $170M.</li>
+          <li><strong>Polymarket $165M</strong>, nhưng sổ lệnh quá mỏng nên trọng số thấp.</li>
+          <li>User EU không mua spot được trên Extended lúc ra mắt; sàn lớn chưa công bố.</li>
+          <li>Hạ trần bull xuống $300M vì pre-market đã giảm 35% từ đỉnh và OI đang co (−22% trong 7 ngày).</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Lịch sự kiện cần theo dõi</h4>
+        <ul class="tline">
+          <li class="hot"><span class="when">30/11/2026</span><span class="what">Extended TGE (XTEN)</span><span class="why">Giờ và sàn chưa công bố.</span></li>
+          <li><span class="when">6/12/2026</span><span class="what">HYPE: đợt mở khóa team hằng tháng</span><span class="why">Khoảng 9.9M HYPE mỗi tháng.</span></li>
+          <li><span class="when">Tháng 12/2026</span><span class="what">FOMC</span><span class="why">Thị trường lo Fed tăng lãi suất.</span></li>
+          <li class="hot"><span class="when">Tháng 12/2026</span><span class="what">Variational TGE (nhiều khả năng)</span><span class="why">Polymarket 70.6% trước 31/12, chỉ 1.6% trước 30/11.</span></li>
+          <li><span class="when">27–30/12/2026</span><span class="what">LIT hết cliff</span><span class="why">Bắt đầu vest khoảng 13.5M LIT/tháng.</span></li>
+          <li><span class="when">31/12/2026</span><span class="what">Hạn cuối ký điều khoản XTEN</span><span class="why">Phần không ký chuyển về Ecosystem Fund.</span></li>
+          <li><span class="when">Q1/2027</span><span class="what">TxFlow S1 kết thúc (muộn nhất)</span></li>
+          <li><span class="when">Q2/2027</span><span class="what">RISEx Ignite S1 kết thúc (muộn nhất)</span><span class="why">Token RISEx trước 30/6/2027: 38.5% theo Polymarket.</span></li>
+        </ul>
+      </div>
+      <div class="callout rule">
+        <span class="ic"><svg aria-hidden="true"><use href="#i-bulb"/></svg></span>
+        <div>
+          <h4>Hành động cập nhật</h4>
+          <ol>
+            <li><strong>Extended:</strong> ký điều khoản trước 30/11 để vào đợt chuyển đầu. Chốt trước kế hoạch bán trong 24–48h đầu. Muốn hedge: short pre-market Hyperliquid quanh $0.19 (funding đang có lợi cho short, nhưng OI chỉ khoảng $1.7M nên dễ bị squeeze), hoặc mua NO cho “&gt;$150M” (khoảng 44¢).</li>
+            <li><strong>Variational:</strong> TGE nhiều khả năng trong tháng 12. Chỉ farm tiếp nếu chi phí mỗi point dưới khoảng $25–30. Nếu có kênh OTC escrow uy tín, giá $40–48/point đang cao hơn mức Polymarket ngụ ý (khoảng $37). Hoặc hedge bằng NO cho “&gt;$1B” (khoảng 34¢).</li>
+            <li>Giảm rủi ro quanh các mốc 6/12 (HYPE unlock), FOMC tháng 12 và 27–30/12 (LIT cliff).</li>
+            <li><strong>New-gen:</strong> OI đang giảm 10–22%/tuần. Farm lúc này ít cạnh tranh hơn, nhưng TGE nhiều khả năng sang 2027.</li>
+          </ol>
+        </div>
+      </div>
+    </div>
+    </div>
+  </section>
 
   <!-- ================= 0. TL;DR ================= -->
   <section id="tldr" aria-labelledby="h-tldr">
@@ -622,7 +953,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <ul>
           <li>TGE trong bull hoặc mania: HYPE (11/2024) khoảng $4B, ASTER (9/2025) khoảng $4–6B.</li>
           <li>TGE trong bear 2026: EDGE $656M, GRVT khoảng $260M, BP khoảng $230M, DIME khoảng $45M.</li>
-          <li>Hiện BTC khoảng $63.9k, ETH khoảng $1.79k. Extended và Variational sẽ TGE trong môi trường này.</li>
+          <li>Ngày 24/11: BTC khoảng $60.8k, ETH khoảng $1.70k, Fear &amp; Greed 11 (Extreme Fear). Extended (TGE 30/11) và Variational (nhiều khả năng tháng 12) sẽ TGE trong môi trường này.</li>
         </ul>
       </article>
       <article class="tl">
@@ -662,18 +993,19 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       </article>
       <article class="tl key">
         <span class="no">7</span><span class="tag">Định giá</span>
-        <h3>Định giá D1, kịch bản cơ sở.</h3>
+        <h3>Định giá D1, kịch bản cơ sở (cập nhật 24/11).</h3>
         <ul>
-          <li><strong>Variational: $0.6–1.0B</strong>, khoảng $17–29/point.</li>
-          <li><strong>Extended: $130–220M</strong>, khoảng $0.55–0.95/point.</li>
-          <li>Đối chiếu Polymarket hiện tại: VAR median khoảng $930–950M, XTEN khoảng $170–185M. Pre-market XTEN $0.20–0.27.</li>
+          <li><strong>Variational: $0.8–1.3B</strong>, khoảng $24–39/point. Trước đó $0.6–1.0B; nâng vì vòng Series B $1.5B.</li>
+          <li><strong>Extended: $140–200M</strong>, khoảng $0.60–0.86/point. TGE ngày 30/11.</li>
+          <li>Đối chiếu ngày 24/11: Polymarket VAR median khoảng $1.24B, XTEN khoảng $165M. Pre-market XTEN $0.189 (FDV $189M).</li>
         </ul>
       </article>
       <article class="tl">
         <span class="no">8</span><span class="tag">Xếp hạng</span>
-        <h3>Điểm chất lượng (thang 5): Variational 3.70 &gt; Arcus 3.00 ≈ QFEX 2.95 &gt; RISEx 2.85 &gt; TxFlow 2.55 ≈ Bulk 2.55 &gt; Extended 2.50.</h3>
+        <h3>Điểm chất lượng (thang 5, cập nhật 24/11): Variational 3.85 &gt; Arcus 3.00 ≈ QFEX 2.95 &gt; RISEx 2.75 &gt; TxFlow 2.55 ≈ Bulk 2.55 &gt; Extended 2.50.</h3>
         <ul>
-          <li>Theo Polymarket, không dự án new-gen nào có khả năng cao TGE trước 2027: RISE 11% trước 31/12/2026, BULK 6%, RISEx 2.5%.</li>
+          <li>Variational tăng điểm “Đội ngũ và vốn” nhờ vòng B do Bain Capital Crypto dẫn; RISEx giảm điểm “Rủi ro” vì sự cố XLP vault.</li>
+          <li>Theo Polymarket, không dự án new-gen nào có khả năng cao TGE trước 2027: RISE 11% trước 31/12/2026, RISEx 1.9%, BULK 1.8%.</li>
         </ul>
       </article>
       <article class="tl">
@@ -694,29 +1026,29 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
   <section id="boi-canh" aria-labelledby="h-bc">
     <div class="sec-head">
       <span class="sec-num">1</span>
-      <h2 id="h-bc">Bối cảnh thị trường (18/11/2026)</h2>
+      <h2 id="h-bc">Bối cảnh thị trường (cập nhật 24/11/2026)</h2>
       <p class="lede">Altcoin đang risk-off; HYPE vẫn nắm hơn một nửa OI perp on-chain và là “chỉ số” của cả ngành.</p>
     </div>
     <div class="stats">
-      <div class="stat"><span class="k">BTC</span><span class="v">$63,890</span><span class="d">−1.5% trong 24h</span></div>
-      <div class="stat"><span class="k">ETH</span><span class="v">$1,791</span><span class="d">CoinGecko, 18/11/2026</span></div>
-      <div class="stat"><span class="k">SOL</span><span class="v">$74</span><span class="d">CoinGecko, 18/11/2026</span></div>
-      <div class="stat"><span class="k">HYPE</span><span class="v">$68.4</span><span class="d">FDV ≈ $65–68B</span></div>
+      <div class="stat"><span class="k">BTC</span><span class="v">$60,773</span><span class="d">−5.5% 7 ngày · 18/11: $63,890</span></div>
+      <div class="stat"><span class="k">ETH</span><span class="v">$1,697</span><span class="d">−6.0% 7 ngày · 18/11: $1,791</span></div>
+      <div class="stat"><span class="k">SOL</span><span class="v">$71.6</span><span class="d">+0.5% 7 ngày · 18/11: $74</span></div>
+      <div class="stat"><span class="k">HYPE</span><span class="v">$63.2</span><span class="d">FDV ≈ $60–63B · 18/11: $68.4</span></div>
     </div>
     <div class="grid-2">
       <div class="card">
         <h4><svg class="ico" aria-hidden="true"><use href="#i-pulse"/></svg>Giá chính</h4>
         <ul>
-          <li>BTC $63,890 (−1.5%/24h), ETH $1,791, SOL $74.</li>
-          <li>Ghi chú thị trường trước đó trong repo đặt BTC quanh $81.5k giữa tháng 10. Như vậy BTC đã giảm khoảng 20% trong một tháng.</li>
+          <li>Ngày 24/11: BTC $60,773 (−24.5% trong 30 ngày), ETH $1,697 (−27.7%), SOL $71.6 (−29.9%). Fear &amp; Greed 11.</li>
+          <li>Ghi chú thị trường trước đó trong repo đặt BTC quanh $81.5k giữa tháng 10. Như vậy BTC đã giảm khoảng 25% trong hơn một tháng.</li>
           <li>Hàng loạt token perp lập đáy mới ngày 14/11/2026: DYDX, AVNT, ORDER, MYX, AEVO, F (SynFutures).</li>
         </ul>
       </div>
       <div class="card">
         <h4><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>HYPE như “chỉ số ngành”</h4>
         <ul>
-          <li>Giá $68.4, FDV khoảng $65–68B.</li>
-          <li>Thấp hơn khoảng 30% so với ATH khoảng $97–98 (23/9/2026), và −13% trong 30 ngày.</li>
+          <li>Giá $63.2 ngày 24/11, FDV khoảng $60–63B.</li>
+          <li>Thấp hơn khoảng 35% so với ATH khoảng $97–98 (23/9/2026), và −17% trong 30 ngày; vẫn giảm ít hơn hẳn các token perp khác.</li>
           <li>Đỉnh của LIT (24/9) và BP (26/9–1/10) trùng gần như cùng ngày với đỉnh HYPE. Token perp đi theo beta HYPE.</li>
         </ul>
       </div>
@@ -724,7 +1056,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
 
     <figure class="fig">
       <div class="fig-head">
-        <div class="fig-title">Open interest theo sàn, 17/11/2026</div>
+        <div class="fig-title">Open interest theo sàn, 23/11/2026</div>
         <div class="fig-sub">Thanh xanh là 7 dự án chưa có token được phân tích trong báo cáo; thanh xám là các sàn còn lại. Thang tuyến tính, nên phần lớn sàn chỉ là một vạch ngắn cạnh Hyperliquid.</div>
       </div>
       <ul class="legend">
@@ -732,38 +1064,39 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <li><span class="k-box" style="background:var(--deemph)"></span>Đã có token hoặc ngoài phạm vi</li>
       </ul>
       <div class="chart" id="c-oishare" tabindex="-1"></div>
-      <figcaption class="fig-foot">Nguồn: Castle Labs (OI ngày 17/11/2026); OI của Bulk lấy từ DefiLlama. Số liệu đầy đủ ở Bảng 1.</figcaption>
+      <figcaption class="fig-foot">Nguồn: Castle Labs (OI ngày 23/11/2026); OI của TxFlow và Bulk lấy từ DefiLlama (24/11). Số liệu đầy đủ ở Bảng 1. Ngày 17/11 để so sánh: Hyperliquid $5.54B, Variational $693M, Extended $50M.</figcaption>
     </figure>
 
     <div class="tbl">
-      <div class="tbl-cap"><span class="t">Bảng 1. Ảnh chụp thị trường perp DEX, 17/11/2026</span><span class="s">OI và volume từ Castle Labs, phí/doanh thu 30 ngày từ DefiLlama</span></div>
+      <div class="tbl-cap"><span class="t">Bảng 1. Ảnh chụp thị trường perp DEX, 23–24/11/2026</span><span class="s">OI, thay đổi OI và volume từ Castle Labs (23/11); phí/doanh thu 30 ngày từ DefiLlama (24/11)</span></div>
       <div class="table-wrap">
-        <table class="sticky w-lg">
-          <thead><tr><th>Sàn</th><th class="n">OI</th><th class="n">Thị phần OI</th><th class="n">Volume 7 ngày</th><th class="n">Vol 24h / OI</th><th>Phí hoặc doanh thu 30 ngày</th><th>Token</th></tr></thead>
+        <table class="sticky w-xl">
+          <thead><tr><th>Sàn</th><th class="n">OI</th><th class="n">Thị phần OI</th><th class="n">OI 7 ngày</th><th class="n">OI 30 ngày</th><th class="n">Volume 24h</th><th class="n">Vol 24h / OI</th><th>Phí hoặc doanh thu 30 ngày</th><th>Token</th></tr></thead>
           <tbody>
-            <tr><td><strong>Hyperliquid</strong></td><td class="n">$5.54B</td><td class="n">54%</td><td class="n">$82.6B</td><td class="n">1.7×</td><td>doanh thu $70.0M</td><td><span class="tok live">HYPE</span></td></tr>
-            <tr><td><strong>Aster</strong></td><td class="n">$1.16B</td><td class="n">11%</td><td class="n">$15.0B</td><td class="n">1.6×</td><td>phí $4.45M</td><td><span class="tok live">ASTER</span></td></tr>
-            <tr class="em"><td><strong>Variational</strong></td><td class="n">$693M</td><td class="n">6.7%</td><td class="n">$13.5B</td><td class="n">3.0×</td><td>0 phí (thu qua spread, DefiLlama không theo dõi)</td><td><span class="tok">chưa TGE</span></td></tr>
-            <tr><td><strong>Lighter</strong></td><td class="n">$569M</td><td class="n">5.5%</td><td class="n">$22.3B</td><td class="n">4.5×</td><td>doanh thu $3.54M (+$2.10M ở bản Robinhood Chain)</td><td><span class="tok live">LIT</span></td></tr>
-            <tr><td><strong>GRVT</strong></td><td class="n">$341M</td><td class="n">3.3%</td><td class="n">$3.75B</td><td class="n">1.6×</td><td>không có dữ liệu</td><td><span class="tok live">GRVT</span></td></tr>
-            <tr class="em"><td><strong>QFEX</strong></td><td class="n">$211M</td><td class="n">2.0% <span class="sub">+49%/30 ngày</span></td><td class="n">$3.01B</td><td class="n">2.7×</td><td>không có dữ liệu</td><td><span class="tok">chưa có</span></td></tr>
-            <tr><td><strong>edgeX</strong></td><td class="n">$139M</td><td class="n">1.3%</td><td class="n">$5.10B</td><td class="n">3.3×</td><td>doanh thu $1.41M</td><td><span class="tok live">EDGE</span></td></tr>
-            <tr class="em"><td><strong>Arcus</strong></td><td class="n">$86M</td><td class="n">0.8%</td><td class="n">không có dữ liệu</td><td class="n">không có dữ liệu</td><td>doanh thu $1.63M</td><td><span class="tok">chưa có</span></td></tr>
-            <tr class="em"><td><strong>Extended</strong></td><td class="n">$50M</td><td class="n">0.5% <span class="sub">−48%/30 ngày</span></td><td class="n">$2.28B</td><td class="n"><span class="flag"><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>5.5× cao</span></td><td>phí $1.45M</td><td><span class="tok">chưa TGE</span></td></tr>
-            <tr><td><strong>Pacifica</strong></td><td class="n">$46M</td><td class="n">0.4%</td><td class="n">$5.10B</td><td class="n"><span class="flag"><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>15.2× rất cao</span></td><td>doanh thu $3.47M</td><td><span class="tok">chưa có</span></td></tr>
-            <tr class="em"><td><strong>RISEx</strong></td><td class="n">$34M</td><td class="n">0.3%</td><td class="n">$0.83B</td><td class="n">2.9×</td><td>phí chain RISE $1.38M</td><td><span class="tok">chưa có</span></td></tr>
-            <tr><td><strong>Nado</strong></td><td class="n">$29M</td><td class="n">0.3%</td><td class="n">$3.38B</td><td class="n"><span class="flag"><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>13.4× rất cao</span></td><td>doanh thu $0.87M</td><td><span class="tok">chưa có</span></td></tr>
-            <tr class="em"><td><strong>TxFlow</strong></td><td class="n">$27M</td><td class="n">0.3%</td><td class="n">≈ $1.4B <span class="sub">ước tính từ phí</span></td><td class="n"><span class="flag"><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>≈7× ước tính</span></td><td>doanh thu $1.76M</td><td><span class="tok">chưa có</span></td></tr>
-            <tr class="em"><td><strong>Bulk</strong></td><td class="n">≈ $12M <span class="sub">DefiLlama</span></td><td class="n">—</td><td class="n">$0.29B</td><td class="n">—</td><td>phí $0.48M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr><td><strong>Hyperliquid</strong></td><td class="n">$5.38B</td><td class="n">55%</td><td class="n"><span class="down">−3.5%</span></td><td class="n"><span class="down">−30%</span></td><td class="n">$7.33B</td><td class="n">1.4×</td><td>doanh thu $75.5M</td><td><span class="tok live">HYPE</span></td></tr>
+            <tr><td><strong>Aster</strong></td><td class="n">$1.11B</td><td class="n">11%</td><td class="n"><span class="down">−4.8%</span></td><td class="n"><span class="down">−20%</span></td><td class="n">$1.36B</td><td class="n">1.2×</td><td>phí $4.79M</td><td><span class="tok live">ASTER</span></td></tr>
+            <tr class="em"><td><strong>Variational</strong></td><td class="n">$653M</td><td class="n">6.6%</td><td class="n"><span class="down">−7.9%</span></td><td class="n"><span class="down">−30%</span></td><td class="n">$1.76B</td><td class="n">2.7×</td><td>0 phí (thu qua spread, DefiLlama không theo dõi)</td><td><span class="tok">chưa TGE</span></td></tr>
+            <tr><td><strong>Lighter</strong></td><td class="n">$552M <span class="sub">gồm bản Robinhood</span></td><td class="n">5.6%</td><td class="n"><span class="down">−10%</span></td><td class="n"><span class="down">−25%</span></td><td class="n">$1.43B</td><td class="n">2.6×</td><td>doanh thu $3.72M (+$2.09M ở bản Robinhood Chain)</td><td><span class="tok live">LIT</span></td></tr>
+            <tr><td><strong>GRVT</strong></td><td class="n">$321M</td><td class="n">3.3%</td><td class="n"><span class="down">−6.2%</span></td><td class="n"><span class="down">−26%</span></td><td class="n">—</td><td class="n">—</td><td>không có dữ liệu</td><td><span class="tok live">GRVT</span></td></tr>
+            <tr class="em"><td><strong>QFEX</strong></td><td class="n">$141M <span class="sub">DefiLlama $187M</span></td><td class="n">1.4%</td><td class="n"><span class="down">−21%</span></td><td class="n"><span class="down">−8.6%</span></td><td class="n">—</td><td class="n">—</td><td>không có dữ liệu</td><td><span class="tok">chưa có</span></td></tr>
+            <tr><td><strong>edgeX</strong></td><td class="n">$128M</td><td class="n">1.3%</td><td class="n"><span class="down">−5.3%</span></td><td class="n"><span class="down">−8.5%</span></td><td class="n">$447M</td><td class="n">3.5×</td><td>doanh thu $1.42M</td><td><span class="tok live">EDGE</span></td></tr>
+            <tr><td><strong>Ondo Perps</strong></td><td class="n">$76M</td><td class="n">0.8%</td><td class="n"><span class="down">−1.8%</span></td><td class="n"><span class="down">−28%</span></td><td class="n">$213M</td><td class="n">2.8×</td><td>không có dữ liệu</td><td><span class="tok">chưa có</span></td></tr>
+            <tr class="em"><td><strong>Arcus</strong></td><td class="n">$72M</td><td class="n">0.7%</td><td class="n"><span class="down">−22%</span></td><td class="n"><span class="down">−37%</span></td><td class="n">—</td><td class="n">—</td><td>doanh thu $1.60M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr class="em"><td><strong>Extended</strong></td><td class="n">$46.5M</td><td class="n">0.5%</td><td class="n"><span class="down">−22%</span></td><td class="n"><span class="down">−50%</span></td><td class="n">$162M</td><td class="n">3.5×</td><td>phí $1.35M</td><td><span class="tok">TGE 30/11</span></td></tr>
+            <tr><td><strong>Pacifica</strong></td><td class="n">$42.8M</td><td class="n">0.4%</td><td class="n"><span class="down">−6.4%</span></td><td class="n"><span class="down">−32%</span></td><td class="n">$447M</td><td class="n"><span class="flag"><svg class="ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>10.4× rất cao</span></td><td>doanh thu $3.55M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr class="em"><td><strong>RISEx</strong></td><td class="n">$31.4M</td><td class="n">0.3%</td><td class="n"><span class="down">−8.6%</span></td><td class="n"><span class="down">−24%</span></td><td class="n">—</td><td class="n">—</td><td>phí chain RISE $1.26M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr><td><strong>Nado</strong></td><td class="n">$26.9M</td><td class="n">0.3%</td><td class="n"><span class="down">−12%</span></td><td class="n"><span class="down">−30%</span></td><td class="n">—</td><td class="n">—</td><td>doanh thu $0.77M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr class="em"><td><strong>TxFlow</strong></td><td class="n">≈ $25M <span class="sub">DefiLlama</span></td><td class="n">—</td><td class="n"><span class="down">−14%</span></td><td class="n"><span class="down">−44%</span></td><td class="n">—</td><td class="n">—</td><td>doanh thu $1.99M</td><td><span class="tok">chưa có</span></td></tr>
+            <tr class="em"><td><strong>Bulk</strong></td><td class="n">≈ $10M <span class="sub">DefiLlama</span></td><td class="n">—</td><td class="n"><span class="down">−16%</span></td><td class="n"><span class="down">−38%</span></td><td class="n">—</td><td class="n">—</td><td>phí $0.39M</td><td><span class="tok">chưa có</span></td></tr>
           </tbody>
         </table>
       </div>
       <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
-      <p class="fn">Hàng tô nhạt là dự án chưa có token được phân tích. Vạch cảnh báo đánh dấu Vol/OI từ 5× trở lên (dấu hiệu volume farm, xem P13).</p>
+      <p class="fn">Hàng tô nhạt là dự án chưa có token được phân tích. Tổng OI perp on-chain Castle Labs theo dõi: $9.85B, −27% trong 30 ngày. OI của QFEX lệch mạnh giữa các nguồn (Castle $141M, DefiLlama $187M, CoinGecko khoảng $389M). OI của TxFlow và Bulk, cùng thay đổi 30 ngày của hai sàn này, lấy từ DefiLlama. Castle Labs tự công bố có làm việc với Variational và Ondo. Bảng ngày 17/11 (bản trước) có Vol/OI 7 ngày: Pacifica 15.2×, Nado 13.4×, Extended 5.5×.</p>
     </div>
     <div class="callout note">
       <span class="ic"><svg aria-hidden="true"><use href="#i-info"/></svg></span>
-      <div><p>Ngoài bảng trên: <strong>trade[XYZ]</strong> (giao diện HIP-3 trên Hyperliquid, chủ yếu cổ phiếu và chỉ số) có OI <strong>$4.15B</strong> theo DefiLlama, lớn hơn mọi perp DEX khác trừ chính Hyperliquid.</p></div>
+      <div><p>Ngoài bảng trên: <strong>trade[XYZ]</strong> (giao diện HIP-3 trên Hyperliquid, chủ yếu cổ phiếu và chỉ số) có OI <strong>$4.15B</strong> theo DefiLlama ngày 17/11, lớn hơn mọi perp DEX khác trừ chính Hyperliquid. Polymarket đang cho 34.9% khả năng OI của HIP-3 đạt $5B trong năm 2026.</p></div>
     </div>
   </section>
 
@@ -1164,16 +1497,16 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <div class="sec-head">
       <span class="sec-num">6</span>
       <h2 id="h-ext">Extended (XTEN)</h2>
-      <p class="lede">Points đã kết thúc; việc còn lại là ký claim, cân nhắc hedge và quyết định bán.</p>
+      <p class="lede">TGE ngày 30/11/2026; việc còn lại là ký claim, cân nhắc hedge và quyết định bán.</p>
     </div>
     <div class="proj-hero">
       <div>
-        <div class="proj-title"><h3>Extended</h3><span class="ticker">XTEN</span><span class="pill">Chưa TGE · points đã kết thúc</span></div>
-        <p class="proj-sum">Đội ngũ ổn. Nhưng traction đang giảm, hệ số D1/breakeven chỉ khoảng 1.3–1.9×, và dự án tự phân bổ 5.8% pool.</p>
+        <div class="proj-title"><h3>Extended</h3><span class="ticker">XTEN</span><span class="pill">TGE 30/11/2026 · points đã kết thúc</span></div>
+        <p class="proj-sum">Đội ngũ ổn. Nhưng traction đang giảm (OI −50% trong 30 ngày), hệ số D1/breakeven chỉ khoảng 1.3–1.9×, dự án tự phân bổ 5.8% pool, và pre-market đã giảm khoảng 35% từ đỉnh.</p>
         <div class="mini">
-          <div class="ms"><div class="k">Polymarket median</div><div class="v">≈ $169M</div><div class="d">≈ $184M nếu chắc có launch</div></div>
-          <div class="ms"><div class="k">Pre-market</div><div class="v">$0.20–0.27</div><div class="d">FDV $200–270M</div></div>
-          <div class="ms"><div class="k">FDV D1 cơ sở</div><div class="v">$130–220M</div><div class="d">≈ $0.55–0.95/point</div></div>
+          <div class="ms"><div class="k">Polymarket median (24/11)</div><div class="v">≈ $165M</div><div class="d">18/11: $169M</div></div>
+          <div class="ms"><div class="k">Pre-market Hyperliquid</div><div class="v">$0.189</div><div class="d">FDV ≈ $189M; đỉnh đóng cửa $0.289</div></div>
+          <div class="ms"><div class="k">FDV D1 cơ sở <span class="ann-tag">24/11</span></div><div class="v">$140–200M</div><div class="d">≈ $0.60–0.86/point</div></div>
         </div>
       </div>
       <div class="score">
@@ -1186,8 +1519,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <div class="callout warn">
       <span class="ic"><svg aria-hidden="true"><use href="#i-warn"/></svg></span>
       <div>
-        <h4>Hạn chót: ký điều khoản trước 31/12/2026, 23:59 UTC</h4>
-        <p>Công cụ kiểm tra allocation và Community Distribution Terms đã mở từ 11/11/2026. Ví Starknet phải chỉ định một ví EVM để nhận token.</p>
+        <h4>Ký trước 30/11 để vào đợt chuyển đầu; hạn cuối 31/12/2026, 23:59 UTC</h4>
+        <p>Công cụ kiểm tra allocation và Community Distribution Terms đã mở từ 11–12/11/2026. Ký sau TGE vẫn nhận nhưng theo kiểu cuốn chiếu và có thể phải kiểm tra compliance thêm; phần không ký đến 31/12 chuyển về Ecosystem Fund. Ví Starknet phải chỉ định một ví EVM để nhận token. User EU không giao dịch spot XTEN trên Extended lúc ra mắt (MiCA).</p>
       </div>
     </div>
 
@@ -1198,9 +1531,9 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-box"/></svg></span>Sản phẩm</h4><ul><li>CLOB lai với settlement on-chain.</li><li>Lộ trình hạ tầng: StarkEx, sang Starknet (8/2025), rồi chuyển settlement sang <strong>Arc</strong>, L1 của Circle, ngày 22/10/2026.</li><li>Hơn 400 thị trường, gồm vàng, dầu, FX, S&amp;P và Nasdaq. Đòn bẩy tới 100×.</li></ul></div>
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pie"/></svg></span>Tokenomics (tổng cung 1B XTEN)</h4><ul><li><strong>30% cộng đồng (300M), mở khóa 100% tại TGE.</strong> Trong đó 17.38M (khoảng 5.8% pool) là points do <strong>desk market-making nội bộ</strong> (X10 Ltd) kiếm được từ 11/2024 đến 4/2026.</li><li>20% hệ sinh thái: 150M cho staking, 50M quỹ phát triển (28.6M mở khóa tại TGE).</li><li>50% founders, team và nhà đầu tư, khóa 12 tháng. Nhà đầu tư nhận 25% ở tháng 12, phần còn lại trả dần đến tháng 48. Team trả dần từ tháng 13 đến tháng 48.</li><li>Staking 6 bậc: giảm phí 5–30%, boost vault 0.5–5×, mức gửi vault tối đa tới $2M, unstake mất 7 ngày.</li><li>Whitepaper đã nộp CySEC theo MiCA.</li></ul></div>
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-star"/></svg></span>Points</h4><ul><li>Khoảng 70M points (ước tính cộng đồng; 69.2M đã phát đến 6/10/2026).</li><li>Chương trình <strong>đã kết thúc</strong>.</li><li>Tỷ lệ quy đổi khoảng 4.3 XTEN/point.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>Traction</h4><ul><li>OI đỉnh $189M (28/1/2026), nay $50–51M.</li><li>Volume 7 ngày $2.28B, Vol/OI 5.5×.</li><li>Phí 30 ngày $1.45M (khoảng $17M/năm). Tổng phí đã thu $36.3M.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>Trạng thái</h4><ul><li>Công cụ kiểm tra allocation và điều khoản phân phối mở từ 11/11/2026.</li><li><strong>Hạn ký: 31/12/2026, 23:59 UTC.</strong></li><li>Ví Starknet phải chỉ định một ví EVM để nhận token.</li><li>Chưa công bố ngày TGE; hướng dẫn trước đó là “tháng 11/2026”.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pulse"/></svg></span>Thị trường</h4><ul><li>Pre-market XTEN khoảng $0.20–0.27 trên Hyperliquid, Lighter, edgeX, MEXC (Coinglass ghi $0.1995 ngày 13/11), tương đương FDV $200–270M.</li><li>Polymarket (hạn 31/12/2026): P(&gt;$150M) 57%, P(&gt;$300M) 16.5%, P(&gt;$500M) 5.5%.</li><li>Median khoảng <strong>$169M</strong>, hoặc khoảng $184M nếu giả định chắc chắn có launch (P(launch) khoảng 0.9).</li><li>Diễn biến median: $479M (1/2026), $294M (2), $181M (4), $315M (7), $150M (8), $251M (10), $169M (18/11).</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>Traction</h4><ul><li>OI đỉnh $189M (28/1/2026), nay khoảng $44–47M (−22% trong 7 ngày, −50% trong 30 ngày).</li><li>Volume 24h khoảng $162M (23/11), Vol/OI khoảng 3.5×. Ngày 17/11: volume 7 ngày $2.28B, Vol/OI 5.5×.</li><li>Phí 30 ngày $1.35M (24/11; khoảng $16M/năm). Tổng phí đã thu khoảng $36M.</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>Trạng thái <span class="ann-tag">24/11</span></h4><ul><li><strong>TGE ngày 30/11/2026</strong> (công bố khoảng 21/11 trên X); giờ và sàn niêm yết chưa công bố.</li><li>Ký trước TGE để vào đợt chuyển đầu; ký sau thì nhận cuốn chiếu. <strong>Hạn cuối: 31/12/2026, 23:59 UTC.</strong></li><li>Ví Starknet phải chỉ định một ví EVM để nhận token.</li><li>User EU không giao dịch spot XTEN trên Extended lúc ra mắt (MiCA), nhưng vẫn claim, giữ, stake, chuyển được.</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pulse"/></svg></span>Thị trường <span class="ann-tag">24/11</span></h4><ul><li>Pre-market XTEN trên Hyperliquid $0.189 (FDV ≈ $189M); đỉnh đóng cửa $0.289 (30/10), đáy $0.150. Còn có perp XTEN trên Lighter, edgeX, Aster, Pacifica.</li><li>Polymarket (hạn 31/12/2026): P(&gt;$100M) 81.5%, P(&gt;$150M) 56%, P(&gt;$300M) 12.5%, P(&gt;$500M) 4.5%. P(TGE trước 31/12) 99%.</li><li>Median khoảng <strong>$165M</strong>, thấp hơn pre-market khoảng 13%.</li><li>Diễn biến median: $479M (1/2026), $294M (2), $181M (4), $315M (7), $150M (8), $251M (10), $169M (18/11), $165M (24/11).</li><li>Kèo sàn niêm yết trong 30 ngày (rất mỏng): Kraken 76% (bid 0.47/ask 0.75), Coinbase 41.5%, Bybit 41.5%, OKX 25.5%, Upbit 23.5%, Binance 6.6%, Revolut 4.7%.</li></ul></div>
     </div>
 
     <div class="grid-2">
@@ -1215,10 +1548,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <figure class="fig">
         <div class="fig-head">
           <div class="fig-title">Ladder hiện tại: xác suất FDV D1 vượt từng ngưỡng</div>
-          <div class="fig-sub">Kèo hạn 31/12/2026; giá gồm cả xác suất token có launch kịp. Vạch dọc giữa mỗi thanh là mốc 50%.</div>
+          <div class="fig-sub">Kèo hạn 31/12/2026; giá gồm cả xác suất token có launch kịp (đã 99%). Vạch dọc giữa mỗi thanh là mốc 50%.</div>
         </div>
         <div class="ladder" id="ld-xten"></div>
-        <figcaption class="fig-foot">Polymarket, 18/11/2026 13:40 UTC.</figcaption>
+        <figcaption class="fig-foot">Polymarket, 24/11/2026 khoảng 02:00 UTC. Sổ lệnh rất mỏng (dưới $5.6k trong ±5¢), nên đọc kèm pre-market.</figcaption>
       </figure>
     </div>
 
@@ -1228,8 +1561,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <table class="sticky w-md">
           <thead><tr><th>Phương pháp</th><th>Kết quả</th></tr></thead>
           <tbody>
-            <tr><td><strong>Polymarket nhân hệ số hiệu chỉnh 0.7</strong></td><td>≈ $120–130M</td></tr>
-            <tr><td><strong>Pre-market nhân hệ số hiệu chỉnh 0.9</strong></td><td>≈ $180–240M</td></tr>
+            <tr><td><strong>Polymarket ($165M, 24/11) nhân hệ số hiệu chỉnh 0.7</strong></td><td>≈ $115M (trọng số thấp vì sổ lệnh mỏng)</td></tr>
+            <tr><td><strong>Pre-market ($189M, 24/11) nhân hệ số hiệu chỉnh 0.9</strong></td><td>≈ $170M (ngày 18/11: $180–240M)</td></tr>
             <tr><td><strong>So sánh với FDV D1 / chỉ số 30 ngày trước TGE</strong> của LIT, EDGE, GRVT, BP</td><td>OI khoảng $70M cho $43–227M (trung vị khoảng $52M); volume 30 ngày khoảng $10B cho $74–142M; phí năm hóa $17.4M cho $44–341M. Trung tâm khoảng $100–150M</td></tr>
             <tr><td><strong>Breakeven farmer</strong></td><td>≈ $128M</td></tr>
           </tbody>
@@ -1238,18 +1571,19 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
     </div>
 
-    <h3 class="sub">Kịch bản FDV D1</h3>
+    <h3 class="sub">Kịch bản FDV D1 <span class="ann-tag">cập nhật 24/11</span></h3>
     <div class="scen">
-      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bear</span><span class="fdv">$70–120M</span><span class="pp">≈ $0.30–0.51 mỗi point</span><span class="cond">BTC thủng $60k, niêm yết yếu</span></div>
-      <div class="scn base"><span class="lab"><i style="background:var(--s1)"></i>Base</span><span class="fdv">$130–220M</span><span class="pp">≈ $0.55–0.95 mỗi point</span><span class="cond">Kịch bản cơ sở</span></div>
-      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bull</span><span class="fdv">$250–350M</span><span class="pp">≈ $1.07–1.50 mỗi point</span><span class="cond">Binance hoặc Coinbase spot, narrative Arc/Circle</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bear</span><span class="fdv">$90–130M</span><span class="pp">≈ $0.39–0.56 mỗi point</span><span class="cond">BTC thủng $60k, không có sàn lớn ngày đầu. Ngày 18/11: $70–120M</span></div>
+      <div class="scn base"><span class="lab"><i style="background:var(--s1)"></i>Base</span><span class="fdv">$140–200M</span><span class="pp">≈ $0.60–0.86 mỗi point (≈ $0.73 ở $170M)</span><span class="cond">Neo pre-market $189M nhân 0.9. Ngày 18/11: $130–220M</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bull</span><span class="fdv">$230–300M</span><span class="pp">≈ $0.99–1.29 mỗi point</span><span class="cond">Kraken, Coinbase hoặc Bybit spot ngay ngày đầu, thị trường hồi. Ngày 18/11: $250–350M</span></div>
     </div>
     <p class="muted" style="font-size:14px">Giá trị mỗi point theo FDV, với 300M XTEN chia cho khoảng 70M points:</p>
     <div class="ppts">
-      <div class="ppt"><span class="a">FDV $100M</span><span class="b">$0.43/point</span></div>
-      <div class="ppt mark"><span class="a">FDV $150M</span><span class="b">$0.64/point</span></div>
+      <div class="ppt"><span class="a">FDV $90M</span><span class="b">$0.39/point</span></div>
+      <div class="ppt mark"><span class="a">FDV $140M</span><span class="b">$0.60/point</span></div>
+      <div class="ppt mark"><span class="a">FDV $170M</span><span class="b">$0.73/point</span></div>
       <div class="ppt mark"><span class="a">FDV $200M</span><span class="b">$0.86/point</span></div>
-      <div class="ppt"><span class="a">FDV $250M</span><span class="b">$1.07/point</span></div>
+      <div class="ppt"><span class="a">FDV $230M</span><span class="b">$0.99/point</span></div>
       <div class="ppt"><span class="a">FDV $300M</span><span class="b">$1.29/point</span></div>
     </div>
 
@@ -1257,19 +1591,20 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <div class="card">
         <h4><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Sau TGE</h4>
         <ul>
-          <li>Theo pattern P4, kỳ vọng D30 giảm 25–40%. Đáy có thể rơi vào D35–D115.</li>
+          <li>Theo pattern P4, kỳ vọng D30 giảm 25–40%. Đáy có thể rơi vào D35–D115, tức khoảng đầu tháng 1 đến giữa tháng 3/2027.</li>
           <li>OI đã “cliff” trước TGE nên lực đỡ từ volume yếu. Staking (giảm phí, boost vault) có thể hút bớt một phần cung.</li>
+          <li>TGE rơi đúng vào giai đoạn Extreme Fear, và kỳ vọng của một phần holder rất cao (có người “không bán dưới $1B FDV”), nên áp lực bán khi thực tế không đạt có thể dồn dập.</li>
           <li>D90 kịch bản cơ sở: $70–150M. Đợt cung tiếp theo là cliff 12 tháng, khoảng cuối 2027.</li>
         </ul>
       </div>
       <div class="card">
-        <h4><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>Hành động gợi ý</h4>
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>Hành động gợi ý <span class="ann-tag">24/11</span></h4>
         <ol class="steps">
-          <li>Ký điều khoản trước 31/12. Nếu dùng Starknet, chỉ định ví EVM nhận token.</li>
+          <li>Ký điều khoản trước 30/11 để vào đợt chuyển đầu (hạn cuối 31/12). Nếu dùng Starknet, chỉ định ví EVM nhận token.</li>
           <li>Biết allocation rồi thì cân nhắc hedge, theo một trong hai cách:
             <ul>
-              <li>Short pre-market. Rủi ro: squeeze và funding của pre-market perp.</li>
-              <li>Mua NO ở ngưỡng gần median trên Polymarket, ví dụ NO cho “&gt;$150M” khoảng 43¢, để bảo hiểm kịch bản FDV thấp.</li>
+              <li>Short pre-market trên Hyperliquid quanh $0.19. Funding đang có lợi cho short (khoảng +10%/năm trả cho short), nhưng OI chỉ khoảng $1.7M nên dễ bị squeeze.</li>
+              <li>Mua NO ở ngưỡng gần median trên Polymarket, ví dụ NO cho “&gt;$150M” khoảng 44¢, để bảo hiểm kịch bản FDV thấp.</li>
             </ul>
           </li>
           <li>Mặc định theo dữ liệu: bán phần lớn trong 24–48h đầu.</li>
@@ -1284,42 +1619,42 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <div class="sec-head">
       <span class="sec-num">7</span>
       <h2 id="h-var">Variational (VAR)</h2>
-      <p class="lede">Mạnh nhất nhóm chưa TGE, nhưng float 32% mở khóa ngay ngày đầu.</p>
+      <p class="lede">Mạnh nhất nhóm chưa TGE; vừa được định giá $1.5B ở vòng Series B, nhưng float 32% mở khóa ngay ngày đầu.</p>
     </div>
     <div class="proj-hero">
       <div>
-        <div class="proj-title"><h3>Variational</h3><span class="ticker">VAR</span><span class="pill">Chưa TGE · dự kiến Q4/2026</span></div>
-        <p class="proj-sum">Cao nhất nhóm chưa TGE: đứng thứ 2–3 về volume, có doanh thu spread thật, Series A $50M do Dragonfly dẫn, và cam kết dùng 100% doanh thu treasury để buyback.</p>
+        <div class="proj-title"><h3>Variational</h3><span class="ticker">VAR</span><span class="pill">Chưa TGE · Polymarket 70.6% trước 31/12</span></div>
+        <p class="proj-sum">Cao nhất nhóm chưa TGE: đứng thứ 3 về OI, có doanh thu spread thật, Series B $110M ở định giá $1.5B do Bain Capital Crypto dẫn (18/11), và cam kết dùng 100% doanh thu treasury để buyback.</p>
         <div class="mini">
-          <div class="ms"><div class="k">Polymarket median</div><div class="v">≈ $930–950M</div><div class="d">đỉnh $1.27B (3/10)</div></div>
-          <div class="ms"><div class="k">Points</div><div class="v">≈ 10.5M</div><div class="d">≈ 11.1M nếu TGE 31/12</div></div>
-          <div class="ms"><div class="k">FDV D1 cơ sở</div><div class="v">$0.6–1.0B</div><div class="d">≈ $17–29/point</div></div>
+          <div class="ms"><div class="k">Polymarket median (24/11)</div><div class="v">≈ $1.24B</div><div class="d">18/11: $938M; đỉnh 19/11 ≈ $1.35B</div></div>
+          <div class="ms"><div class="k">Points</div><div class="v">≈ 10.6M</div><div class="d">≈ 10.8–11.1M nếu TGE cuối tháng 12</div></div>
+          <div class="ms"><div class="k">FDV D1 cơ sở <span class="ann-tag">24/11</span></div><div class="v">$0.8–1.3B</div><div class="d">≈ $24–39/point</div></div>
         </div>
       </div>
       <div class="score">
-        <span class="lab">Điểm scorecard</span>
-        <div class="row"><span class="big">3.70</span><span class="of">/ 5</span></div>
-        <div class="tr" role="img" aria-label="3.70 trên 5"><i style="width:74%"></i></div>
-        <span class="lab">Cao nhất trong 7 dự án chưa TGE</span>
+        <span class="lab">Điểm scorecard (24/11)</span>
+        <div class="row"><span class="big">3.85</span><span class="of">/ 5</span></div>
+        <div class="tr" role="img" aria-label="3.85 trên 5"><i style="width:77%"></i></div>
+        <span class="lab">Cao nhất trong 7 dự án chưa TGE; trước đó 3.70</span>
       </div>
     </div>
 
     <h3 class="sub">Hồ sơ</h3>
     <div class="facts">
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-team"/></svg></span>Đội ngũ</h4><ul><li>Lucas Schuermann (CEO) và Edward Yu, nhiều năm làm quant và market making ở quỹ.</li><li>Engine định giá OLP đã phát triển hơn 7 năm.</li><li>Công ty đặt ở Cayman.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-coin"/></svg></span>Vốn (tổng hơn $60M, định giá không công bố)</h4><ul><li>Seed $10.3M (10/2024), Bain Capital Crypto và Peak XV đồng dẫn.</li><li>Series A $50M (20/5/2026), Dragonfly dẫn, có Bain và Coinbase Ventures.</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-coin"/></svg></span>Vốn (tổng khoảng $170M) <span class="ann-tag">24/11</span></h4><ul><li>Seed $10.3M (10/2024), Bain Capital Crypto và Peak XV đồng dẫn.</li><li>Series A $50M (20/5/2026), Dragonfly dẫn, có Bain và Coinbase Ventures.</li><li><strong>Series B $110M ở định giá $1.5B (18/11/2026)</strong>, Bain Capital Crypto dẫn; Dragonfly, HSG, Peak XV, 50T Funds tham gia. Chưa rõ pre hay post-money, có token warrant hay không.</li><li>Tiền dùng để nâng trần OI trên Omni (cap swap ban đầu khoảng $10M mỗi thị trường, mục tiêu từ $50M trở lên) và thêm hàng trăm thị trường TradFi.</li></ul></div>
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-box"/></svg></span>Sản phẩm</h4><ul><li><strong>Omni (retail):</strong> RFQ, 0 phí maker/taker. OLP là đối ứng duy nhất và hedge ra bên ngoài. Đòn bẩy tới 50×.</li><li><strong>Pro (tổ chức):</strong> RFQ nhiều market maker, đang ở giai đoạn waitlist.</li><li>Khoảng 450–500 thị trường. Hàng hóa (vàng, bạc, đồng, WTI) có từ 5/2026, cùng chỉ số, cổ phiếu và pre-IPO perps. Khoảng <strong>57–70% volume là TradFi</strong>.</li><li>Có chương trình hoàn lỗ (loss refund) với xác suất 1–5%.</li></ul></div>
       <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pie"/></svg></span>Tokenomics</h4><ul><li><strong>32% Genesis airdrop, mở khóa 100%.</strong> Để claim cần ít nhất 1 point và phải ký điều khoản. Token không ai claim sẽ bị burn.</li><li>18% foundation.</li><li>50% team và nhà đầu tư: khóa 12 tháng, sau đó trả dần ít nhất 3 năm.</li><li><strong>100% doanh thu treasury dùng để buyback và burn.</strong></li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-star"/></svg></span>Points</h4><ul><li>3M retro (17/12/2025) cộng 150k mỗi tuần.</li><li>Tổng 9.15M đến 25/9, khoảng 10.5M giữa tháng 11, khoảng 11.1M nếu TGE vào 31/12.</li><li>Mỗi tuần pha loãng khoảng 1.4%.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>Traction</h4><ul><li>Đỉnh: 5 ngày 21–25/9 đạt $17.4B volume (ngày cao nhất $4.02B), thị phần 14.95%, đứng <strong>thứ 2 sau Hyperliquid</strong>.</li><li>OI đỉnh $1.15B (6/10), nay $693M (−29%/30 ngày). Volume 7 ngày $13.5B, Vol/OI khoảng 3×.</li><li>Spread gộp khoảng $119M/năm (9/2026). Treasury nhận 20%, khoảng $24M/năm, và tỷ lệ này “có thể thay đổi”.</li></ul></div>
-      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pulse"/></svg></span>Polymarket (hạn 2027)</h4><ul><li>Median khoảng <strong>$930–950M</strong>: P(&gt;$500M) 88.5%, P(&gt;$800M) 61.5%, P(&gt;$1B) 44.5%, P(&gt;$2B) 12.5%.</li><li>Diễn biến median: $235M (4/2026), $504M (5, sau Series A), $906M (8), đỉnh $1.27B (3/10), $1.12B (14/11), khoảng $0.95B (18/11).</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-star"/></svg></span>Points</h4><ul><li>3M retro (17/12/2025) cộng 150k mỗi tuần.</li><li>Tổng 9.15M đến 25/9, ít nhất 10.2M sau đợt 13/11, khoảng 10.6M hiện tại; khoảng 10.8–11.1M nếu TGE cuối tháng 12.</li><li>Mỗi tuần pha loãng khoảng 1.4%.</li><li>Giá OTC points khoảng $40–48 (sau Series B; không rõ desk).</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-chart"/></svg></span>Traction <span class="ann-tag">24/11</span></h4><ul><li>Đỉnh: 5 ngày 21–25/9 đạt $17.4B volume (ngày cao nhất $4.02B), thị phần 14.95%, đứng <strong>thứ 2 sau Hyperliquid</strong>.</li><li>OI đỉnh $1.15B (6/10), nay khoảng $645–653M (−30% trong 30 ngày). Volume 24h khoảng $1.76B (23/11), Vol/OI khoảng 2.7×.</li><li>Công ty tự công bố (18/11): hơn $475B volume tích lũy, OI hơn $1.3B, hơn 100k tài khoản, hơn 550 thị trường, hơn $80B volume swap. Con số OI này nhiều khả năng tính cả phía OLP.</li><li>Spread gộp khoảng $119M/năm (9/2026). Treasury nhận 20%, khoảng $24M/năm, và tỷ lệ này “có thể thay đổi”. Bloomberg đưa doanh thu ròng năm hóa khoảng $75M.</li></ul></div>
+      <div class="fact"><h4><span class="fi"><svg aria-hidden="true"><use href="#i-pulse"/></svg></span>Polymarket (hạn 2027) <span class="ann-tag">24/11</span></h4><ul><li>Median khoảng <strong>$1.24B</strong>: P(&gt;$500M) 90.5%, P(&gt;$800M) 75.5%, P(&gt;$1B) 66%, P(&gt;$2B) 15.2%, P(&gt;$3B) 8.6%.</li><li>P(TGE trước 31/12/2026) 70.6%; trước 30/11 chỉ 1.6%.</li><li>Diễn biến median: $235M (4/2026), $504M (5, sau Series A), $906M (8), đỉnh $1.27B (3/10), khoảng $0.94B (18/11), khoảng $1.35B (19/11, sau Series B), khoảng $1.24B (24/11).</li></ul></div>
     </div>
 
     <div class="grid-2">
       <figure class="fig">
         <div class="fig-head">
           <div class="fig-title">Median FDV ngụ ý của Variational trên Polymarket</div>
-          <div class="fig-sub">Theo thời gian, thang log. Tăng mạnh sau Series A (5/2026), đỉnh đầu tháng 10, sau đó giảm dần.</div>
+          <div class="fig-sub">Theo thời gian, thang log. Tăng mạnh sau Series A (5/2026), đỉnh đầu tháng 10, giảm dần, rồi bật lại sau Series B (18/11).</div>
         </div>
         <div class="chart" id="c-var-tl" tabindex="0" aria-label="Biểu đồ median FDV ngụ ý của Variational trên Polymarket theo thời gian"></div>
         <figcaption class="fig-foot">Nguồn: Polymarket, lịch sử giá CLOB. Các mốc chính có trong mục Polymarket ở trên.</figcaption>
@@ -1330,7 +1665,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <div class="fig-sub">Kèo hạn 31/12/2027. Vạch dọc giữa mỗi thanh là mốc 50%.</div>
         </div>
         <div class="ladder" id="ld-var"></div>
-        <figcaption class="fig-foot">Polymarket, 18/11/2026 13:40 UTC.</figcaption>
+        <figcaption class="fig-foot">Polymarket, 24/11/2026 khoảng 02:00 UTC. Sổ lệnh: tường mua khoảng $20.8k ở &gt;$800M, tường bán khoảng $40k ở &gt;$1B (trong ±5¢).</figcaption>
       </figure>
     </div>
 
@@ -1340,9 +1675,12 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <table class="sticky w-md">
           <thead><tr><th>Phương pháp</th><th>Kết quả</th></tr></thead>
           <tbody>
-            <tr><td><strong>Polymarket nhân 0.6–0.7</strong> (thiên lệch trung bình của nhóm)</td><td>≈ $560–670M</td></tr>
-            <tr><td><strong>Polymarket nhân 0.9</strong> (sai số kiểu Lighter, cho dự án top đầu)</td><td>≈ $840M</td></tr>
-            <tr><td><strong>So sánh theo OI</strong> (khoảng $850M nhân bội số 0.61–3.24, trung vị 0.74)</td><td>$520M–2.75B (trung vị khoảng $630M)</td></tr>
+            <tr><td><strong>Neo vòng Series B $1.5B nhân 0.6–1.0</strong> <span class="ann-tag">mới</span> (Lighter TGE ở 1.8 lần vòng cuối, nhưng thị trường đang Extreme Fear)</td><td>$0.9–1.5B</td></tr>
+            <tr><td><strong>Polymarket ($1.24B, 24/11) nhân 0.6–0.7</strong> (thiên lệch trung bình của nhóm)</td><td>≈ $750–870M (ngày 18/11: $560–670M)</td></tr>
+            <tr><td><strong>Polymarket ($1.24B) nhân 0.85–0.95</strong> (sai số kiểu Lighter, cho dự án top đầu)</td><td>≈ $1.05–1.18B (ngày 18/11: ≈ $840M)</td></tr>
+            <tr><td><strong>OTC points $40–48</strong> <span class="ann-tag">mới</span> (10.6–10.8M points)</td><td>≈ $1.33–1.62B; OTC thường cao hơn thực tế</td></tr>
+            <tr><td><strong>Doanh thu ròng khoảng $75M/năm nhân 12–18 lần</strong> <span class="ann-tag">mới</span> (số của Bloomberg, chưa kiểm chứng)</td><td>≈ $0.9–1.35B</td></tr>
+            <tr><td><strong>So sánh theo OI phía trader</strong> (khoảng $650M nhân bội số 0.61–3.24, trung vị 0.74)</td><td>$400M–2.1B (trung vị khoảng $480M); ngày 18/11 dùng $850M ra trung vị $630M</td></tr>
             <tr><td><strong>So sánh theo volume 30 ngày</strong> (khoảng $58B nhân 0.0074–0.0142)</td><td>$430–820M</td></tr>
             <tr><td><strong>Doanh thu treasury $24M nhân 20–40 lần</strong> (LIT hiện khoảng 41×, EDGE khoảng 16×)</td><td>$480–950M</td></tr>
             <tr><td><strong>Mô hình VAR·EXT tracker trong repo</strong> (10/2026)</td><td>≈ $705M</td></tr>
@@ -1354,19 +1692,19 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
 
     <h3 class="sub">Kịch bản FDV D1</h3>
     <div class="scen">
-      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bear</span><span class="fdv">$350–550M</span><span class="pp">≈ $10–16 mỗi point</span><span class="cond">Risk-off kéo dài, lo ngại OLP thiếu minh bạch</span></div>
-      <div class="scn base"><span class="lab"><i style="background:var(--s1)"></i>Base</span><span class="fdv">$600M–1.0B</span><span class="pp">≈ $17–29 mỗi point (≈ $23 ở $800M)</span><span class="cond">Trung tâm khoảng $800M</span></div>
-      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bull</span><span class="fdv">$1.2–1.8B</span><span class="pp">≈ $35–52 mỗi point</span><span class="cond">Thị trường hồi, niêm yết tier-1, buyback chạy rõ</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bear</span><span class="fdv">$450–700M</span><span class="pp">≈ $13–21 mỗi point</span><span class="cond">Risk-off kéo dài, lo ngại OLP thiếu minh bạch. Ngày 18/11: $350–550M</span></div>
+      <div class="scn base"><span class="lab"><i style="background:var(--s1)"></i>Base</span><span class="fdv">$800M–1.3B</span><span class="pp">≈ $24–39 mỗi point (≈ $31 ở $1.05B)</span><span class="cond">Tâm khoảng $1.05B, dưới giá vòng B. Ngày 18/11: $600M–1.0B</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bull</span><span class="fdv">$1.5–2.2B</span><span class="pp">≈ $44–65 mỗi point</span><span class="cond">Thị trường hồi, niêm yết tier-1, public chấp nhận giá vòng B. Ngày 18/11: $1.2–1.8B</span></div>
     </div>
-    <p class="muted" style="font-size:14px">Giá trị mỗi point theo FDV, với 32% cung chia cho khoảng 11.1M points:</p>
+    <p class="muted" style="font-size:14px">Giá trị mỗi point theo FDV, với 32% cung chia cho khoảng 10.8M points (dự kiến lúc TGE cuối tháng 12):</p>
     <div class="ppts">
-      <div class="ppt"><span class="a">FDV $400M</span><span class="b">$11.5/point</span></div>
-      <div class="ppt mark"><span class="a">FDV $600M</span><span class="b">$17.3/point</span></div>
-      <div class="ppt mark"><span class="a">FDV $800M</span><span class="b">$23.1/point</span></div>
-      <div class="ppt mark"><span class="a">FDV $1B</span><span class="b">$28.8/point</span></div>
-      <div class="ppt"><span class="a">FDV $1.2B</span><span class="b">$34.6/point</span></div>
-      <div class="ppt"><span class="a">FDV $1.5B</span><span class="b">$43.2/point</span></div>
-      <div class="ppt"><span class="a">FDV $2B</span><span class="b">$57.7/point</span></div>
+      <div class="ppt"><span class="a">FDV $450M</span><span class="b">$13.3/point</span></div>
+      <div class="ppt"><span class="a">FDV $700M</span><span class="b">$20.7/point</span></div>
+      <div class="ppt mark"><span class="a">FDV $800M</span><span class="b">$23.7/point</span></div>
+      <div class="ppt mark"><span class="a">FDV $1B</span><span class="b">$29.6/point</span></div>
+      <div class="ppt mark"><span class="a">FDV $1.3B</span><span class="b">$38.5/point</span></div>
+      <div class="ppt"><span class="a">FDV $1.5B</span><span class="b">$44.4/point</span></div>
+      <div class="ppt"><span class="a">FDV $2B</span><span class="b">$59.3/point</span></div>
     </div>
 
     <div class="grid-2">
@@ -1374,7 +1712,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <h4><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Sau TGE</h4>
         <ul>
           <li>32% mở khóa là float lớn nhất nhóm, nên áp lực bán tuần đầu sẽ mạnh.</li>
-          <li>Buyback khoảng $24M/năm chỉ bằng khoảng 3%/năm của FDV $800M.</li>
+          <li>Nhà đầu tư vòng B vào ở $1.5B và bị khóa 12 tháng. Polymarket chỉ cho khoảng 36% khả năng FDV D1 vượt mức này, tức nhiều khả năng public mua rẻ hơn VC.</li>
+          <li>Buyback khoảng $24M/năm chỉ bằng khoảng 2–3%/năm của FDV $0.8–1.3B.</li>
           <li>Nếu points dừng, OI có thể giảm 40–60% trong 90 ngày (P6). Tuy vậy, mô hình 0 phí cộng TradFi có thể giữ volume tốt hơn Extended hay edgeX.</li>
           <li>D90 kịch bản cơ sở: $350–700M.</li>
           <li>Catalyst có thể giúp re-rating: ra mắt Pro, mở OLP cho cộng đồng gửi vốn, niêm yết tier-1, buyback minh bạch on-chain.</li>
@@ -1385,6 +1724,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <ul>
           <li>OLP là đối ứng duy nhất và không công bố vị thế.</li>
           <li>Có last-look khi thị trường biến động mạnh.</li>
+          <li>Theo CryptoSlate (21/11): vị thế có thể bị đóng cưỡng bức ở giá settlement khi OLP thiếu margin trong biến động cực đoan, kể cả khi trader đủ ký quỹ.</li>
+          <li>Nếu OLP mất khả năng thanh toán, phần lãi từ đó trở đi (kể cả đã chốt) có thể không được trả.</li>
+          <li>Swap chỉ giao dịch ngày thường, đóng cuối tuần; lệnh và thanh lý chờ đến khi mở.</li>
+          <li>OI toàn sàn có tính phía OLP, nên so OI với sàn khác cần dùng số phía trader (khoảng $650M).</li>
           <li>Chặn user ở Mỹ và Canada.</li>
           <li>50% thuộc insider.</li>
         </ul>
@@ -1393,9 +1736,9 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <div class="card">
       <h4><svg class="ico" aria-hidden="true"><use href="#i-flag"/></svg>Hành động gợi ý</h4>
       <ol class="steps">
-        <li>Chỉ farm tiếp khi chi phí mỗi point (spread cộng funding) thấp hơn khoảng $17–20, tức đã chiết khấu so với kịch bản cơ sở. Nhớ mỗi tuần points bị pha loãng khoảng 1.4%.</li>
+        <li>Chỉ farm tiếp khi chi phí mỗi point (spread cộng funding) thấp hơn khoảng $25–30 (ngày 18/11 là $17–20; nâng theo kịch bản mới). Nhớ mỗi tuần points bị pha loãng khoảng 1.4%, và TGE nhiều khả năng chỉ còn 3–5 tuần.</li>
         <li>Ưu tiên cặp có spread thấp. Ví dụ, NDX từng được báo giá 0.68 bps ở quy mô $1M.</li>
-        <li>Muốn khóa một phần giá trị: mua NO cho “&gt;$1B” (khoảng 55.5¢).</li>
+        <li>Muốn khóa một phần giá trị: mua NO cho “&gt;$1B” (khoảng 34¢ ngày 24/11), hoặc bán một phần points OTC ở $40–48 nếu có escrow uy tín (cao hơn mức Polymarket ngụ ý khoảng $37/point).</li>
         <li>Ký điều khoản claim ngay khi mở.</li>
       </ol>
     </div>
@@ -1421,7 +1764,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <li><span class="k-line" style="background:var(--s2);height:4px"></span>Vùng pre-market</li>
       </ul>
       <div class="chart" id="c-val" tabindex="-1"></div>
-      <figcaption class="fig-foot">Ước tính của mình, xem Bảng 7 và mục 6–7. QFEX: kịch bản bear là “không có token”.</figcaption>
+      <figcaption class="fig-foot">Ước tính của mình, xem Bảng 7 và mục 6–7; Variational và Extended đã cập nhật ngày 24/11 (chấm cam là median Polymarket 24/11, vạch cam là vùng pre-market 10 ngày qua). QFEX: kịch bản bear là “không có token”.</figcaption>
     </figure>
 
     <div class="tbl">
@@ -1433,13 +1776,13 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
             <tr><td><strong>Kiến trúc</strong></td><td>Perp DEX chủ lực trên RISE (Ethereum L2 tốc độ cao)</td><td>L1 riêng, gồm perps, spot, prediction</td><td>CLOB tích hợp vào validator Solana (fork Jito-Agave)</td><td>Ứng dụng trên Robinhood Chain (L2 dựa trên Arbitrum)</td><td>Sàn tập trung (CLOB + clearing), lưu ký tại BitGo, bắt buộc KYC</td></tr>
             <tr><td><strong>Đội ngũ</strong></td><td>RISE Labs (CEO Sam Battenally) cùng team BSX (mua lại 11/2025)</td><td>Gần như ẩn danh (một nguồn nêu Matt Hu, Harrison Rea, Jack Wang)</td><td>North Star Labs</td><td>Eddie Zhang (CEO); Antonio Juliano trong hội đồng quản trị; ấp ủ tại dYdX Labs</td><td>Cựu Tower, Citadel, Jump, HRT, Optiver, Jane Street</td></tr>
             <tr><td><strong>Vốn</strong></td><td>khoảng $8M (Galaxy dẫn; angel Vitalik, Stani Kulechov)</td><td>Không VC, không phân bổ cho nhà đầu tư</td><td>Seed $8M (6MV và Robot dẫn; Wintermute, Big Brain, Anatoly)</td><td>Robinhood Crypto đầu tư</td><td>Seed $9.5M ở định giá $95M (General Catalyst, YC; Paul Graham)</td></tr>
-            <tr><td><strong>Points</strong></td><td>Ignite S1: 200k/tuần từ cuối 7/2026, kết thúc muộn nhất Q2/2027. 100% RISE points dành cho user RISEx. 1.5% cung RISE dành cho holder BSX</td><td>S1 từ 12/10/2026: 1.25M/tuần cho trader (82% ngân sách) cộng 488k/tháng quỹ growth. Kết thúc muộn nhất Q1/2027. Chỉ tính perps</td><td>AURA = USDC gửi trước nhân thời gian (cộng stake SOL, referral). Team nói 30% cung dành cho user</td><td>S1 từ 1/10/2026, khoảng 250k/tuần</td><td>Không có points chính thức; tin đồn “Season 0”</td></tr>
+            <tr><td><strong>Points</strong></td><td>Ignite S1: 200k/tuần từ cuối 7/2026, kết thúc muộn nhất Q2/2027, khoảng 6.2k tài khoản nhận mỗi tuần. 100% RISE points dành cho user RISEx. 1.5% cung RISE dành cho holder BSX</td><td>S1 từ 12/10/2026: 1.25M/tuần cho trader (82% ngân sách) cộng 488k/tháng quỹ growth, khoảng 6.1k tài khoản mỗi epoch; ngân sách S1 khoảng 36.6M. Kết thúc muộn nhất Q1/2027. Chỉ tính perps</td><td>Mainnet từ 5/9: pre-deposit đã chuyển thành margin; AURA nay đến từ volume, giữ BulkSOL và referral. Team nói 30% cung dành cho user</td><td>S1 từ 1/10/2026, khoảng 250k/tuần; điều khoản ghi rõ không đảm bảo có TGE</td><td>Không có points chính thức; tin đồn “Season 0”</td></tr>
             <tr><td><strong>Token</strong></td><td>Chưa công bố</td><td>Chưa xác nhận</td><td>Chưa có (30% “để dành” cho user)</td><td>“Đã xác nhận”, có phần cho cộng đồng dYdX</td><td>Chưa có</td></tr>
-            <tr><td><strong>OI (17/11)</strong></td><td class="nw">$34M (đỉnh $45M)</td><td class="nw">$27–28M (đỉnh $48M)</td><td class="nw">khoảng $12M</td><td class="nw">$84–86M (đỉnh $124M)</td><td><strong>$197–211M (+49%/30 ngày)</strong></td></tr>
-            <tr><td><strong>Phí hoặc doanh thu 30 ngày</strong></td><td>$1.38M (phí chain RISE)</td><td>$1.76M (khoảng $21M/năm)</td><td>$0.48M</td><td>$1.63M (khoảng $20M/năm)</td><td>không có dữ liệu</td></tr>
-            <tr><td><strong>Polymarket</strong></td><td>RISE có token trước 31/12/2026: 11%; RISEx: 2.5%; trước 30/6/2027: khoảng 34–40%</td><td>—</td><td>Trước 31/12/2026: 6%; trước 30/6/2027: 29.5%</td><td>—</td><td>Launch và FDV &gt; $50M trước hết 2027: 63.5%; &gt; $200M: 48%; &gt; $500M: 26.5% (kèo mỏng)</td></tr>
+            <tr><td><strong>OI (23–24/11)</strong> <span class="sub">17/11 trong ngoặc</span></td><td class="nw">$31M ($34M; đỉnh $45M)</td><td class="nw">$25M ($27–28M; đỉnh $48M)</td><td class="nw">khoảng $10M ($12M)</td><td class="nw">$72–75M ($84–86M; đỉnh $124M)</td><td><strong>$141–187M</strong> (Castle/DefiLlama; $197–211M; −5% đến −21% trong 7 ngày)</td></tr>
+            <tr><td><strong>Phí hoặc doanh thu 30 ngày</strong> <span class="sub">24/11</span></td><td>$1.26M (phí chain RISE)</td><td>$1.99M (khoảng $24M/năm)</td><td>$0.39M</td><td>$1.85M phí, $1.60M doanh thu (khoảng $19M/năm)</td><td>không có dữ liệu</td></tr>
+            <tr><td><strong>Polymarket</strong> <span class="sub">24/11</span></td><td>RISE có token trước 31/12/2026: 11%; RISEx: 1.9%. Trước 30/6/2027: RISE 22.5%, RISEx 38.5%</td><td>—</td><td>Trước 31/12/2026: 1.8%; trước 30/6/2027: 16.5% (18/11: 29.5%)</td><td>—</td><td>Launch và FDV &gt; $50M trước hết 2027: 58.5%; &gt; $200M: 51%; &gt; $500M: 30.5% (kèo mỏng)</td></tr>
             <tr><td><strong>FDV D1 ước tính</strong> <span class="sub">bear / base / bull</span></td><td>$80–150M / <strong>$200–400M</strong> / $600M–1B</td><td>$30–80M / <strong>$100–250M</strong> / trên $400M</td><td>$50–100M / <strong>$150–300M</strong> / trên $500M</td><td>$100–200M / <strong>$300–600M</strong> / trên $1B</td><td>không có token / <strong>$200–500M</strong> / khoảng $1B</td></tr>
-            <tr><td><strong>Điểm</strong></td><td><span class="meter"><b>2.85</b><span class="tr"><i style="width:57%"></i></span></span></td><td><span class="meter"><b>2.55</b><span class="tr"><i style="width:51%"></i></span></span></td><td><span class="meter"><b>2.55</b><span class="tr"><i style="width:51%"></i></span></span></td><td><span class="meter"><b>3.00</b><span class="tr"><i style="width:60%"></i></span></span></td><td><span class="meter"><b>2.95</b><span class="tr"><i style="width:59%"></i></span></span></td></tr>
+            <tr><td><strong>Điểm</strong> <span class="sub">24/11</span></td><td><span class="meter"><b>2.75</b><span class="tr"><i style="width:55%"></i></span></span></td><td><span class="meter"><b>2.55</b><span class="tr"><i style="width:51%"></i></span></span></td><td><span class="meter"><b>2.55</b><span class="tr"><i style="width:51%"></i></span></span></td><td><span class="meter"><b>3.00</b><span class="tr"><i style="width:60%"></i></span></span></td><td><span class="meter"><b>2.95</b><span class="tr"><i style="width:59%"></i></span></span></td></tr>
           </tbody>
         </table>
       </div>
@@ -1450,12 +1793,12 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <article class="ngc" id="ng-risex">
         <div class="ngc-head">
           <div><div class="ngc-name">8.1 RISEx</div><div class="ngc-tag">Perp DEX chủ lực trên RISE (Ethereum L2) · Galaxy, Vitalik, Stani</div></div>
-          <div class="ngc-score"><span class="big">2.85 <small>/ 5</small></span><span class="tr" role="img" aria-label="2.85 trên 5"><i style="width:57%"></i></span></div>
+          <div class="ngc-score"><span class="big">2.75 <small>/ 5</small></span><span class="tr" role="img" aria-label="2.75 trên 5"><i style="width:55%"></i></span></div>
         </div>
-        <div class="ngc-kv"><span>OI <b>$34M</b></span><span>Points <b>200k/tuần</b></span><span>Token trước 30/6/2027 <b>≈ 34–40%</b></span><span>FDV base <b>$200–400M</b></span></div>
+        <div class="ngc-kv"><span>OI <b>$31M</b></span><span>Points <b>200k/tuần</b></span><span>RISEx token trước 30/6/2027 <b>38.5%</b></span><span>FDV base <b>$200–400M</b></span></div>
         <div class="blocks">
           <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Tích hợp dọc giữa hạ tầng và ứng dụng: L2 tốc độ cao cộng orderbook. Đây là cách Hyperliquid làm, nhưng RISE làm trên Ethereum.</li><li>Có Galaxy, Vitalik, Stani đứng sau.</li><li>Mua lại BSX, một perp DEX trên Base với hơn $15B volume.</li><li>S1 vừa bắt đầu, phát cố định 200k points/tuần, mainnet có giới hạn truy cập. Ít đối thủ hơn so với farm công khai.</li></ul></div>
-          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Token nhiều khả năng là token của chain. Giá trị phụ thuộc vào việc chain có người dùng ngoài RISEx hay không.</li><li>Vốn gọi nhỏ, ảnh hưởng tới hỗ trợ market making và niêm yết.</li><li>TGE nhiều khả năng sau giữa năm 2027.</li></ul></div>
+          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Token nhiều khả năng là token của chain. Giá trị phụ thuộc vào việc chain có người dùng ngoài RISEx hay không.</li><li>Vốn gọi nhỏ, ảnh hưởng tới hỗ trợ market making và niêm yết.</li><li>TGE nhiều khả năng sau giữa năm 2027.</li><li><strong>Sự cố XLP vault (8/2026):</strong> mất 673k USDC từ một chiến lược RWA do lỗi cấu hình (tồn tại từ 13/7). Dự án nói tiền của người gửi không bị ảnh hưởng, đã bù bằng phí tháng 7 và treo thưởng 20% (khoảng 134.6k USDC) để kẻ tấn công trả lại phần còn lại.</li><li>Volume có thể bị thổi phồng bởi các cuộc thi thưởng tiền mặt (perpfinder); OI nhỏ so với volume.</li></ul></div>
           <div class="blk"><h5><svg aria-hidden="true"><use href="#i-bulb"/></svg>Ví dụ tính giá trị point</h5><ul><li>Giả định minh họa: S1 có khoảng 8–10M points.</li><li>Nếu S1 nhận 10% cung và FDV là $300M, mỗi point đáng khoảng $3–4.</li><li>Hãy thay tỷ lệ % và FDV thật khi dự án công bố.</li></ul></div>
         </div>
       </article>
@@ -1465,9 +1808,9 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <div><div class="ngc-name">8.2 TxFlow</div><div class="ngc-tag">L1 riêng · không VC · perps, spot, prediction</div></div>
           <div class="ngc-score"><span class="big">2.55 <small>/ 5</small></span><span class="tr" role="img" aria-label="2.55 trên 5"><i style="width:51%"></i></span></div>
         </div>
-        <div class="ngc-kv"><span>OI <b>$27–28M</b></span><span>Doanh thu <b>≈ $21M/năm</b></span><span>Points <b>1.25M/tuần</b></span><span>FDV base <b>$100–250M</b></span></div>
+        <div class="ngc-kv"><span>OI <b>$25M</b></span><span>Doanh thu <b>≈ $24M/năm</b></span><span>Points <b>1.25M/tuần</b></span><span>FDV base <b>$100–250M</b></span></div>
         <div class="blocks">
-          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Câu chuyện “L1 riêng, không VC, không phân bổ cho nhà đầu tư” giống Hyperliquid, nên phần cộng đồng có thể lớn.</li><li>Doanh thu khoảng $21M/năm khi vẫn chỉ cho vào bằng mã mời, khá ấn tượng.</li><li>Hơn 150 cặp, gồm crypto, cổ phiếu, FX, pre-IPO.</li><li>Points chấm theo cả volume, OI, thời gian hoạt động, phí và TVL, nên khó wash hơn.</li></ul></div>
+          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Câu chuyện “L1 riêng, không VC, không phân bổ cho nhà đầu tư” giống Hyperliquid, nên phần cộng đồng có thể lớn.</li><li>Doanh thu khoảng $21M/năm khi vẫn chỉ cho vào bằng mã mời, khá ấn tượng.</li><li>Hơn 150 cặp, gồm crypto, cổ phiếu, FX, pre-IPO.</li><li>Points chấm theo cả volume, OI, thời gian hoạt động, phí và TVL, nên khó wash hơn.</li><li>Mỗi epoch S1 có khoảng 6.1k tài khoản nhận points; ngân sách S1 khoảng 36.6M points (không phải 40M như nhiều người nhắc).</li></ul></div>
           <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Đội ngũ gần như ẩn danh, không có backer hỗ trợ niêm yết hay market making.</li><li>Token chưa được xác nhận.</li><li>Vol/OI ước tính khoảng 7×, tức volume farm nhiều.</li><li>Bảo mật và mức tập trung hóa của L1 chưa rõ.</li></ul></div>
           <div class="blk"><h5><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cách farm</h5><ul><li>Phân bổ nhỏ.</li><li>Ưu tiên giữ OI có lý do kinh tế, đừng chạy volume vòng tròn, vì có thể bị trừ points hồi tố.</li></ul></div>
         </div>
@@ -1478,11 +1821,11 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <div><div class="ngc-name">8.3 Bulk</div><div class="ngc-tag">CLOB trong validator Solana · 6MV, Robot, Wintermute, Anatoly</div></div>
           <div class="ngc-score"><span class="big">2.55 <small>/ 5</small></span><span class="tr" role="img" aria-label="2.55 trên 5"><i style="width:51%"></i></span></div>
         </div>
-        <div class="ngc-kv"><span>OI <b>≈ $12M</b></span><span>Pre-deposit <b>≈ $27.5M</b></span><span>Token trước 30/6/2027 <b>29.5%</b></span><span>FDV base <b>$150–300M</b></span></div>
+        <div class="ngc-kv"><span>OI <b>≈ $10M</b></span><span>Pre-deposit S1 <b>≈ $27.5M</b></span><span>Token trước 30/6/2027 <b>16.5%</b></span><span>FDV base <b>$150–300M</b></span></div>
         <div class="blocks">
-          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Kiến trúc mới: matching chạy ngay trong validator Solana (Bulk-Agave, plugin “Bulk Tile”, BULKBFT), tick khoảng 20ms, độ trễ cố ý 25ms cho lệnh taker.</li><li>Có Anatoly và Wintermute đứng sau.</li><li>Farm ít công: chỉ cần gửi USDC (khoảng $27.5M pre-deposit tính đến 8/2026).</li></ul></div>
+          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Kiến trúc mới: matching chạy ngay trong validator Solana (Bulk-Agave, plugin “Bulk Tile”, BULKBFT), tick khoảng 20ms, độ trễ cố ý 25ms cho lệnh taker.</li><li>Có Anatoly và Wintermute đứng sau.</li><li>S1 pre-deposit (khoảng $27.5M, đóng 5/9) đã chuyển thành margin khi mainnet mở. Từ đó AURA đến từ volume giao dịch, giữ BulkSOL (lãi stake, MEV và 12.5% phí sàn) và referral; quy mô tiền gửi không còn quyết định AURA.</li></ul></div>
           <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Token perp trên Solana lịch sử yếu: FDV DRIFT hiện khoảng $10M, ZEX khoảng $1M.</li><li>Points nghiêng về cá voi.</li><li>Hệ thống chưa chạy thực tế ở quy mô lớn.</li><li>Vốn bị khóa, chi phí cơ hội khoảng 4–5% lãi USDC.</li><li>TGE nhiều khả năng giữa hoặc cuối 2027.</li></ul></div>
-          <div class="blk"><h5><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cách farm</h5><ul><li>Chỉ dùng USDC nhàn rỗi.</li><li>Tính lợi nhuận kỳ vọng so với lãi suất phi rủi ro.</li></ul></div>
+          <div class="blk"><h5><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cách farm</h5><ul><li>Giờ phải giao dịch thật (cần mã mời) hoặc giữ BulkSOL; gửi USDC không còn đủ.</li><li>Tính lợi nhuận kỳ vọng so với lãi suất phi rủi ro và chi phí giao dịch.</li></ul></div>
         </div>
       </article>
 
@@ -1491,10 +1834,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <div><div class="ngc-name">8.4 Arcus</div><div class="ngc-tag">Robinhood Chain · ấp ủ tại dYdX Labs · Robinhood đầu tư</div></div>
           <div class="ngc-score"><span class="big">3.00 <small>/ 5</small></span><span class="tr" role="img" aria-label="3.00 trên 5"><i style="width:60%"></i></span></div>
         </div>
-        <div class="ngc-kv"><span>OI <b>$84–86M</b></span><span>Doanh thu <b>≈ $20M/năm</b></span><span>Points <b>≈ 250k/tuần</b></span><span>FDV base <b>$300–600M</b></span></div>
+        <div class="ngc-kv"><span>OI <b>$72–75M</b></span><span>Doanh thu <b>≈ $19M/năm</b></span><span>Points <b>≈ 250k/tuần</b></span><span>FDV base <b>$300–600M</b></span></div>
         <div class="blocks">
-          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Nguồn gốc dYdX, Robinhood đầu tư, có kênh phân phối hơn 27 triệu tài khoản Robinhood đã nạp tiền.</li><li>Cổ phiếu token hóa phát hành qua hạ tầng Robinhood.</li><li>Doanh thu khoảng $20M/năm chỉ sau khoảng 4 tháng.</li><li>Bắt buộc KYC nên ít sybil, phần chia cho user thật lớn hơn.</li></ul></div>
-          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Token phải chia cho cộng đồng dYdX (trader, staker, validator). Khi Arcus công bố, DYDX giảm 23%, cho thấy thị trường kỳ vọng giá trị dịch chuyển sang Arcus.</li><li>Không mở cho Mỹ, Anh, Canada.</li><li>Robinhood có thể ưu tiên sản phẩm của chính mình (xem P9).</li></ul></div>
+          <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Nguồn gốc dYdX, Robinhood đầu tư, có kênh phân phối hơn 27 triệu tài khoản Robinhood đã nạp tiền.</li><li>Cổ phiếu token hóa phát hành qua hạ tầng Robinhood.</li><li>Doanh thu khoảng $20M/năm chỉ sau khoảng 4 tháng.</li><li>Bắt buộc KYC nên ít sybil, phần chia cho user thật lớn hơn.</li><li>Sản phẩm mới: pToken, tức vị thế perp token hóa thành ERC-20 (ví dụ pBTC3x, pHOOD3x); thế chấp được bằng token SPY, QQQ, MAG7 (LTV 50%). Tự báo cáo hơn $2B volume.</li></ul></div>
+          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Token phải chia cho cộng đồng dYdX (trader, staker, validator). Khi Arcus công bố, DYDX giảm 23%, cho thấy thị trường kỳ vọng giá trị dịch chuyển sang Arcus.</li><li>Không mở cho Mỹ, Anh, Canada.</li><li>Robinhood có thể ưu tiên sản phẩm của chính mình (xem P9).</li><li>Điều khoản ghi rõ points không đổi ra tiền và không đảm bảo có TGE.</li><li>OI giảm 22% trong 7 ngày, 37% trong 30 ngày (Castle Labs, 23/11).</li></ul></div>
           <div class="blk"><h5><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cách farm</h5><ul><li>Đây là new-gen mình đánh giá cao nhất về chất lượng.</li><li>Phù hợp nếu bạn KYC được và ở vùng được phép.</li></ul></div>
         </div>
       </article>
@@ -1504,10 +1847,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <div><div class="ngc-name">8.5 QFEX</div><div class="ngc-tag">Sàn tập trung TradFi perps 24/7 · YC, General Catalyst</div></div>
           <div class="ngc-score"><span class="big">2.95 <small>/ 5</small></span><span class="tr" role="img" aria-label="2.95 trên 5"><i style="width:59%"></i></span></div>
         </div>
-        <div class="ngc-kv"><span>OI <b>$197–211M</b></span><span>OI 30 ngày <b>+49%</b></span><span>Points <b>chưa có</b></span><span>FDV base <b>$200–500M</b></span></div>
+        <div class="ngc-kv"><span>OI <b>$141–187M</b></span><span>OI 7 ngày <b>−5% đến −21%</b></span><span>Points <b>chưa có</b></span><span>FDV base <b>$200–500M</b></span></div>
         <div class="blocks">
           <div class="blk"><h5><svg class="ic-good" aria-hidden="true"><use href="#i-check"/></svg>Luận điểm</h5><ul><li>Đội ngũ có lý lịch mạnh nhất nhóm new-gen (HFT).</li><li>OI tăng tự nhiên khi chưa có points: từ $90M lên $211M trong khoảng 3 tháng.</li><li>Không dùng oracle: lấy giá trực tiếp từ NYSE và Nasdaq, từ hợp đồng E-mini của CME cho chỉ số.</li><li>Tháng 9/2026, CEO viết bài ủng hộ việc airdrop token chưa vesting cho user sớm nhất.</li></ul></div>
-          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Đây là <strong>sàn tập trung</strong>, không phải DEX.</li><li>Token có thể không bao giờ ra, hoặc ưu tiên cổ phần.</li><li>Bắt buộc KYC.</li><li>Cạnh tranh trực tiếp với HIP-3 (trade[XYZ]), Variational, Arcus, Ondo perps.</li></ul></div>
+          <div class="blk"><h5><svg class="ic-bad" aria-hidden="true"><use href="#i-x"/></svg>Rủi ro</h5><ul><li>Đây là <strong>sàn tập trung</strong>, không phải DEX.</li><li>Token có thể không bao giờ ra, hoặc ưu tiên cổ phần.</li><li>Bắt buộc KYC.</li><li>Cạnh tranh trực tiếp với HIP-3 (trade[XYZ]), Variational, Arcus, Ondo perps.</li><li>Số liệu OI lệch mạnh giữa các nguồn (Castle $141M, DefiLlama $187M, CoinGecko khoảng $389M) và giảm 5–21% trong 7 ngày qua. Mỗi tài khoản bị giới hạn 10% OI của một thị trường khi thị trường đó vượt $10M OI.</li></ul></div>
           <div class="blk"><h5><svg aria-hidden="true"><use href="#i-arrow"/></svg>Cách farm</h5><ul><li>Chỉ giao dịch “hữu cơ” khi bạn thật sự cần hedge TradFi hoặc trade cuối tuần.</li><li>Đừng tạo volume giả cho một chương trình chưa tồn tại.</li></ul></div>
         </div>
       </article>
@@ -1525,21 +1868,21 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <div class="card">
         <h4>Xếp hạng chất lượng (scorecard)</h4>
         <div class="rank" role="list">
-          <div class="rk" role="listitem"><span class="pos">1</span><span class="nm">Variational</span><span class="tr"><i style="width:74%"></i></span><span class="sv">3.70</span></div>
+          <div class="rk" role="listitem"><span class="pos">1</span><span class="nm">Variational</span><span class="tr"><i style="width:77%"></i></span><span class="sv">3.85</span></div>
           <div class="rk" role="listitem"><span class="pos">2</span><span class="nm">Arcus</span><span class="tr"><i style="width:60%"></i></span><span class="sv">3.00</span></div>
           <div class="rk" role="listitem"><span class="pos">3</span><span class="nm">QFEX</span><span class="tr"><i style="width:59%"></i></span><span class="sv">2.95</span></div>
-          <div class="rk" role="listitem"><span class="pos">4</span><span class="nm">RISEx</span><span class="tr"><i style="width:57%"></i></span><span class="sv">2.85</span></div>
+          <div class="rk" role="listitem"><span class="pos">4</span><span class="nm">RISEx</span><span class="tr"><i style="width:55%"></i></span><span class="sv">2.75</span></div>
           <div class="rk" role="listitem"><span class="pos">5</span><span class="nm">TxFlow</span><span class="tr"><i style="width:51%"></i></span><span class="sv">2.55</span></div>
           <div class="rk" role="listitem"><span class="pos">5</span><span class="nm">Bulk</span><span class="tr"><i style="width:51%"></i></span><span class="sv">2.55</span></div>
           <div class="rk" role="listitem"><span class="pos">6</span><span class="nm">Extended</span><span class="tr"><i style="width:50%"></i></span><span class="sv">2.50</span></div>
         </div>
-        <p class="fn" style="margin-top:12px">TxFlow và Bulk bằng điểm nhau. Thanh đo điểm trên thang 5.</p>
+        <p class="fn" style="margin-top:12px">TxFlow và Bulk bằng điểm nhau. Thanh đo điểm trên thang 5. Cập nhật 24/11: Variational 3.70 lên 3.85 (vòng B), RISEx 2.85 xuống 2.75 (sự cố XLP).</p>
       </div>
       <div class="card">
         <h4>Độ hấp dẫn để farm ngay lúc này</h4>
         <p class="muted" style="font-size:14px;margin-bottom:10px">Cân nhắc giá trị kỳ vọng so với chi phí, mức sớm, cạnh tranh.</p>
         <ol class="farm">
-          <li><div><div class="nm">Variational</div><div class="why">Farm đến TGE, nhưng chỉ khi chi phí mỗi point dưới khoảng $17–20.</div></div></li>
+          <li><div><div class="nm">Variational</div><div class="why">Farm đến TGE (nhiều khả năng tháng 12), nhưng chỉ khi chi phí mỗi point dưới khoảng $25–30.</div></div></li>
           <li><div><div class="nm">Arcus</div><div class="why">S1 còn sớm, có KYC, có Robinhood và dYdX đứng sau. Điểm trừ là phải chia token với cộng đồng dYdX.</div></div></li>
           <li><div><div class="nm">RISEx</div><div class="why">S1 còn sớm, phát cố định 200k/tuần, truy cập có giới hạn. Chấp nhận chờ đến năm 2027.</div></div></li>
           <li><div><div class="nm">TxFlow</div><div class="why">Rủi ro cao, nhưng points chấm nhiều chiều và không có phần cho VC.</div></div></li>
@@ -1548,7 +1891,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         </ol>
         <div class="callout note" style="margin-top:14px">
           <span class="ic"><svg aria-hidden="true"><use href="#i-info"/></svg></span>
-          <div><p><strong>Extended:</strong> đã hết farm. Việc còn lại là ký điều khoản, hedge, và bán theo pattern.</p></div>
+          <div><p><strong>Extended:</strong> đã hết farm, TGE ngày 30/11. Việc còn lại là ký điều khoản trước 30/11, hedge, và bán theo pattern.</p></div>
         </div>
       </div>
     </div>
@@ -1581,7 +1924,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     </div>
     <ul class="checks">
       <li>
-        <label class="chk"><input type="checkbox" data-k="ext-sign"><span class="ct"><strong>Extended:</strong> ký Community Distribution Terms trước <strong>31/12/2026, 23:59 UTC</strong>. Nếu dùng Starknet, chỉ định ví EVM (Arc).</span></label>
+        <label class="chk"><input type="checkbox" data-k="ext-sign"><span class="ct"><strong>Extended:</strong> ký Community Distribution Terms trước <strong>30/11</strong> để vào đợt chuyển đầu (hạn cuối <strong>31/12/2026, 23:59 UTC</strong>). Nếu dùng Starknet, chỉ định ví EVM (Arc).</span></label>
+      </li>
+      <li>
+        <label class="chk"><input type="checkbox" data-k="ext-plan"><span class="ct"><strong>Trước 30/11:</strong> chốt kế hoạch bán XTEN trong 24–48h đầu và quyết định có hedge hay không (short pre-market quanh $0.19 hoặc NO cho “&gt;$150M”).</span></label>
       </li>
       <li>
         <label class="chk"><input type="checkbox" data-k="var-sign"><span class="ct"><strong>Variational:</strong> ký điều khoản claim khi mở. Token không claim sẽ bị burn.</span></label>
@@ -1598,7 +1944,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
         <label class="chk"><input type="checkbox" data-k="voloi"><span class="ct">Theo dõi Vol/OI và xu hướng OI 30 ngày trên Castle Labs. Cảnh báo khi OI giảm hơn 30% lúc points giảm.</span></label>
       </li>
       <li>
-        <label class="chk"><input type="checkbox" data-k="cliffs"><span class="ct">Lịch cliff: LIT khoảng 27/12/2026 đến 28/1/2027; BP và EDGE khoảng 3/2027; GRVT khoảng 7/2027.</span></label>
+        <label class="chk"><input type="checkbox" data-k="cliffs"><span class="ct">Lịch cung: HYPE mở khóa team ngày 6 hằng tháng (khoảng 9.9M HYPE); LIT hết cliff 27–30/12/2026 (khoảng 13.5M LIT/tháng sau đó); BP và EDGE khoảng 3/2027; GRVT khoảng 7/2027.</span></label>
+      </li>
+      <li>
+        <label class="chk"><input type="checkbox" data-k="macro"><span class="ct">Theo dõi FOMC tháng 12, dòng tiền ETF BTC và chỉ số Fear &amp; Greed: TGE của Variational rơi vào giai đoạn này.</span></label>
       </li>
       <li>
         <label class="chk"><input type="checkbox" data-k="revisit"><span class="ct">Hẹn xem lại token mới TGE ở mốc D60–D110, tức cửa sổ đáy lịch sử.</span></label>
@@ -1622,7 +1971,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <li><strong>Nguồn thứ cấp</strong>Nhiều số liệu lấy từ báo hoặc aggregator, có chỗ mâu thuẫn. Ví dụ: vốn của GRVT, tổng points của Extended (ước tính cộng đồng), “0% insider” của BP.</li>
       <li><strong>Thiếu dữ liệu phí/doanh thu</strong>DefiLlama không theo dõi doanh thu của Variational, GRVT, Backpack, QFEX. Phí trước TGE của Lighter và HYPE bị thiếu.</li>
       <li><strong>Scorecard và FDV</strong>Điểm do mình chấm. Bảng retro có thiên lệch hindsight. Các khoảng FDV là kịch bản, không phải dự báo điểm.</li>
-      <li><strong>Thời điểm số liệu</strong>Giá và Polymarket là ảnh chụp ngày 18/11/2026 và thay đổi liên tục.</li>
+      <li><strong>Thời điểm số liệu</strong>Phân tích lịch sử chốt ngày 18/11/2026; giá, Polymarket, pre-market, OI và phí được cập nhật ngày 23–24/11/2026 và thay đổi liên tục.</li>
+      <li><strong>Nguồn mới chưa kiểm chứng</strong>Số liệu Variational tự công bố (OI $1.3B, doanh thu ròng $75M qua Bloomberg); giá OTC points không nêu tên desk; các thread X là quan điểm cá nhân; OI của QFEX lệch mạnh giữa các nguồn; Castle Labs có quan hệ làm việc với Variational và Ondo.</li>
     </ul>
   </section>
 
@@ -1730,6 +2080,28 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <li><a href="https://coinlaunch.space/events-contests/qfex-airdrop-retrodrop/">CoinLaunch: QFEX airdrop</a></li>
         </ul>
       </details>
+      <details open>
+        <summary>Cập nhật 24/11/2026<span class="cnt">hơn 30 liên kết</span></summary>
+        <ul>
+          <li><a href="https://defiprime.com/variational-series-b-omni-swaps">DeFiPrime: Variational raises $110M (18/11)</a></li>
+          <li><a href="https://cryptoslate.com/variationals-1-5-billion-trading-business-has-a-catch-even-profitable-traders-cannot-escape/">CryptoSlate: Variational's $1.5B business has a catch (21/11)</a></li>
+          <li><a href="https://www.kucoin.com/news/flash/variational-secures-110m-series-b-at-1-5b-valuation-to-expand-trading-limits">KuCoin: Variational Series B</a></li>
+          <li><a href="https://airdropalert.com/blogs/variational-points/">AirdropAlert: Variational points after the $1.5B raise (19/11)</a></li>
+          <li><a href="https://beincrypto.com/variational-airdrop-point-worth-after-raise/">BeInCrypto: Variational airdrop point worth after raise</a></li>
+          <li><a href="https://x.com/tomwanhh/status/2008846925953397205">Tom Wan trên X: định giá Variational so với Lighter</a>, <a href="https://x.com/0xBaseee/status/2003466651463770358">@0xBaseee</a>, <a href="https://x.com/Defi_Maestro/status/2098018290320957572">Defi_Maestro</a>, <a href="https://x.com/me_cool_off/status/2094501377125048722">me_cool_off</a></li>
+          <li><a href="https://www.coingabbar.com/en/xten-launch-date-confirmed-november-30-tge-price-slide">CoinGabbar: XTEN launch date confirmed, Nov 30 (21/11)</a></li>
+          <li><a href="https://www.tokenpost.com/news/business/55046">TokenPost: Extended opens XTEN checker (12/11)</a></li>
+          <li><a href="https://x.com/extendedapp/status/2117309226423108056">Extended trên X: XTEN Tokenomics Breakdown</a></li>
+          <li><a href="https://www.kucoin.com/news/community/BTC/6b0497f99278e40007d9392a">Bài cộng đồng KuCoin về XTEN TGE (23/11)</a></li>
+          <li><a href="https://github.com/Tarnn/tge-calendar/pull/13">TGE calendar: dataset refresh 23/11</a></li>
+          <li><a href="https://finance.yahoo.com/markets/crypto/articles/bitcoin-heads-worst-november-since-042648269.html">Yahoo Finance: Bitcoin heads for worst November since 2018</a>, <a href="https://www.fxstreet.com/cryptocurrencies/news/bitcoin-price-forecast-btc-recovery-remains-fragile-as-178-billion-etf-outflows-offset-easing-fed-fears-202611230733">FXStreet: ETF outflows</a></li>
+          <li><a href="https://cryptobriefing.com/backpack-nfa-approval-us-derivatives/">CryptoBriefing: Backpack NFA approval</a>, <a href="https://coinranking.com/news/backpack-receives-cftc-approval-u-s-crypto-derivatives-exchange">Coinranking: Backpack CFTC approval</a></li>
+          <li><a href="https://insights.unlocks.app/lighter-lit-tokenomics-robinhood-hype-a-real-burn-and-the-december-2026-cliff-2/">Unlocks: LIT and the December 2026 cliff</a>, <a href="https://www.coinglass.com/currencies/LIT/vesting">Coinglass: LIT vesting</a></li>
+          <li><a href="https://www.kucoin.com/news/flash/risex-offers-20-of-stolen-funds-to-attacker-in-white-hat-deal">KuCoin: RISEx white-hat offer</a>, <a href="https://perpfinder.com/perps/risex">perpfinder: RISEx</a>, <a href="https://arb.sh/exchanges/risex">arb.sh: RISEx</a></li>
+          <li><a href="https://x.com/TxFlow_L1/status/2115080399848403175">TxFlow trên X: Season 1, Epoch 2</a>, <a href="https://x.com/corgil/status/2112172365090345213">CorgiI: tổng points TxFlow</a>, <a href="https://builtonbulk.xyz/bulk-airdrop/">builtonbulk: BULK mainnet và AURA</a>, <a href="https://cointelegraph.com/news/arcus-tokenized-perp-positions-robinhood-chain">Cointelegraph: Arcus pTokens</a>, <a href="https://theblockverse.co/arcus-airdrop">Blockverse: Arcus points</a>, <a href="https://x.com/airdrops_io/status/2085342629735113179">airdrops.io tier list</a></li>
+          <li>Dữ liệu trực tiếp: Polymarket gamma API và sổ lệnh CLOB, Hyperliquid info API (giá, funding XTEN), CoinGecko, DefiLlama, <a href="https://castlelabs.io/research/perp-dex-rankings">Castle Labs (23/11)</a>, <a href="https://alternative.me/crypto/fear-and-greed-index/">alternative.me Fear &amp; Greed</a>.</li>
+        </ul>
+      </details>
       <details>
         <summary>Trong repo này<span class="cnt">2 tệp</span></summary>
         <ul>
@@ -1745,7 +2117,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
 
 <footer>
   <div class="foot">
-    <span>Perp DEX: pattern TGE và định giá · dữ liệu chốt 18/11/2026 (UTC)</span>
+    <span>Perp DEX: pattern TGE và định giá · dữ liệu gốc 18/11/2026, cập nhật 24/11/2026 (UTC)</span>
     <span>Không phải lời khuyên đầu tư. Bản gốc: <code>reports/Phân tích perp DEX - pattern TGE và định giá.md</code></span>
   </div>
 </footer>
@@ -1829,6 +2201,7 @@ function lineChart(sel, c){
     const y = (c.log ? logS : lin)(c.y[0], c.y[1], m.t + ih, m.t);
     const cy = v => y(Math.min(c.y[1], Math.max(c.y[0], v)));
     const g = S('g', null, svg);
+    (c.bands || []).forEach(bd => { const ya = y(bd.y1), yb = y(bd.y0); S('rect', {x: m.l, y: ya, width: iw, height: Math.max(0, yb - ya), style: 'fill:var(--surface-2)'}, g); S('text', {x: m.l + iw - 6, y: ya + 13, 'text-anchor': 'end', class: 'annot-label', text: bd.label}, g); });
     c.yTicks.forEach(v => { const yy = y(v); S('line', {x1: m.l, x2: m.l + iw, y1: yy, y2: yy, class: 'grid'}, g); S('text', {x: m.l - 8, y: yy, dy: '0.32em', 'text-anchor': 'end', class: 'tick', text: c.yFmt(v)}, g); });
     S('line', {x1: m.l, x2: m.l + iw, y1: m.t + ih, y2: m.t + ih, class: 'axis'}, g);
     (narrow && c.xTicksN ? c.xTicksN : c.xTicks).forEach(v => { const xx = x(v); S('line', {x1: xx, x2: xx, y1: m.t + ih, y2: m.t + ih + 4, class: 'axis'}, g); S('text', {x: xx, y: m.t + ih + 19, 'text-anchor': 'middle', class: 'tick', text: c.xFmt(v, narrow)}, g); });
@@ -1939,6 +2312,35 @@ function dotPlot(sel, rows){
         if (k.k === 'T+90') S('text', {x: cxp, y: yc - 13, 'text-anchor': 'middle', class: 'vlabel', text: fmtPct(v)}, g);
         const h = S('circle', {cx: cxp, cy: yc, r: 13, fill: 'transparent', class: 'hitdot', tabindex: '0', role: 'img', 'aria-label': r.name + ', ' + k.k + ': ' + fmtPct(v) + ' so với T-30'}, g);
         hoverable(h, dot, t => { tHead(t, r.name + ' · ' + k.k); tRow(t, {kt: 'dot', color: k.c, v: fmtPct(v), l: 'so với T-30'}); tRow(t, {v: '$' + r.raw[k.i] + 'M', l: 'open interest'}); tNote(t, 'T-30: $' + r.raw[0] + 'M · T0: $' + r.raw[1] + 'M'); });
+      });
+    });
+  });
+}
+
+/* ---------- returns dot plot (7d vs 30d) ---------- */
+function perfPlot(sel, rows){
+  mount(sel, (host, W) => {
+    const narrow = W < 560;
+    const lw = narrow ? 56 : 70, rp = 16, rh = 30, top = 10;
+    const Hh = top + rows.length * rh + 26;
+    const svg = svgBase(host, W, Hh, 'Biểu đồ lợi nhuận 7 ngày và 30 ngày của các token perp và BTC, ETH, SOL');
+    const x = lin(-55, 10, lw, W - rp);
+    const g = S('g', null, svg);
+    (narrow ? [-50, -25, 0] : [-50, -40, -30, -20, -10, 0, 10]).forEach(v => { const xx = x(v); S('line', {x1: xx, x2: xx, y1: top - 6, y2: Hh - 22, class: v === 0 ? 'base' : 'grid'}, g); S('text', {x: xx, y: Hh - 6, 'text-anchor': 'middle', class: 'tick', text: (v > 0 ? '+' : '') + v + '%'}, g); });
+    const keys = [{i: 0, k: '7 ngày', c: 'var(--o1)'}, {i: 1, k: '30 ngày', c: 'var(--o3)'}];
+    rows.forEach((r, j) => {
+      const yc = top + j * rh + rh / 2;
+      S('text', {x: lw - 10, y: yc, dy: '0.32em', 'text-anchor': 'end', class: 'rowlabel' + (r.bench ? '' : ' strong'), text: r.n}, g);
+      S('line', {x1: x(Math.min(...r.r)), x2: x(Math.max(...r.r)), y1: yc, y2: yc, class: 'conn'}, g);
+      keys.forEach(k => {
+        const v = r.r[k.i], cxp = x(Math.max(-55, Math.min(10, v)));
+        const dot = S('circle', {cx: cxp, cy: yc, r: 5.5, class: 'dot', style: 'fill:' + k.c}, g);
+        if (k.i === 1) {
+          const t = S('text', {x: cxp - 9, y: yc, dy: '0.32em', 'text-anchor': 'end', class: 'vlabel', text: (v > 0 ? '+' : '') + v.toFixed(1) + '%'}, g);
+          if (t.getBBox().x < lw + 2) { t.setAttribute('x', x(Math.max(-55, Math.min(10, Math.max(...r.r)))) + 9); t.setAttribute('text-anchor', 'start'); }
+        }
+        const h = S('circle', {cx: cxp, cy: yc, r: 12, fill: 'transparent', class: 'hitdot', tabindex: '0', role: 'img', 'aria-label': r.n + ', ' + k.k + ': ' + v + '%'}, g);
+        hoverable(h, dot, t => { tHead(t, r.n + (r.bench ? ' (tham chiếu)' : '')); keys.forEach(kk => tRow(t, {kt: 'dot', color: kk.c, v: (r.r[kk.i] > 0 ? '+' : '') + r.r[kk.i].toFixed(1) + '%', l: kk.k})); tNote(t, 'CoinGecko, 24/11/2026'); });
       });
     });
   });
@@ -2072,21 +2474,45 @@ const tl = name => D.pmTimeline.find(s => s.name === name).points.map(p => [toDa
 const months = ['2026-01-01', '2026-03-01', '2026-05-01', '2026-07-01', '2026-09-01', '2026-11-01'].map(toDays);
 const monthFmt = (v, narrow) => { const d = new Date(v * DAY); return (d.getUTCMonth() + 1) + '/' + (narrow ? String(d.getUTCFullYear()).slice(2) : d.getUTCFullYear()); };
 lineChart('#c-xten-tl', {
-  aria: 'Median Polymarket của Extended theo thời gian', x: [toDays('2025-12-05'), toDays('2026-11-22')], y: [120, 600], log: true, h: 250, hN: 230, r: 52, rN: 46, l: 50, lN: 44,
+  aria: 'Median Polymarket của Extended theo thời gian', x: [toDays('2025-12-05'), toDays('2026-11-28')], y: [120, 600], log: true, h: 250, hN: 230, r: 52, rN: 46, l: 50, lN: 44,
   yTicks: [150, 200, 300, 500], yFmt: v => '$' + v + 'M', xTicks: months, xTicksN: [months[0], months[2], months[4]], xFmt: monthFmt, tol: 2,
-  annot: [{x: toDays('2026-10-06'), label: 'Points kết thúc', anchor: 'end', row: 0}, {x: toDays('2026-11-11'), label: 'Mở checker', anchor: 'end', row: 1, labelN: 'Checker'}],
+  annot: [{x: toDays('2026-10-06'), label: 'Points kết thúc', anchor: 'end', row: 0}, {x: toDays('2026-11-21'), label: 'Chốt TGE 30/11', anchor: 'end', row: 1, labelN: 'TGE 30/11'}],
   series: [{name: 'Extended', color: 'var(--s1)', pts: tl('Extended'), label: {at: 'end', text: p => fmtM(p[1])}}],
   tipHead: xv => fmtDate(xv), tipVal: p => fmtM(p[1]), tipLab: () => 'median ngụ ý'
 });
 lineChart('#c-var-tl', {
-  aria: 'Median Polymarket của Variational theo thời gian', x: [toDays('2025-12-20'), toDays('2026-11-22')], y: [150, 2000], log: true, h: 250, hN: 230, r: 52, rN: 46, l: 50, lN: 44,
+  aria: 'Median Polymarket của Variational theo thời gian', x: [toDays('2025-12-20'), toDays('2026-11-28')], y: [150, 2000], log: true, h: 250, hN: 230, r: 52, rN: 46, l: 50, lN: 44,
   yTicks: [200, 500, 1000, 2000], yFmt: v => fmtM(v), xTicks: months, xTicksN: [months[0], months[2], months[4]], xFmt: monthFmt, tol: 2,
-  annot: [{x: toDays('2026-05-20'), label: 'Series A $50M', row: 0}, {x: toDays('2026-09-24'), label: 'Công bố tokenomics', anchor: 'end', row: 1, labelN: 'Tokenomics'}],
+  annot: [{x: toDays('2026-05-20'), label: 'Series A $50M', row: 0}, {x: toDays('2026-09-24'), label: 'Công bố tokenomics', anchor: 'end', row: 1, labelN: 'Tokenomics'}, {x: toDays('2026-11-18'), label: 'Series B $1.5B', anchor: 'end', row: 2, labelN: 'Series B'}],
   series: [{name: 'Variational', color: 'var(--s1)', pts: tl('Variational'), label: {at: 'end', text: p => fmtM(p[1])}}],
   tipHead: xv => fmtDate(xv), tipVal: p => fmtM(p[1]), tipLab: () => 'median ngụ ý'
 });
 ladder('#ld-xten', D.ladders.Extended);
 ladder('#ld-var', D.ladders.Variational);
+
+/* ---------- update 24/11 charts ---------- */
+lineChart('#c-fng', {
+  aria: 'Chỉ số Fear and Greed 120 ngày', x: [toDays(D.fng[0][0]), toDays(D.fng[D.fng.length - 1][0])], y: [0, 100], h: 240, hN: 220, r: 40, rN: 36, l: 34, lN: 30,
+  yTicks: [0, 25, 50, 75, 100], yFmt: v => String(v),
+  xTicks: ['2026-08-01', '2026-09-01', '2026-10-01', '2026-11-01'].map(toDays), xTicksN: ['2026-08-01', '2026-10-01'].map(toDays), xFmt: monthFmt, tol: 1,
+  bands: [{y0: 0, y1: 25, label: 'Extreme Fear (dưới 25)'}, {y0: 75, y1: 100, label: 'Extreme Greed (trên 75)'}],
+  series: [{name: 'Fear & Greed', color: 'var(--s1)', pts: D.fng.map(p => [toDays(p[0]), p[1]]), label: {at: 'end', text: p => String(p[1])}}],
+  tipHead: xv => fmtDate(xv), tipVal: p => String(p[1]), tipLab: () => 'Fear & Greed (alternative.me)'
+});
+perfPlot('#c-perf', D.perf);
+const xPre = D.xtenPre.map(p => [toDays(p[0]), p[1]]), xPm = D.xtenPM.filter(p => p[1] != null).map(p => [toDays(p[0]), p[1]]);
+legend('#lg-xpre', [{name: 'Pre-market XTEN trên Hyperliquid (giá × 1B)', color: 'var(--s1)'}, {name: 'Median Polymarket FDV D1', color: 'var(--s2)'}]);
+lineChart('#c-xpre', {
+  aria: 'FDV pre-market của XTEN so với median Polymarket', x: [toDays('2026-10-27'), toDays('2026-11-24')], y: [140, 320], h: 260, hN: 240, r: 64, rN: 56, l: 50, lN: 44,
+  yTicks: [150, 200, 250, 300], yFmt: v => '$' + v + 'M',
+  xTicks: ['2026-10-27', '2026-11-03', '2026-11-10', '2026-11-17', '2026-11-24'].map(toDays), xTicksN: ['2026-10-27', '2026-11-10', '2026-11-24'].map(toDays),
+  xFmt: v => { const d = new Date(v * DAY); return d.getUTCDate() + '/' + (d.getUTCMonth() + 1); }, tol: 0,
+  series: [
+    {name: 'Pre-market', color: 'var(--s1)', pts: xPre, label: {at: 'end', text: p => '$' + Math.round(p[1]) + 'M', dy: -10}},
+    {name: 'Polymarket', color: 'var(--s2)', pts: xPm, label: {at: 'end', text: p => '$' + Math.round(p[1]) + 'M', dy: 10}}
+  ],
+  tipHead: xv => fmtDate(xv), tipVal: p => '$' + Math.round(p[1]) + 'M', tipLab: (p, s) => s.name === 'Pre-market' ? 'pre-market (giá đóng cửa ngày × 1B)' : 'median Polymarket'
+});
 
 /* ---------- UI: theme, nav, progress, tables, checklist, copy ---------- */
 const root = doc.documentElement, mq = matchMedia('(prefers-color-scheme: dark)');
