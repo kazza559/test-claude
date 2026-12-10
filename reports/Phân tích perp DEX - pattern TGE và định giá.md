@@ -74,7 +74,7 @@ Số liệu chốt ngày 10/12/2026, khoảng 12:00 UTC. Bản HTML có đủ 6 
   - Standard Chartered hạ mục tiêu cuối 2026 từ $100k xuống $60k.
 - Từ 30/11 đến nay:
   - Giảm: BTC −19%, HYPE −6%, ASTER −16%, BP −16%, EDGE −27%, LIT −31%.
-  - Ngược chiều: XTEN +16% (so với D1), GRVT +33%, APEX +13%.
+  - Ngược chiều: XTEN +16% (so với giá đóng 30/11 trên Hyperliquid, $0.138), GRVT +33%, APEX +13%.
 
 **Variational chưa TGE; Polymarket hạ kỳ vọng FDV**
 - P(có token trước 31/12) là 83%.
@@ -198,7 +198,7 @@ Cách tính: phí 30 ngày gần nhất nhân 365/30 (DefiLlama), FDV theo CoinG
   - 10M XTEN stake cho validator, cộng eToro mua tối thiểu $1M.
   - Airdrop không claim quay về Ecosystem Fund sau 31/12.
   - 12 tháng không có unlock team hay nhà đầu tư, trái ngược LIT đang sắp hết cliff.
-- **Mạnh hơn thị trường:** +16% từ D1, trong khi từ 30/11 BTC −19%, LIT −31%, EDGE −27%.
+- **Mạnh hơn thị trường:** +16–20% từ D1 (tùy nguồn giá D1: Hyperliquid $0.138 hay CoinGecko $0.133), trong khi từ 30/11 BTC −19%, LIT −31%, EDGE −27%.
 - **Không đắt:** FDV khoảng 14 lần phí năm hóa, ở giữa nhóm.
 - **Có sẵn xúc tác:** eToro, sàn tier-1 (Coinbase, Bybit, OKX, Binance), bật delegation cho validator, trả phí bằng XTEN rồi đốt.
 
