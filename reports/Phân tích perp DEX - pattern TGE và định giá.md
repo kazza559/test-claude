@@ -1,6 +1,347 @@
 # Perp DEX: pattern TGE từ dữ liệu lịch sử và định giá Extended, Variational, nhóm new-gen
 
-*Phân tích gốc chốt số liệu ngày 18/11/2026; phần “Cập nhật 24/11/2026” ngay dưới đây bổ sung dữ liệu đến 24/11/2026 (UTC). Số liệu gốc chốt ngày 18/11/2026 (UTC). Nguồn chính: Polymarket (gamma API + lịch sử giá CLOB), CoinGecko, DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 17/11/2026) và tin tức của từng dự án (xem mục Nguồn). Các con số có ghi "ước tính" là suy luận của mình, không phải số công bố. Không phải lời khuyên đầu tư.*
+*Phân tích gốc chốt số liệu ngày 18/11/2026. Hai phần cập nhật ngay dưới đây: “Cập nhật 10/12/2026” (pattern giá của token perp có buyback, áp vào XTEN sau TGE) và “Cập nhật 24/11/2026” (dữ liệu đến 24/11/2026, UTC). Số liệu gốc chốt ngày 18/11/2026 (UTC). Nguồn chính: Polymarket (gamma API + lịch sử giá CLOB), CoinGecko, DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 17/11/2026) và tin tức của từng dự án (xem mục Nguồn). Các con số có ghi "ước tính" là suy luận của mình, không phải số công bố. Không phải lời khuyên đầu tư.*
+
+---
+
+## Cập nhật 10/12/2026: token perp có buyback tăng giá ra sao, và áp vào XTEN
+
+Mục này trả lời ba câu hỏi:
+- Token perp DEX có doanh thu và buyback đã tăng giá theo pattern nào sau TGE?
+- XTEN còn bao nhiêu dư địa?
+- Chart XTEN hiện tại có chỉnh tiếp không, và nên vào ở đâu?
+
+Dữ liệu dùng:
+- Giá ngày của HYPE, LIT, BP, EDGE, ASTER, APEX, PUMP, DIME, DRV.
+- Dòng buyback và phí từ DefiLlama.
+- Nến 1h và 4h của XTEN trên Hyperliquid.
+- Công bố chính thức của Extended.
+
+Số liệu chốt ngày 10/12/2026, khoảng 12:00 UTC. Bản HTML có đủ 6 biểu đồ cho phần này.
+
+### Số chính
+
+| Chỉ số | Giá trị | Ghi chú |
+|---|---|---|
+| XTEN hiện tại | $0.160 | FDV ≈ $160M; đỉnh mới, khoảng +85% từ đáy $0.087 |
+| Đáy sau TGE của XTEN | D6, −35% | $0.087 ngày 5–6/12, so với giá đóng D1 $0.133–0.138 |
+| Buyback XTEN đã công bố | ≈ $6.25M | Mua và đốt trong tối đa 3 tháng từ 9/12, ≈ 13% vốn hóa lưu hành |
+| Phí Extended (30 ngày, năm hóa) | ≈ $11M | −83% so với tháng 1/2026 ($6M/tháng) |
+| Đáy thật của token airdrop | D65–D128 | 5/6 token (trung vị D97), thấp hơn D1 48–81%; HYPE là ngoại lệ |
+| Sóng hồi ngành 2026 | 4.6–15× | Từ đáy lên đỉnh; mọi đỉnh nằm trong 22/9–11/10 |
+| Buyback yield lúc đáy → lúc đỉnh | 10–16% → 3–5% | Năm hóa, trên vốn hóa lưu hành (HYPE, LIT) |
+| BTC | $48.2k | −35% trong 30 ngày; thủng $50k từ 4/12 |
+
+### Điểm tin 25/11 → 10/12
+
+**30/11: XTEN TGE, FDV ngày đầu khoảng $133–163M**
+- Giá đóng cửa D1 là $0.133–0.142 tùy nguồn (CoinGecko, Hyperliquid), cao nhất $0.163. Kết quả trúng vùng base $140–200M của bản 24/11, nhưng ở nửa dưới.
+- Polymarket đã chốt kèo FDV một ngày sau TGE: trên $150M là "Yes", trên $300M là "No". Kèo Kraken niêm yết trong 30 ngày: "Yes".
+- Spot có trên Gate (volume lớn nhất), LBank, Kraken, Bitvavo, MEXC, Uniswap v4.
+- Chưa có Binance, Bybit, OKX, Coinbase. Polymarket cho khả năng niêm yết trong 30 ngày: Coinbase 12%, Bybit 10.5%, OKX 8.5%, Binance 3%.
+- Sau TGE, XTEN bị xả 37% về $0.087 (5–6/12), rồi hồi khoảng 85% lên đỉnh mới $0.162 hôm nay.
+
+**30/11–9/12: Extended mua 10M XTEN cho validator, rồi công bố mua và đốt thêm khoảng $6.25M**
+- **Mua cho validator:**
+  - Extended mua 10,000,000 XTEN, tổng $1,247,437.72 (trung bình $0.1247), mua hằng ngày trên sàn spot của chính Extended.
+  - Số này được dùng để self-stake cho validator, không đốt.
+  - Mua nhiều nhất ngày 7/12 (2.26M XTEN) và 8/12 (1.61M), trùng nhịp bật khỏi đáy. Đợt mua đã xong ngày 9/12.
+- **Mua và đốt (duyệt 9/12):**
+  - Ngân sách $7.5M trừ phần validator, còn khoảng $6.25M.
+  - Thời hạn tối đa 3 tháng từ lần mua đầu, muộn nhất 30/4/2027.
+  - Mỗi sàn không quá 25% volume trung bình ngày. Toàn bộ token mua được sẽ bị đốt.
+- **Điều kiện kèm theo:**
+  - Không báo trước thời điểm mua; Extended có thể dừng, mua ít hơn hoặc không mua.
+  - Không nêu nguồn tiền, cũng không cam kết tỷ lệ phí nào cho buyback.
+  - Đây là buyback từ ngân quỹ, khác HYPE, LIT, ASTER (lấy thẳng từ phí).
+
+**30/11: eToro chạy validator, cam kết mua tối thiểu $1M XTEN**
+- eToro mua trong 14 ngày sau khi XTEN niêm yết, tức trước khoảng 14/12, để đủ mức self-stake tối thiểu. eToro từng dẫn vòng chiến lược $12.5M của Extended (2/7/2026).
+- 17.4M XTEN từ points của desk market making chuyển về Extended Ecosystem Limited (29/11). Trong đó 12M cho 3 market maker vay trong 12 tháng, 5.4M giữ lại cho đối tác.
+
+**Cung: lưu hành 300M; 12 tháng không có unlock của team và nhà đầu tư**
+- 300M XTEN airdrop mở khóa 100% ở TGE. Hạn claim là 31/12/2026; phần không claim chuyển về Ecosystem Fund.
+- Team khóa 1 năm rồi trả đều theo tháng (whitepaper v1.1, bỏ cliff tháng 12). Phần nhà đầu tư cũng chưa mở trong 12 tháng.
+- Staking:
+  - APR = 3% × √(150M ÷ tổng stake), trả từ quỹ 150M.
+  - Unstake mất 7 ngày.
+  - Trả phí bằng XTEN được giảm giá, và phần XTEN đó có thể bị đốt.
+- Hệ quả: trong 3 tháng tới, cung lưu hành nhiều khả năng co lại (đốt, stake cho validator, airdrop không claim). Trong nhóm so sánh, hiếm token nào có điều này.
+
+**4/12: BTC thủng $50k; cả nhóm perp giảm, riêng XTEN đi ngược**
+- BTC ở $48.2k, −35% trong 30 ngày, lần đầu dưới $50k từ 8/2024.
+  - Lý do được nêu: lo AI và máy tính lượng tử phá được mã hóa, kỳ vọng thắt chặt tiền tệ.
+  - Standard Chartered hạ mục tiêu cuối 2026 từ $100k xuống $60k.
+- Từ 30/11 đến nay:
+  - Giảm: BTC −19%, HYPE −6%, ASTER −16%, BP −16%, EDGE −27%, LIT −31%.
+  - Ngược chiều: XTEN +16% (so với D1), GRVT +33%, APEX +13%.
+
+**Variational chưa TGE; Polymarket hạ kỳ vọng FDV**
+- P(có token trước 31/12) là 83%.
+- Median FDV D1 khoảng $0.89B, từ $1.24B ngày 24/11 (−28%). P(FDV > $1B) là 37.5%, P(> $1.5B) là 15.5%.
+
+### Pattern: token perp có doanh thu và buyback đã tăng giá thế nào
+
+Giá sau TGE, chuẩn hóa D1 = 100:
+- HYPE không có cú xả đầu.
+- LIT, BP, EDGE chỉ có đáy thật trong khoảng D60–D120, sau đó mới có sóng lớn.
+- XTEN mới ở D11 (chỉ số 120).
+
+| Token | TGE | Cơ chế mua lại | Đáy sau TGE | Sóng chính | Xúc tác | Từ đỉnh đến nay |
+|---|---|---|---|---|---|---:|
+| **HYPE** | 29/11/2024 | Phần lớn phí vào Assistance Fund, mua HYPE mỗi ngày (≈ $80M/tháng gần đây) | Không bị xả: D1 $6.25, lên $35 sau 3 tuần. Đáy chu kỳ 2026: $21 (20/1/2026) | $21 → $97.2 (22/9/2026), 4.6× | ETF spot HYPE của 21Shares, Goldman nắm giữ, futures SpaceX trên HIP-3, sản phẩm lending, float khoảng 26% | −34% |
+| **LIT** | 30/12/2025 | 100% phí mua LIT từ 5/1/2026; khóa 10M LIT (8/4); đốt 15.5M LIT và staking 6% (30/6) | $0.81 ở D91 (30/3), −70% so với D1 | $0.81 → $5.31 (23/9), 6.6× | Mỗi đợt sốc cung +20–40% trong ngày; tích hợp Telegram; perp cổ phiếu cùng Robinhood | −63% |
+| **BP** | 23/3/2026 | Không có buyback từ doanh thu. Giá trị đến từ Equity Exchange: pool 20% cổ phần công ty cho người stake BP | $0.12 ở D65 (27/5), −48% | $0.12 → $1.35 (26/9), 11.3× | Backpack Securities (2/6, +80–90% trong ngày), cổ phiếu SpaceX token hóa (12/6); tháng 9 tăng cùng cả ngành | −53% |
+| **EDGE** | 31/3/2026 | Mua lại mạnh ngay sau TGE (≈ $41M trong tháng 4–5), sau đó cam kết 100% lợi nhuận ròng | Lên trước: $1.51 ở D53. Sập 71% ngày 2/6 (bị nghi thao túng), đáy $0.24 ở D97 | Chỉ hồi 2.6× (6/7 → 18/9) rồi giảm tiếp | Không có xúc tác mới; niềm tin tổn hại, doanh thu giảm | −72% |
+| **ASTER** | 17/9/2025 | 40% → 80% → 99% phí (từ 17/6/2026) để mua và đốt | Đỉnh ở D8 ($2.31), sau đó giảm gần như liên tục; đáy mới $0.34 (4/12/2026) | Không có sóng lớn | Phí giảm 96% từ đỉnh tháng 9–10/2025 | −83% |
+| **PUMP** (launchpad, để tham chiếu) | 14/7/2025 | Gần 100% doanh thu để mua lại (≈ $12–56M/tháng) | $0.0012 ở D347 (25/6/2026), −79% | 5.4× đến 4/10/2026 | Hồi theo ngành | −62% |
+| **XTEN** | 30/11/2026 | Ngân quỹ: ≈ $6.25M mua và đốt trong tối đa 3 tháng; 10M XTEN mua để stake cho validator | $0.087 ở D6 (5–6/12), −35% đến −37% | Đang hồi: +85% trong 4 ngày | Mua cho validator, công bố buyback, Kraken, eToro | Đỉnh hôm nay |
+
+Ghi chú về cột "Từ đỉnh đến nay":
+- So với đỉnh của sóng chính; riêng ASTER so với ATH $2.41.
+- Dùng giá đóng cửa ngày; ngày 10/12 lấy giá trong ngày.
+
+**Đáy và đỉnh năm 2026 (giá đóng cửa ngày).** Mọi đỉnh rơi vào 22/9–11/10, ngay sau đỉnh nhịp hồi của BTC (21/9). BTC hồi +48% từ 30/6 đến 21/9.
+
+| Token | Đáy | Đỉnh | Đáy → đỉnh | Từ đỉnh đến 10/12 |
+|---|---|---|---:|---:|
+| HYPE | 20/1 ($20.97) | 22/9 ($97.19) | 4.6× | −34% |
+| DRV (Derive, gần như không buyback) | 25/2 | 11/10 | 15.1× | −44% |
+| LIT | 30/3 ($0.808) | 23/9 ($5.31) | 6.6× | −63% |
+| BP | 27/5 ($0.120) | 26/9 ($1.35) | 11.3× | −53% |
+| PUMP | 25/6 | 4/10 | 5.4× | −62% |
+| DIME (Paradex, gần như không buyback) | 28/6 | 11/10 | 9.1× | −74% |
+| BTC (đối chứng) | 30/6 ($58.6k) | 21/9 ($86.7k) | 1.5× | −44% |
+
+**Buyback yield theo tháng** (năm hóa, % vốn hóa lưu hành trung bình tháng):
+
+| Tháng | LIT | HYPE | ASTER (ước tính) |
+|---|---:|---:|---:|
+| 12/2025 | – | 8.3% | 9.6% |
+| 1/2026 | 14.4% | 10.5% | 8.6% |
+| 2/2026 | 16.4% | 8.7% | 12.3% |
+| 3/2026 | 13.2% | 6.3% | 5.0% |
+| 4/2026 | 10.6% | 5.1% | 4.0% |
+| 5/2026 | 9.3% | 4.6% | 3.3% |
+| 6/2026 | 8.6% | 5.0% | 3.6% |
+| 7/2026 | 4.4% | 3.4% | 3.3% |
+| 8/2026 | 4.7% | 4.7% | 3.5% |
+| 9/2026 | 2.9% | 5.0% | 3.6% |
+| 10/2026 | 5.7% | 4.7% | 2.6% |
+| 11/2026 | 6.1% | 5.9% | 3.9% |
+
+Nguồn của bảng yield:
+- DefiLlama holders revenue. Với ASTER, buyback được ước tính từ phí nhân tỷ lệ công bố của từng giai đoạn: 40% (12/2025–1/2026), 80% (2–6/2026), 99% (từ 7/2026).
+- Vốn hóa lưu hành lấy từ CoinGecko.
+
+**Năm quy luật rút ra**
+
+1. **Buyback không chặn được cú xả airdrop.**
+   - LIT mua lại từ D7 vẫn mất 70% tới D91.
+   - EDGE mua khoảng $41M trong 2 tháng đầu, vẫn mất 84% từ đỉnh xuống đáy D97.
+   - ASTER dùng tới 99% phí vẫn −83%.
+   - Chỉ HYPE không bị xả: không có VC, và phí đã trên $1M/ngày ngay từ đầu.
+2. **Đáy thật thường đến ở D60–D120, khi buyback yield từ 10%/năm trở lên và doanh thu ngừng giảm.**
+   - BP đáy ở D65, LIT D91, EDGE D97, DIME D115. GRVT muộn hơn: D128 (5/12), chưa xác nhận.
+   - LIT tạo đáy khi yield 13–16%, HYPE khi yield 10.5% (1/2026).
+   - ASTER và APEX vẫn có yield, nhưng phí giảm hơn 95% từ đỉnh nên không có đáy bền.
+3. **Sóng lớn cần một cú sốc cung hoặc sản phẩm mới, rồi được beta ngành khuếch đại.**
+   - LIT khóa 4% float: +40%. LIT đốt 6.3% float: +20%.
+   - BP ra Backpack Securities: +80–90% trong ngày.
+   - Nhưng DRV (15×) và DIME (9×), gần như không có buyback, cũng tăng mạnh trong cùng cửa sổ. Phần lớn biên độ đến từ beta: BTC +48% từ 30/6 đến 21/9.
+4. **Đỉnh đến khi yield bị nén về 3–5% hoặc BTC đảo chiều.**
+   - Ở đỉnh, yield của LIT chỉ 2.9%, tức thị trường trả giá bằng 34 năm buyback. Yield của HYPE lúc đó là 5%.
+   - Mọi đỉnh nằm trong 22/9–11/10.
+5. **Sau đỉnh, buyback nhỏ không giữ được giá.**
+   - Mức giảm từ −34% (HYPE, mua lại khoảng $80M/tháng) tới −74% (DIME).
+   - Mở khóa (LIT hết cliff 27–30/12) và phí suy giảm lấn át buyback.
+
+> **Pattern trong một câu: buyback tạo sàn, xúc tác tạo sóng, beta quyết định sóng cao bao nhiêu.**
+> - **Dấu hiệu đáy:** D60–D120 sau TGE, yield từ 10%/năm, phí đi ngang hoặc tăng lại, có một cú sốc cung (khóa hoặc đốt từ 4% float trở lên).
+> - **Dấu hiệu đỉnh:** yield 3–5%, BTC hồi xong một nhịp, tin tốt không còn đẩy được giá.
+> - **Dấu hiệu hỏng:** phí giảm hơn 90% từ đỉnh, sự cố niềm tin (EDGE 2/6), mở khóa lớn sắp tới.
+
+### XTEN đặt vào pattern: giống và khác ở đâu
+
+**Buyback yield hiện tại** (năm hóa, % vốn hóa lưu hành):
+
+| Token | Yield | Ghi chú |
+|---|---:|---|
+| **XTEN · quỹ 3 tháng** | **53%** | $6.25M trong tối đa 3 tháng từ 9/12, chia cho vốn hóa lưu hành $47.7M, năm hóa. Tùy ý, có thể dừng bất cứ lúc nào |
+| **XTEN · nếu 100% phí** | **23%** | Giả định phí 30 ngày năm hóa ($11.1M) dùng hết để mua lại. Extended chưa cam kết tỷ lệ này |
+| EDGE | 18.8% | edgeX cam kết 100% lợi nhuận ròng cho buyback từ 6/2026 |
+| APEX | 11.3% | |
+| LIT | 6.1% | 100% phí sàn dùng mua LIT |
+| HYPE | 5.9% | Phần lớn phí về Assistance Fund mua HYPE |
+| ASTER | 3.9% | 99% phí hằng ngày mua và đốt từ 17/6/2026 (ước tính) |
+| DYDX | 3.4% | |
+
+**FDV so với phí năm hóa:**
+
+| Token | FDV | Phí năm hóa | FDV / phí |
+|---|---:|---:|---:|
+| ASTER | $3.10B | $71M | 44× |
+| HYPE | $60.5B | $1.61B | 38× |
+| LIT | $1.94B | $128M | 15× |
+| **XTEN** | **$158M** | **$11.1M** | **14×** |
+| APEX | $70M | $8.2M | 8.5× |
+| EDGE | $173M | $37M | 4.7× |
+
+Cách tính: phí 30 ngày gần nhất nhân 365/30 (DefiLlama), FDV theo CoinGecko ngày 10/12.
+- XTEN đứng giữa nhóm: rẻ hơn LIT một chút, đắt hơn EDGE và APEX (hai dự án đang suy yếu).
+- Nếu phí Extended hồi về $2M/tháng, cùng FDV thì bội số chỉ còn khoảng 6–7×.
+
+**Giống pattern tăng (điểm cộng)**
+- **Yield cao nhất nhóm:** chương trình tương đương khoảng 53%/năm, hay khoảng 13% vốn hóa lưu hành trong 3 tháng. Mức này cao hơn yield của LIT (13–16%) và HYPE (10.5%) lúc hai token này tạo đáy.
+- **Cung co lại:**
+  - Token mua lại bị đốt.
+  - 10M XTEN stake cho validator, cộng eToro mua tối thiểu $1M.
+  - Airdrop không claim quay về Ecosystem Fund sau 31/12.
+  - 12 tháng không có unlock team hay nhà đầu tư, trái ngược LIT đang sắp hết cliff.
+- **Mạnh hơn thị trường:** +16% từ D1, trong khi từ 30/11 BTC −19%, LIT −31%, EDGE −27%.
+- **Không đắt:** FDV khoảng 14 lần phí năm hóa, ở giữa nhóm.
+- **Có sẵn xúc tác:** eToro, sàn tier-1 (Coinbase, Bybit, OKX, Binance), bật delegation cho validator, trả phí bằng XTEN rồi đốt.
+
+**Khác pattern (điểm trừ)**
+- **Đáy đến quá sớm:** D6 và chỉ −37%, trong khi 5/6 token airdrop có đáy thật sau D60 và thấp hơn D1 48–81%. Ngoại lệ duy nhất là HYPE, nhưng HYPE có phí trên $1M/ngày.
+- **Phí yếu:** khoảng $30–37k/ngày, −83% so với tháng 1/2026. Khi chương trình hết, nếu phí không tăng thì lực mua tự nhiên rất nhỏ: khoảng $11M/năm kể cả khi dùng 100% phí.
+- **Buyback tùy ý:** không báo trước, có thể dừng. Nhịp bật 5–9/12 trùng với đợt mua cho validator, mà đợt này đã xong ngày 9/12, nên một phần lực mua đã mất.
+- **Thị trường xấu:**
+  - BTC trong xu hướng giảm, tâm lý Extreme Fear. Nhóm perp đang bị bán.
+  - LIT hết cliff cuối tháng 12, và TGE của Variational có thể hút vốn.
+- **Thanh khoản mỏng:** volume spot khoảng $5M/ngày, OI perp trên Hyperliquid khoảng $6.7M. Giá dễ bị kéo mạnh cả hai chiều.
+
+### Chart XTEN: còn chỉnh tiếp không?
+
+Dữ liệu: perp XTEN trên Hyperliquid, nến 4h từ 15/11 và nến 1h từ TGE.
+- Volume từ TGE đến nay là $49.6M.
+- AVWAP từ TGE là $0.1319. POC nằm ở $0.140–0.145.
+- Value area (vùng chứa 70% volume) là $0.1225–0.155.
+
+| Mức | Giá | Căn cứ |
+|---|---:|---|
+| Kháng cự 3 | $0.235–0.25 | Vùng giao dịch dày của pre-market đầu tháng 11 |
+| Kháng cự 2 | $0.18–0.19 | Vùng pre-market 15–24/11, FDV $180–190M |
+| Kháng cự 1 | $0.162–0.165 | Đỉnh 1/12 ($0.163) và đỉnh hôm nay. Đóng ngày trên mức này là breakout |
+| **Vùng A** | **$0.142–0.147** | POC ($0.140–0.145), Fibonacci 23.6% ($0.145), giá đóng 9/12 |
+| **Vùng B** | **$0.124–0.134** | AVWAP từ TGE $0.132, giá vốn mua validator $0.1247, Fibonacci 38.2–50% ($0.134–0.125), cạnh dưới value area $0.1225 |
+| **Vùng C** | **$0.103–0.117** | Fibonacci 61.8–78.6%, giá đóng 4/12 và 7/12 ($0.117), đáy 4/12 ($0.104) |
+| Đáy | $0.087–0.088 | Đáy đôi 5/12 và 6/12. Đóng ngày dưới $0.086 thì kịch bản tăng sai |
+
+Fibonacci đo trên nhịp từ $0.0871 (5/12) lên $0.1625 (10/12), giá perp Hyperliquid.
+
+**Tín hiệu cho thấy sắp chỉnh**
+- Giá tăng khoảng 85% trong 4 ngày và đang chạm lại đỉnh 1/12 ($0.163), nhưng volume thấp hơn hẳn.
+  - Volume perp trên Hyperliquid ngày 10/12 khoảng $1.1M (tính đến 12:00 UTC).
+  - Để so sánh: $14.4M ngày 30/11 và $12.5M ngày 1/12.
+- Lực mua cho validator đã kết thúc ngày 9/12. Riêng 7–8/12, đợt này mua 3.9M XTEN, khoảng $467k.
+- Tin buyback đã vào giá (+12% so với giá đóng 9/12), trong khi BTC vẫn đang giảm.
+
+**Tín hiệu đỡ giá**
+- Funding khoảng 0.001%/giờ, thấp hơn mức nền 0.00125%/giờ: long chưa dùng đòn bẩy quá đông.
+- OI tăng lên 42M XTEN (≈ $6.7M), từ 9.2M trước TGE: có vị thế mới mở, không chỉ là short đóng lệnh.
+- Lực mua trong các nhịp giảm:
+  - Ngân quỹ có khoảng $69k/ngày nếu chia đều chương trình trong 90 ngày.
+  - eToro mua tối thiểu $1M trước khoảng 14/12.
+
+**Đánh giá (chủ quan):**
+- Khoảng 60% khả năng giá chỉnh về vùng A–B ($0.124–0.147) trong 1–2 tuần, trước khi vượt được $0.165.
+- Khoảng 25–30% khả năng thủng đáy $0.087 trong 3 tháng.
+- Rủi ro dồn vào cuối tháng 1 đến tháng 3/2027, vì hai lý do trùng nhau:
+  - Đây là cửa sổ D60–D120, nơi các token khác tạo đáy thật.
+  - Chương trình buyback hết hạn vào khoảng 9/3/2027, muộn nhất 30/4/2027.
+
+### Nếu tin XTEN còn lên: vào ở đâu, chốt ở đâu, sai ở đâu
+
+**Kịch bản 3–6 tháng (xác suất chủ quan)**
+
+| Kịch bản | Xác suất | Giá | FDV | Điều kiện |
+|---|---:|---|---|---|
+| Bear | 25% | $0.065–0.09 | $65–90M | BTC rơi về $40–45k, buyback dừng hoặc mua nhỏ, phí vẫn khoảng $1M/tháng. Đi đúng base rate: đáy thật ở D60–D120 |
+| **Base** | **45%** | **$0.12–0.20** | **$120–200M** | Dao động quanh AVWAP, buyback đỡ các nhịp giảm, rồi quay lại vùng pre-market $0.18–0.19 |
+| Bull | 22% | $0.22–0.32 | $220–320M | Một xúc tác lớn (sàn tier-1 hoặc eToro phân phối), phí hồi về $1.5–2M/tháng, FDV giữ khoảng 12–14 lần phí |
+| Sóng ngành | 8% | $0.40–0.57 | $400–570M | Một nhịp hồi như quý 3/2026 (BTC +40–50%). Tăng 4.6–6.6 lần từ đáy $0.087, như HYPE và LIT |
+
+**Kế hoạch 3 vùng** (tính trên số vốn định dành cho XTEN):
+1. **Vùng A $0.142–0.147: 25%.** Căn cứ: POC, Fibonacci 23.6% và giá đóng 9/12. Dùng khi chỉ chỉnh nông.
+2. **Vùng B $0.124–0.134: 40%, vùng chính.** Căn cứ: AVWAP từ TGE, giá vốn của đợt mua validator, Fibonacci 38.2–50%. Đây là vùng Extended có nhiều lý do để mua mạnh nhất.
+3. **Vùng C $0.103–0.117: 35%.** Chỉ khớp khi BTC bị xả mạnh (Fibonacci 61.8–78.6%). Phần này cũng là vốn dự phòng cho cửa sổ D60–D120; đừng dời lên cao vì sợ lỡ tàu.
+
+Quản lý lệnh:
+- **Giá vốn trung bình** nếu khớp đủ 3 vùng: khoảng $0.126.
+- **Dừng lỗ:** đóng ngày dưới $0.086 (thủng đáy đôi).
+  - Từ giá vốn trung bình, mức lỗ khoảng −32%.
+  - Vì vậy vốn cho XTEN chỉ nên là phần nhỏ của danh mục. Nếu chấp nhận mất 1% tài khoản, tổng vị thế khoảng 3% tài khoản.
+- **Nếu không có nhịp chỉnh:** thay vùng A bằng lệnh breakout.
+  - Điều kiện: giá đóng ngày trên $0.165 với volume cao hơn trung bình 3 ngày.
+  - Mua 20–25%, dừng lỗ dưới $0.142.
+- **Chốt lời từng phần:**
+  - 30% ở $0.18–0.19, 30% ở $0.235–0.25.
+  - Giữ 40% còn lại, và dời dừng lỗ về giá vốn khi giá vượt $0.19.
+- **Đòn bẩy thấp hoặc không dùng:** OI perp chỉ khoảng $6.7M, và đã có ngày biên độ gần 50% (30/11: $0.107–0.159).
+
+**Lịch và tín hiệu cần theo dõi**
+
+| Thời điểm | Sự kiện | Vì sao quan trọng |
+|---|---|---|
+| ~14/12/2026 | Hạn eToro mua tối thiểu $1M XTEN | Lực mua cuối cùng đã được báo trước |
+| Tháng 12/2026 | Variational TGE | Polymarket 83% trước 31/12; có thể hút vốn khỏi XTEN |
+| 27–30/12/2026 | LIT hết cliff | Áp lực lên tâm lý cả nhóm perp |
+| 31/12/2026 | Hạn claim XTEN | Phần chưa claim về Ecosystem Fund, cung lưu hành giảm |
+| 28/1–29/3/2027 | Cửa sổ D60–D120 của XTEN | Nơi các token airdrop khác thường tạo đáy thật (trung vị D97, tương ứng khoảng 6/3/2027) |
+| ~9/3/2027 | Chương trình buyback hết 3 tháng | Muộn nhất 30/4/2027 |
+| ~Tháng 12/2027 | Bắt đầu mở khóa team và nhà đầu tư | |
+
+Tín hiệu cần theo dõi:
+- **Báo cáo mua và đốt của Extended:** so khối lượng thực tế với mức khoảng $69k/ngày nếu chia đều.
+- **Phí Extended trên DefiLlama:** quay lại từ $50k/ngày trở lên là tín hiệu tốt; dưới $20k/ngày là xấu.
+- **Tổng XTEN đang stake:** stake càng nhiều thì float càng co (APR cũng tự giảm theo).
+- **Niêm yết Coinbase, Bybit, OKX, Binance:** Polymarket hiện cho 3–12%.
+- **BTC:** có giữ được vùng $45–48k không.
+- **Funding XTEN trên Hyperliquid:** trên 0.005%/giờ kèm OI tăng nhanh nghĩa là long quá đông, cần cẩn thận.
+
+*Đây là phân tích dữ liệu, không phải lời khuyên đầu tư. XTEN có vốn hóa lưu hành chỉ khoảng $48M và thanh khoản mỏng, nên mọi mức giá ở trên có thể bị xuyên thủng trong một cây nến.*
+
+### Nguồn cho phần cập nhật 10/12
+
+- Extended:
+  - [Issuer & white paper (công bố 30/11, 7/12, 9/12)](https://docs.extended.exchange/extended-resources/xten/issuer-and-white-paper)
+  - [Crypto Briefing: ngân sách mua và đốt XTEN](https://cryptobriefing.com/extended-xten-buyback-burn-budget/)
+  - [Wisevoter: chương trình buyback](https://wisevoter.com/world/2026/12/09/extended-ecosystem-xten-buyback-program)
+  - [BlockchainReporter (qua CoinStats): unlock và staking](https://coinstats.app/news/53cef33323ba137c96413a6dee3e38f24ac64d321e33f5f001815f77105b77cd_XTEN-Unlocks-30-of-Supply-Tomorrow-Staking-Opens-Today-and-the-Exit-Takes-Seven-Days/)
+  - [AirdropAlert: tokenomics XTEN](https://airdropalert.com/blogs/xten-tokenomics/)
+- Polymarket:
+  - [Extended FDV (đã chốt)](https://polymarket.com/event/extended-fdv-above-one-day-after-launch)
+  - [Extended niêm yết trong 30 ngày](https://polymarket.com/event/extended-listed-on-within-30-days-of-tge)
+  - [Variational FDV](https://polymarket.com/event/variational-fdv-above-one-day-after-launch)
+- Lighter:
+  - [The Block: LIT bắt đầu buyback](https://www.theblock.co/post/384399/lighter-lit-buyback)
+  - [KuCoin: LIT +40% (khóa 10M LIT, Telegram)](https://www.kucoin.com/news/flash/lit-surges-40-amid-buybacks-and-telegram-integration)
+  - [BeInCrypto: đổi tokenomics, đốt và staking](https://beincrypto.com/lighter-lit-token-price-burn-staking-yield/)
+  - [The Defiant: đốt LIT đã mua lại](https://thedefiant.io/news/markets/lighter-to-burn-repurchased-lit-fund-staking-from-ecosystem-reserve)
+- Backpack:
+  - [HTX: BP +300% trong 2 tuần](https://www.htx.com/news/bp-price-soars-300-in-2-weeks-what-is-backpack-betting-on-RHis4CUQ/)
+  - [Crypto Briefing: BP và cổ phiếu SpaceX token hóa](https://cryptobriefing.com/backpack-bp-token-surges-spacex-stock/)
+  - [DefiLlama: quyền của token BP](https://defillama.com/protocol/token-rights/backpack)
+  - [Backpack: BP Program FAQ](https://support.backpack.exchange/exchange/programs/backpack-participant-program/bp-program-faq)
+- edgeX:
+  - [The Block: EDGE sập 71%](https://www.theblock.co/news/defi/2026-06-03-edgex-offers-refunds-200000-usdc-bounty-71-token-flash-crash-403567)
+  - [Cointelegraph: ZachXBT nghi thao túng nội bộ](https://cointelegraph.com/news/edgex-blames-external-party-for-token-crash-as-zachxbt-points-to-insider-manipulation)
+  - [CoinMarketCap: cập nhật edgeX](https://coinmarketcap.com/cmc-ai/edgex/latest-updates/)
+- Hyperliquid:
+  - [24/7 Wall St.: HYPE lập đỉnh tháng 9/2026](https://247wallst.com/investing/2026/09/21/why-is-hyperliquid-up-today/)
+  - [KuCoin: ETF và tổ chức](https://www.kucoin.com/news/flash/hyperliquid-hype-hits-62-14-ath-on-institutional-and-regulatory-catalysts)
+  - [crypto.news: futures SpaceX trên Hyperliquid](https://crypto.news/hype-rallies-to-new-ath-at-76-70-as-spacex-futures-fuel-hyperliquid-activity/)
+- Aster:
+  - [FXStreet: Stage 6 buyback](https://www.fxstreet.com/cryptocurrencies/news/aster-price-forecast-aster-extends-recovery-on-stage-6-buyback-program-202602041112)
+  - [KuCoin: buyback và đốt tháng 10/2026](https://www.kucoin.com/blog/aster-token-buyback-burn-staking-rewards-october-2026)
+- Thị trường:
+  - [Motley Fool: vì sao BTC giảm](https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/)
+  - [FXStreet: BTC thủng $50k](https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-breaks-below-50-000-for-the-first-time-since-august-2024-202612041832)
+- Dữ liệu trực tiếp:
+  - Hyperliquid info API: nến 1h, 4h, 1 ngày; funding; OI.
+  - CoinGecko market_chart: giá và vốn hóa lưu hành 365 ngày.
+  - DefiLlama summary/fees: dailyFees, dailyRevenue, dailyHoldersRevenue.
 
 ---
 
@@ -179,6 +520,7 @@ VAR tính với khoảng 10.8M points lúc TGE, XTEN với khoảng 70M points.
    - **Variational: $0.8–1.3B**, khoảng $24–39/point (bản 18/11: $0.6–1.0B; nâng vì vòng Series B $1.5B).
    - **Extended: $140–200M**, khoảng $0.60–0.86/point (bản 18/11: $130–220M). TGE ngày 30/11.
    - Đối chiếu 24/11: Polymarket VAR median khoảng $1.24B, XTEN khoảng $165M. Pre-market XTEN $0.189.
+   - **Kết quả (10/12):** FDV D1 của XTEN khoảng $133–163M, ở nửa dưới vùng base. Đáy $0.087 ngày 5/12, nay $0.160. Median VAR trên Polymarket giảm về khoảng $0.89B. Xem mục "Cập nhật 10/12/2026".
 8. **Điểm chất lượng (thang 5, cập nhật 24/11):** Variational 3.85 > Arcus 3.00 ≈ QFEX 2.95 > RISEx 2.75 > TxFlow 2.55 ≈ Bulk 2.55 > Extended 2.50.
    - Theo Polymarket (24/11), không dự án new-gen nào có khả năng cao TGE trước 2027: RISE 11% trước 31/12/2026, RISEx 1.9%, BULK 1.8%.
 9. **Narrative tăng trưởng của 2026 là TradFi perps 24/7** (cổ phiếu, chỉ số, hàng hóa, FX).

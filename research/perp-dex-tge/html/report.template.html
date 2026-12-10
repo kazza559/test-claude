@@ -557,7 +557,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     <a class="brand" href="#top"><span class="brand-mark">TGE</span><span class="brand-text">Perp DEX playbook</span></a>
     <div class="now" id="nowReading" aria-live="polite"></div>
     <nav class="chips" aria-label="Mục lục nhanh">
-      <a href="#cap-nhat" class="new">Mới 24/11</a>
+      <a href="#buyback" class="new">Mới 10/12</a>
+      <a href="#cap-nhat">24/11</a>
       <a href="#tldr">TL;DR</a>
       <a href="#boi-canh">1 · Bối cảnh</a>
       <a href="#lich-su">2 · Lịch sử TGE</a>
@@ -581,7 +582,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
   <aside class="toc" aria-label="Mục lục">
     <p class="toc-title">Mục lục</p>
     <ol>
-      <li><a href="#cap-nhat"><span class="n">★</span>Cập nhật 24/11</a></li>
+      <li><a href="#buyback"><span class="n">★</span>10/12: buyback &amp; XTEN</a></li>
+      <li><a href="#cap-nhat"><span class="n">◆</span>Cập nhật 24/11</a></li>
       <li><a href="#tldr"><span class="n">0</span>TL;DR</a></li>
       <li><a href="#boi-canh"><span class="n">1</span>Bối cảnh thị trường</a></li>
       <li><a href="#lich-su"><span class="n">2</span>Lịch sử các perp đã TGE</a></li>
@@ -597,7 +599,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <li><a href="#nguon"><span class="n">↗</span>Nguồn</a></li>
     </ol>
     <div class="toc-meta">
-      <span>Dữ liệu gốc 18/11/2026, cập nhật 24/11/2026 (UTC)</span>
+      <span>Dữ liệu gốc 18/11/2026, cập nhật 24/11 và 10/12/2026 (UTC)</span>
       <span>Không phải lời khuyên đầu tư</span>
     </div>
   </aside>
@@ -608,10 +610,10 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
   <header class="hero" id="top">
     <div class="eyebrow"><span class="dot"></span>Báo cáo nghiên cứu · Perp DEX airdrop</div>
     <h1>Perp DEX: pattern TGE từ dữ liệu lịch sử và định giá Extended, Variational, nhóm new-gen</h1>
-    <p class="lede">Phân tích gốc chốt số liệu ngày 18/11/2026; bản này cập nhật đến 24/11/2026 (UTC). Nguồn chính: Polymarket (gamma API, lịch sử giá và sổ lệnh CLOB), CoinGecko, Hyperliquid (pre-market, funding), DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 23/11/2026), chỉ số Fear &amp; Greed, tin tức và các thread phân tích trên X (xem mục Nguồn). Các con số có ghi “ước tính” là suy luận của mình, không phải số công bố.</p>
+    <p class="lede">Phân tích gốc chốt số liệu ngày 18/11/2026, cập nhật ngày 24/11 và 10/12/2026 (UTC). Bản 10/12 thêm phần pattern tăng giá của các token perp có buyback và kế hoạch cho XTEN sau TGE. Nguồn chính: Polymarket (gamma API, lịch sử giá và sổ lệnh CLOB), CoinGecko, Hyperliquid (pre-market, funding), DefiLlama (phí, doanh thu, OI), Castle Labs (OI/volume ngày 23/11/2026), chỉ số Fear &amp; Greed, tin tức và các thread phân tích trên X (xem mục Nguồn). Các con số có ghi “ước tính” là suy luận của mình, không phải số công bố.</p>
     <div class="meta-row">
-      <a class="pill new" href="#cap-nhat">Mới 24/11: Variational định giá $1.5B, Extended TGE 30/11 →</a>
-      <span class="pill"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Dữ liệu gốc 18/11 · cập nhật 24/11/2026</span>
+      <a class="pill new" href="#buyback">Mới 10/12: pattern buyback và kế hoạch XTEN →</a>
+      <span class="pill"><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Dữ liệu gốc 18/11 · cập nhật 24/11 và 10/12/2026</span>
       <span class="pill">7 perp đã TGE làm mẫu</span>
       <span class="pill">7 dự án chưa TGE được định giá</span>
       <span class="pill warn"><svg class="ico ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>Không phải lời khuyên đầu tư</span>
@@ -628,7 +630,8 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
     </div>
     <nav class="jump" aria-label="Đi nhanh tới">
       <span class="lab">Đi thẳng tới:</span>
-      <a class="btn primary" href="#cap-nhat">Cập nhật 24/11<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn primary" href="#buyback">Mới 10/12: buyback &amp; XTEN<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a class="btn" href="#cap-nhat">Cập nhật 24/11</a>
       <a class="btn" href="#tldr">TL;DR</a>
       <a class="btn" href="#extended">Extended</a>
       <a class="btn" href="#variational">Variational</a>
@@ -636,6 +639,322 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <a class="btn" href="#checklist">Checklist</a>
     </nav>
   </header>
+
+  <!-- ================= UPDATE 10/12: BUYBACK PATTERN & XTEN ================= -->
+  <section id="buyback" aria-labelledby="h-bb">
+    <div class="upd">
+    <div class="sec-head">
+      <span class="sec-num new">Mới</span>
+      <h2 id="h-bb">Cập nhật 10/12/2026: token perp có buyback tăng giá ra sao, và áp vào XTEN</h2>
+      <p class="lede">Mục này trả lời ba câu hỏi. Token perp DEX có doanh thu và buyback đã tăng giá theo pattern nào sau TGE? XTEN còn bao nhiêu dư địa? Chart XTEN hiện tại có chỉnh tiếp không, và nên vào ở đâu? Dữ liệu dùng: giá ngày của HYPE, LIT, BP, EDGE, ASTER, APEX, PUMP, DIME, DRV; dòng buyback và phí từ DefiLlama; nến 1h và 4h của XTEN trên Hyperliquid; công bố chính thức của Extended. Chốt số liệu 10/12/2026 khoảng 12:00 UTC.</p>
+    </div>
+
+    <div class="kpis">
+      <div class="kpi em"><span class="k">XTEN hiện tại</span><span class="v">$0.160</span><span class="d">FDV ≈ $160M; đỉnh mới, khoảng +85% từ đáy $0.087</span></div>
+      <div class="kpi"><span class="k">Đáy sau TGE của XTEN</span><span class="v">D6 · −35%</span><span class="d">$0.087 ngày 5–6/12, so với giá đóng D1 $0.133–0.138</span></div>
+      <div class="kpi em"><span class="k">Buyback XTEN đã công bố</span><span class="v">≈ $6.25M</span><span class="d">mua và đốt trong tối đa 3 tháng từ 9/12, ≈ 13% vốn hóa lưu hành</span></div>
+      <div class="kpi"><span class="k">Phí Extended (30 ngày, năm hóa)</span><span class="v">≈ $11M</span><span class="d">−83% so với tháng 1/2026 ($6M/tháng)</span></div>
+      <div class="kpi"><span class="k">Đáy thật của token airdrop</span><span class="v">D65–D128</span><span class="d">5/6 token (trung vị D97), thấp hơn D1 48–81%; HYPE là ngoại lệ</span></div>
+      <div class="kpi"><span class="k">Sóng hồi ngành 2026</span><span class="v">4.6–15×</span><span class="d">từ đáy lên đỉnh; mọi đỉnh nằm trong 22/9–11/10</span></div>
+      <div class="kpi"><span class="k">Buyback yield: lúc đáy → lúc đỉnh</span><span class="v">10–16% → 3–5%</span><span class="d">năm hóa, trên vốn hóa lưu hành (HYPE, LIT)</span></div>
+      <div class="kpi"><span class="k">BTC</span><span class="v">$48.2k</span><span class="d">−35% trong 30 ngày; thủng $50k từ 4/12</span></div>
+    </div>
+
+    <h3 class="sub">Điểm tin 25/11 → 10/12</h3>
+    <div class="news">
+      <article class="nw-card key">
+        <span class="nw-date">30/11</span>
+        <h4>XTEN TGE: FDV ngày đầu khoảng $133–163M</h4>
+        <ul>
+          <li>Giá đóng cửa D1 $0.133–0.142 tùy nguồn (CoinGecko, Hyperliquid), cao nhất $0.163. Trúng vùng base $140–200M của bản 24/11, nhưng ở nửa dưới.</li>
+          <li>Polymarket đã chốt: FDV một ngày sau TGE trên $150M là “Yes”, trên $300M là “No”. Kèo Kraken niêm yết trong 30 ngày: “Yes”.</li>
+          <li>Spot có trên Gate (volume lớn nhất), LBank, Kraken, Bitvavo, MEXC, Uniswap v4. Chưa có Binance, Bybit, OKX, Coinbase. Polymarket cho khả năng niêm yết trong 30 ngày: Coinbase 12%, Bybit 10.5%, OKX 8.5%, Binance 3%.</li>
+          <li>Sau đó bị xả 37% về $0.087 (5–6/12), rồi hồi khoảng 85% lên đỉnh mới $0.162 hôm nay.</li>
+        </ul>
+      </article>
+      <article class="nw-card key">
+        <span class="nw-date">30/11–9/12</span>
+        <h4>Extended mua 10M XTEN cho validator, rồi công bố mua và đốt thêm khoảng $6.25M</h4>
+        <ul>
+          <li><strong>Validator:</strong> 10,000,000 XTEN với giá $1,247,437.72 (trung bình $0.1247), mua hằng ngày trên sàn spot của Extended. Số này được stake làm self-stake, không đốt. Mua nhiều nhất ngày 7/12 (2.26M XTEN) và 8/12 (1.61M), trùng nhịp bật khỏi đáy. Đã xong ngày 9/12.</li>
+          <li><strong>Mua và đốt (duyệt 9/12):</strong> ngân sách $7.5M trừ phần validator, còn khoảng $6.25M. Thời hạn tối đa 3 tháng từ lần mua đầu, muộn nhất 30/4/2027. Mỗi sàn không quá 25% volume trung bình ngày. Toàn bộ token mua được sẽ bị đốt.</li>
+          <li>Không báo trước thời điểm mua; có thể dừng, mua ít hơn hoặc không mua. Không nêu nguồn tiền, cũng không cam kết tỷ lệ phí nào cho buyback. Đây là buyback từ ngân quỹ, khác HYPE, LIT, ASTER (lấy thẳng từ phí).</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">30/11</span>
+        <h4>eToro chạy validator, cam kết mua tối thiểu $1M XTEN</h4>
+        <ul>
+          <li>Trong 14 ngày sau khi XTEN niêm yết, tức trước khoảng 14/12, để đủ mức self-stake tối thiểu. eToro từng dẫn vòng chiến lược $12.5M của Extended (2/7/2026).</li>
+          <li>17.4M XTEN từ points của desk market making chuyển về Extended Ecosystem Limited (29/11). Trong đó 12M cho 3 market maker vay trong 12 tháng, 5.4M giữ lại cho đối tác.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">Cung</span>
+        <h4>Lưu hành 300M; 12 tháng không có unlock của team và nhà đầu tư</h4>
+        <ul>
+          <li>300M XTEN airdrop mở khóa 100% ở TGE. Hạn claim 31/12/2026; phần không claim chuyển về Ecosystem Fund.</li>
+          <li>Team khóa 1 năm rồi trả đều theo tháng (whitepaper v1.1, bỏ cliff tháng 12). Phần nhà đầu tư cũng chưa mở trong 12 tháng.</li>
+          <li>Staking: APR = 3% × √(150M ÷ tổng stake), trả từ quỹ 150M, unstake mất 7 ngày. Trả phí bằng XTEN được giảm giá, và phần XTEN đó có thể bị đốt.</li>
+          <li>Hệ quả: 3 tháng tới cung lưu hành nhiều khả năng co lại (đốt, stake cho validator, airdrop không claim). Trong nhóm so sánh, hiếm token nào có điều này.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">4/12</span>
+        <h4>BTC thủng $50k; cả nhóm perp giảm, riêng XTEN đi ngược</h4>
+        <ul>
+          <li>BTC $48.2k, −35% trong 30 ngày, lần đầu dưới $50k từ 8/2024. Lý do được nêu: lo AI và máy tính lượng tử phá được mã hóa, kỳ vọng thắt chặt tiền tệ. Standard Chartered hạ mục tiêu cuối 2026 từ $100k xuống $60k.</li>
+          <li>Từ 30/11 đến nay: BTC −19%, HYPE −6%, ASTER −16%, BP −16%, EDGE −27%, LIT −31%. Ngược chiều: XTEN +16% (so với D1), GRVT +33%, APEX +13%.</li>
+        </ul>
+      </article>
+      <article class="nw-card">
+        <span class="nw-date">VAR</span>
+        <h4>Variational chưa TGE; Polymarket hạ kỳ vọng FDV</h4>
+        <ul>
+          <li>P(có token trước 31/12) là 83%.</li>
+          <li>Median FDV D1 khoảng $0.89B, từ $1.24B ngày 24/11 (−28%). P(FDV &gt; $1B) 37.5%, P(&gt; $1.5B) 15.5%.</li>
+        </ul>
+      </article>
+    </div>
+
+    <h3 class="sub">Pattern: token perp có doanh thu và buyback đã tăng giá thế nào</h3>
+    <figure class="fig">
+      <div class="fig-head">
+        <div class="fig-title">Giá sau TGE, chuẩn hóa D1 = 100 (thang log)</div>
+        <div class="fig-sub">HYPE không có cú xả đầu. LIT, BP, EDGE chỉ có đáy thật trong khoảng D60–D120, sau đó mới có sóng lớn. XTEN mới ở D11.</div>
+      </div>
+      <ul class="legend" id="lg-bbp"></ul>
+      <div class="chart" id="c-bb-paths" tabindex="0" aria-label="Biểu đồ giá sau TGE của HYPE, LIT, BP, EDGE và XTEN, chuẩn hóa D1 bằng 100"></div>
+      <figcaption class="fig-foot">Nguồn: CoinGecko (LIT, BP, EDGE, XTEN; giá lúc 00:00 UTC hằng ngày, điểm cuối là giá trong ngày 10/12), Hyperliquid (HYPE spot). Đường HYPE dừng ở D400 (đầu tháng 1/2026).</figcaption>
+    </figure>
+
+    <div class="tbl">
+      <div class="table-wrap">
+        <table class="sticky w-lg">
+          <thead><tr><th>Token</th><th>TGE</th><th>Cơ chế mua lại</th><th>Đáy sau TGE</th><th>Sóng chính</th><th>Xúc tác</th><th class="n">Từ đỉnh đến nay</th></tr></thead>
+          <tbody>
+            <tr><td><strong>HYPE</strong></td><td class="nw">29/11/2024</td><td>Phần lớn phí vào Assistance Fund, mua HYPE mỗi ngày (≈ $80M/tháng gần đây)</td><td>Không bị xả: D1 $6.25, lên $35 sau 3 tuần. Đáy chu kỳ 2026: $21 (20/1/2026)</td><td>$21 → $97.2 (22/9/2026), 4.6×</td><td>ETF spot HYPE của 21Shares, Goldman nắm giữ, futures SpaceX trên HIP-3, sản phẩm lending, float khoảng 26%</td><td class="n"><span class="chg down">−34%</span></td></tr>
+            <tr><td><strong>LIT</strong></td><td class="nw">30/12/2025</td><td>100% phí mua LIT từ 5/1/2026; khóa 10M LIT (8/4); đốt 15.5M LIT và staking 6% (30/6)</td><td>$0.81 ở D91 (30/3), −70% so với D1</td><td>$0.81 → $5.31 (23/9), 6.6×</td><td>Mỗi đợt sốc cung +20–40% trong ngày; tích hợp Telegram; perp cổ phiếu cùng Robinhood</td><td class="n"><span class="chg down">−63%</span></td></tr>
+            <tr><td><strong>BP</strong></td><td class="nw">23/3/2026</td><td>Không có buyback từ doanh thu. Giá trị đến từ Equity Exchange: pool 20% cổ phần công ty cho người stake BP</td><td>$0.12 ở D65 (27/5), −48%</td><td>$0.12 → $1.35 (26/9), 11.3×</td><td>Backpack Securities (2/6, +80–90% trong ngày), cổ phiếu SpaceX token hóa (12/6); tháng 9 tăng cùng cả ngành</td><td class="n"><span class="chg down">−53%</span></td></tr>
+            <tr><td><strong>EDGE</strong></td><td class="nw">31/3/2026</td><td>Mua lại mạnh ngay sau TGE (≈ $41M trong tháng 4–5), sau đó cam kết 100% lợi nhuận ròng</td><td>Lên trước: $1.51 ở D53. Sập 71% ngày 2/6 (bị nghi thao túng), đáy $0.24 ở D97</td><td>Chỉ hồi 2.6× (6/7 → 18/9) rồi giảm tiếp</td><td>Không có xúc tác mới; niềm tin tổn hại, doanh thu giảm</td><td class="n"><span class="chg down">−72%</span></td></tr>
+            <tr><td><strong>ASTER</strong></td><td class="nw">17/9/2025</td><td>40% → 80% → 99% phí (từ 17/6/2026) để mua và đốt</td><td>Đỉnh ở D8 ($2.31), sau đó giảm gần như liên tục; đáy mới $0.34 (4/12/2026)</td><td>Không có sóng lớn</td><td>Phí giảm 96% từ đỉnh tháng 9–10/2025</td><td class="n"><span class="chg down">−83%</span></td></tr>
+            <tr><td><strong>PUMP</strong> <span class="sub">(launchpad, để tham chiếu)</span></td><td class="nw">14/7/2025</td><td>Gần 100% doanh thu để mua lại (≈ $12–56M/tháng)</td><td>$0.0012 ở D347 (25/6/2026), −79%</td><td>5.4× đến 4/10/2026</td><td>Hồi theo ngành</td><td class="n"><span class="chg down">−62%</span></td></tr>
+            <tr class="em"><td><strong>XTEN</strong></td><td class="nw">30/11/2026</td><td>Ngân quỹ: ≈ $6.25M mua và đốt trong tối đa 3 tháng; 10M XTEN mua để stake cho validator</td><td>$0.087 ở D6 (5–6/12), −35% đến −37%</td><td>Đang hồi: +85% trong 4 ngày</td><td>Mua cho validator, công bố buyback, Kraken, eToro</td><td class="n">Đỉnh hôm nay</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
+      <p class="fn">“Từ đỉnh đến nay”: so với đỉnh của sóng chính (ASTER so với ATH $2.41). Giá đóng cửa ngày; ngày 10/12 lấy giá trong ngày.</p>
+    </div>
+
+    <div class="grid-2">
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Đáy và đỉnh năm 2026 của từng token</div>
+          <div class="fig-sub">Số bên phải là bội số từ đáy lên đỉnh. Mọi đỉnh rơi vào 22/9–11/10, ngay sau đỉnh nhịp hồi của BTC (21/9).</div>
+        </div>
+        <ul class="legend">
+          <li><span class="k-dot" style="background:var(--o1)"></span>Đáy</li>
+          <li><span class="k-dot" style="background:var(--o3)"></span>Đỉnh</li>
+        </ul>
+        <div class="chart" id="c-bb-cycle" tabindex="-1"></div>
+        <figcaption class="fig-foot">Nguồn: Hyperliquid (HYPE, PUMP, BTC), CoinGecko (LIT, BP, DIME, DRV). Giá đóng cửa ngày. DRV (Derive) và DIME (Paradex) gần như không có buyback.</figcaption>
+      </figure>
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Buyback yield theo tháng (năm hóa, % vốn hóa lưu hành)</div>
+          <div class="fig-sub">LIT và HYPE tạo đáy khi yield 10–16%. Tới đỉnh tháng 9, yield chỉ còn 3–5%. ASTER mua lại 99% phí nhưng yield chỉ 3–4%, không đủ tạo sóng.</div>
+        </div>
+        <ul class="legend" id="lg-bby"></ul>
+        <div class="chart" id="c-bb-yield" tabindex="0" aria-label="Biểu đồ buyback yield theo tháng của LIT, HYPE và ASTER"></div>
+        <figcaption class="fig-foot">Nguồn: DefiLlama (holders revenue; ASTER ước tính theo tỷ lệ phí công bố từng giai đoạn), CoinGecko (vốn hóa lưu hành trung bình tháng). Tháng 12/2026 chưa đủ nên không đưa vào.</figcaption>
+      </figure>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-bulb"/></svg>Năm quy luật rút ra</h4>
+        <ol>
+          <li><strong>Buyback không chặn được cú xả airdrop.</strong> LIT mua lại từ D7 vẫn mất 70% tới D91. EDGE mua khoảng $41M trong 2 tháng đầu, vẫn mất 84% từ đỉnh xuống đáy D97. ASTER dùng tới 99% phí vẫn −83%. Chỉ HYPE không bị xả: không có VC, và phí đã trên $1M/ngày ngay từ đầu.</li>
+          <li><strong>Đáy thật thường đến ở D60–D120, khi buyback yield từ 10%/năm trở lên và doanh thu ngừng giảm.</strong> BP đáy ở D65, LIT D91, EDGE D97, DIME D115; GRVT muộn hơn (D128, 5/12, chưa xác nhận). LIT tạo đáy khi yield 13–16%, HYPE khi 10.5% (1/2026). ASTER và APEX vẫn có yield, nhưng phí giảm hơn 95% từ đỉnh nên không có đáy bền.</li>
+          <li><strong>Sóng lớn cần một cú sốc cung hoặc sản phẩm mới, rồi được beta ngành khuếch đại.</strong> LIT khóa 4% float: +40%; đốt 6.3% float: +20%. BP ra Backpack Securities: +80–90% trong ngày. Nhưng DRV (15×) và DIME (9×), gần như không có buyback, cũng tăng mạnh trong cùng cửa sổ. Phần lớn biên độ đến từ beta: BTC +48% từ 30/6 đến 21/9.</li>
+          <li><strong>Đỉnh đến khi yield bị nén về 3–5% hoặc BTC đảo chiều.</strong> Ở đỉnh, yield của LIT chỉ 2.9%, tức thị trường trả giá bằng 34 năm buyback; của HYPE là 5%. Mọi đỉnh nằm trong 22/9–11/10.</li>
+          <li><strong>Sau đỉnh, buyback nhỏ không giữ được giá.</strong> Mức giảm từ −34% (HYPE, mua lại khoảng $80M/tháng) tới −74% (DIME). Mở khóa (LIT hết cliff 27–30/12) và phí suy giảm lấn át buyback.</li>
+        </ol>
+      </div>
+      <div class="callout rule">
+        <span class="ic"><svg aria-hidden="true"><use href="#i-bulb"/></svg></span>
+        <div>
+          <h4>Pattern trong một câu</h4>
+          <p><strong>Buyback tạo sàn, xúc tác tạo sóng, beta quyết định sóng cao bao nhiêu.</strong></p>
+          <ul>
+            <li><strong>Dấu hiệu đáy:</strong> D60–D120 sau TGE, yield từ 10%/năm, phí đi ngang hoặc tăng lại, có một cú sốc cung (khóa hoặc đốt từ 4% float trở lên).</li>
+            <li><strong>Dấu hiệu đỉnh:</strong> yield 3–5%, BTC hồi xong một nhịp, tin tốt không còn đẩy được giá.</li>
+            <li><strong>Dấu hiệu hỏng:</strong> phí giảm hơn 90% từ đỉnh, sự cố niềm tin (EDGE 2/6), mở khóa lớn sắp tới.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <h3 class="sub">XTEN đặt vào pattern: giống và khác ở đâu</h3>
+    <div class="grid-2">
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Buyback yield hiện tại (năm hóa, % vốn hóa lưu hành)</div>
+          <div class="fig-sub">Thanh xanh là XTEN. Hàng "quỹ": chương trình $6.25M trong tối đa 3 tháng, lấy từ ngân quỹ. Hàng "phí": giả định dùng 100% phí sàn để mua lại. Tính theo vốn hóa lưu hành, chương trình của XTEN lớn nhất nhóm, nhưng chỉ tạm thời. Màu xám là các token so sánh.</div>
+        </div>
+        <div class="chart" id="c-bb-ynow" tabindex="-1"></div>
+        <figcaption class="fig-foot">Nguồn: DefiLlama (tháng 11/2026), CoinGecko. XTEN tính từ công bố của Extended và vốn hóa lưu hành $47.7M.</figcaption>
+      </figure>
+      <div class="tbl">
+        <div class="table-wrap">
+          <table class="sticky">
+            <thead><tr><th>Token</th><th class="n">FDV</th><th class="n">Phí năm hóa</th><th class="n">FDV / phí</th></tr></thead>
+            <tbody>
+              <tr><td>ASTER</td><td class="n">$3.10B</td><td class="n">$71M</td><td class="n">44×</td></tr>
+              <tr><td>HYPE</td><td class="n">$60.5B</td><td class="n">$1.61B</td><td class="n">38×</td></tr>
+              <tr><td>LIT</td><td class="n">$1.94B</td><td class="n">$128M</td><td class="n">15×</td></tr>
+              <tr class="em"><td><strong>XTEN</strong></td><td class="n">$158M</td><td class="n">$11.1M</td><td class="n"><strong>14×</strong></td></tr>
+              <tr><td>APEX</td><td class="n">$70M</td><td class="n">$8.2M</td><td class="n">8.5×</td></tr>
+              <tr><td>EDGE</td><td class="n">$173M</td><td class="n">$37M</td><td class="n">4.7×</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="fn">Phí 30 ngày gần nhất nhân 365/30 (DefiLlama), FDV theo CoinGecko ngày 10/12. XTEN đứng giữa nhóm: rẻ hơn LIT một chút, đắt hơn EDGE và APEX (hai dự án đang suy yếu). Nếu phí Extended hồi về $2M/tháng, cùng FDV thì bội số chỉ còn khoảng 6–7×.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-up"/></svg>Giống pattern tăng (điểm cộng)</h4>
+        <ul>
+          <li><strong>Yield cao nhất nhóm:</strong> chương trình tương đương khoảng 53%/năm, hay khoảng 13% vốn hóa lưu hành trong 3 tháng. Cao hơn mức mà LIT (13–16%) và HYPE (10.5%) có lúc tạo đáy.</li>
+          <li><strong>Cung co lại:</strong> token mua lại bị đốt, 10M XTEN stake cho validator (cộng eToro tối thiểu $1M), airdrop không claim quay về Ecosystem Fund sau 31/12. 12 tháng không có unlock team hay nhà đầu tư, trái ngược LIT đang sắp hết cliff.</li>
+          <li><strong>Mạnh hơn thị trường:</strong> +16% từ D1, trong khi từ 30/11 BTC −19%, LIT −31%, EDGE −27%.</li>
+          <li><strong>Không đắt:</strong> FDV khoảng 14 lần phí năm hóa, ở giữa nhóm.</li>
+          <li><strong>Có sẵn xúc tác:</strong> eToro, sàn tier-1 (Coinbase, Bybit, OKX, Binance), bật delegation cho validator, trả phí bằng XTEN rồi đốt.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4><svg class="ico ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>Khác pattern (điểm trừ)</h4>
+        <ul>
+          <li><strong>Đáy đến quá sớm:</strong> D6 và chỉ −37%, trong khi 5/6 token airdrop có đáy thật sau D60 và thấp hơn D1 48–81%. Ngoại lệ duy nhất là HYPE, nhưng HYPE có phí trên $1M/ngày.</li>
+          <li><strong>Phí yếu:</strong> khoảng $30–37k/ngày, −83% so với tháng 1/2026. Khi chương trình hết, nếu phí không tăng thì lực mua tự nhiên rất nhỏ: khoảng $11M/năm kể cả khi dùng 100% phí.</li>
+          <li><strong>Buyback tùy ý:</strong> không báo trước, có thể dừng. Nhịp bật 5–9/12 trùng với đợt mua cho validator, mà đợt này đã xong ngày 9/12, nên một phần lực mua đã mất.</li>
+          <li><strong>Thị trường xấu:</strong> BTC trong xu hướng giảm, Extreme Fear. Nhóm perp đang bị bán; LIT hết cliff cuối tháng 12, và TGE của Variational có thể hút vốn.</li>
+          <li><strong>Thanh khoản mỏng:</strong> volume spot khoảng $5M/ngày, OI perp trên Hyperliquid khoảng $6.7M. Giá dễ bị kéo mạnh cả hai chiều.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Chart XTEN: còn chỉnh tiếp không?</h3>
+    <figure class="fig">
+      <div class="fig-head">
+        <div class="fig-title">XTEN: giá đóng nến 4h và các vùng giá</div>
+        <div class="fig-sub">Nền xám là các vùng kháng cự và vùng mua A, B, C. Đường ngang dưới cùng là mức dừng lỗ. Trước 30/11 là giá pre-market.</div>
+      </div>
+      <div class="chart" id="c-xten-lv" tabindex="0" aria-label="Biểu đồ giá XTEN theo nến 4 giờ với các vùng giá"></div>
+      <figcaption class="fig-foot">Nguồn: Hyperliquid, perp XTEN, nến 4h từ 15/11 đến 10/12/2026 12:00 UTC.</figcaption>
+    </figure>
+    <div class="grid-2">
+      <figure class="fig">
+        <div class="fig-head">
+          <div class="fig-title">Volume profile từ TGE (perp Hyperliquid, $49.6M)</div>
+          <div class="fig-sub">Volume giao dịch theo từng khoảng giá $0.005. Thanh xanh là khoảng giá nhiều volume nhất (POC).</div>
+        </div>
+        <div class="chart" id="c-xten-vp" tabindex="-1"></div>
+        <figcaption class="fig-foot">Nguồn: Hyperliquid, nến 1h từ 30/11 đến 10/12/2026; volume mỗi nến chia đều trên biên độ của nến. AVWAP là giá trung bình theo volume từ TGE.</figcaption>
+      </figure>
+      <div class="tbl">
+        <div class="table-wrap">
+          <table class="sticky w-md">
+            <thead><tr><th>Mức</th><th class="n">Giá</th><th>Căn cứ</th></tr></thead>
+            <tbody>
+              <tr><td>Kháng cự 3</td><td class="n">$0.235–0.25</td><td>Vùng giao dịch dày của pre-market đầu tháng 11</td></tr>
+              <tr><td>Kháng cự 2</td><td class="n">$0.18–0.19</td><td>Vùng pre-market 15–24/11, FDV $180–190M</td></tr>
+              <tr><td>Kháng cự 1</td><td class="n">$0.162–0.165</td><td>Đỉnh 1/12 ($0.163) và đỉnh hôm nay. Đóng ngày trên mức này là breakout</td></tr>
+              <tr class="em"><td><strong>Vùng A</strong></td><td class="n">$0.142–0.147</td><td>POC ($0.140–0.145), Fibonacci 23.6% ($0.145), giá đóng 9/12</td></tr>
+              <tr class="em"><td><strong>Vùng B</strong></td><td class="n">$0.124–0.134</td><td>AVWAP từ TGE $0.132, giá vốn mua validator $0.1247, Fibonacci 38.2–50% ($0.134–0.125), cạnh dưới value area $0.1225</td></tr>
+              <tr class="em"><td><strong>Vùng C</strong></td><td class="n">$0.103–0.117</td><td>Fibonacci 61.8–78.6%, giá đóng 4/12 và 7/12 ($0.117), đáy 4/12 ($0.104)</td></tr>
+              <tr><td>Đáy</td><td class="n">$0.087–0.088</td><td>Đáy đôi 5/12 và 6/12. Đóng ngày dưới $0.086 thì kịch bản tăng sai</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="swipe"><svg class="ico" aria-hidden="true"><use href="#i-arrow"/></svg>Vuốt ngang để xem đủ bảng</div>
+        <p class="fn">Fibonacci đo trên nhịp từ $0.0871 (5/12) lên $0.1625 (10/12), giá perp Hyperliquid. Value area là vùng chứa 70% volume từ TGE: $0.1225–0.155.</p>
+      </div>
+    </div>
+    <div class="grid-2">
+      <div class="card">
+        <h4><svg class="ico ic-warn" aria-hidden="true"><use href="#i-warn"/></svg>Tín hiệu cho thấy sắp chỉnh</h4>
+        <ul>
+          <li>Tăng khoảng 85% trong 4 ngày và đang chạm lại đỉnh 1/12 ($0.163), nhưng volume thấp hơn hẳn. Volume perp trên Hyperliquid ngày 10/12 khoảng $1.1M (tính đến 12:00 UTC), so với $14.4M ngày 30/11 và $12.5M ngày 1/12.</li>
+          <li>Lực mua cho validator đã kết thúc ngày 9/12. Riêng 7–8/12, đợt này mua 3.9M XTEN, khoảng $467k.</li>
+          <li>Tin buyback đã vào giá (+12% so với giá đóng 9/12), trong khi BTC vẫn đang giảm.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-chart"/></svg>Tín hiệu đỡ giá, và đánh giá</h4>
+        <ul>
+          <li>Funding khoảng 0.001%/giờ, thấp hơn mức nền 0.00125%/giờ: long chưa dùng đòn bẩy quá đông.</li>
+          <li>OI tăng lên 42M XTEN (≈ $6.7M), từ 9.2M trước TGE: có vị thế mới mở, không chỉ là short đóng lệnh.</li>
+          <li>Ngân quỹ có khoảng $69k/ngày nếu chia đều 90 ngày, cộng eToro (tối thiểu $1M trước khoảng 14/12). Đây là lực mua trong các nhịp giảm.</li>
+          <li><strong>Đánh giá (chủ quan):</strong> khoảng 60% khả năng chỉnh về vùng A–B ($0.124–0.147) trong 1–2 tuần, trước khi vượt được $0.165. Khoảng 25–30% khả năng thủng đáy $0.087 trong 3 tháng. Rủi ro dồn vào cuối tháng 1 đến tháng 3/2027: vừa là cửa sổ D60–D120 nơi các token khác tạo đáy thật, vừa là lúc chương trình buyback hết hạn (khoảng 9/3/2027, muộn nhất 30/4/2027).</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="sub">Nếu tin XTEN còn lên: vào ở đâu, chốt ở đâu, sai ở đâu</h3>
+    <div class="scen">
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bear · 25%</span><span class="fdv">$0.065–0.09</span><span class="pp">FDV $65–90M</span><span class="cond">BTC rơi về $40–45k, buyback dừng hoặc mua nhỏ, phí vẫn khoảng $1M/tháng. Đi đúng base rate: đáy thật ở D60–D120.</span></div>
+      <div class="scn base"><span class="lab"><i style="background:var(--s1)"></i>Base · 45%</span><span class="fdv">$0.12–0.20</span><span class="pp">FDV $120–200M</span><span class="cond">Dao động quanh AVWAP, buyback đỡ các nhịp giảm, rồi quay lại vùng pre-market $0.18–0.19.</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Bull · 22%</span><span class="fdv">$0.22–0.32</span><span class="pp">FDV $220–320M</span><span class="cond">Một xúc tác lớn (sàn tier-1 hoặc eToro phân phối), phí hồi về $1.5–2M/tháng, FDV giữ khoảng 12–14 lần phí.</span></div>
+      <div class="scn"><span class="lab"><i style="background:var(--deemph)"></i>Sóng ngành · 8%</span><span class="fdv">$0.40–0.57</span><span class="pp">FDV $400–570M</span><span class="cond">Một nhịp hồi như quý 3/2026 (BTC +40–50%). Tăng 4.6–6.6 lần từ đáy $0.087, như HYPE và LIT.</span></div>
+    </div>
+    <p class="fn">Xác suất là ước lượng chủ quan cho 3–6 tháng tới, dựa trên base rate ở trên và tình trạng thị trường ngày 10/12.</p>
+
+    <div class="grid-2">
+      <div class="callout rule">
+        <span class="ic"><svg aria-hidden="true"><use href="#i-flag"/></svg></span>
+        <div>
+          <h4>Kế hoạch 3 vùng (tính trên số vốn định dành cho XTEN)</h4>
+          <ol>
+            <li><strong>Vùng A $0.142–0.147: 25%.</strong> POC, Fibonacci 23.6% và giá đóng 9/12. Dùng khi chỉ chỉnh nông.</li>
+            <li><strong>Vùng B $0.124–0.134: 40%, vùng chính.</strong> AVWAP từ TGE, giá vốn của đợt mua validator, Fibonacci 38.2–50%. Đây là vùng Extended có nhiều lý do để mua mạnh nhất.</li>
+            <li><strong>Vùng C $0.103–0.117: 35%.</strong> Chỉ khi BTC bị xả mạnh (Fibonacci 61.8–78.6%). Phần này cũng là vốn dự phòng cho cửa sổ D60–D120; đừng dời lên cao vì sợ lỡ tàu.</li>
+          </ol>
+          <ul>
+            <li><strong>Giá vốn trung bình</strong> nếu khớp đủ 3 vùng: khoảng $0.126.</li>
+            <li><strong>Dừng lỗ:</strong> đóng ngày dưới $0.086 (thủng đáy đôi). Từ giá vốn trung bình, mức lỗ là khoảng −32%. Vì vậy vốn cho XTEN chỉ nên là phần nhỏ của danh mục: chấp nhận mất 1% tài khoản thì tổng vị thế khoảng 3% tài khoản.</li>
+            <li><strong>Nếu không có nhịp chỉnh:</strong> thay vùng A bằng lệnh breakout. Khi giá đóng ngày trên $0.165 với volume cao hơn trung bình 3 ngày, mua 20–25%, dừng lỗ dưới $0.142.</li>
+            <li><strong>Chốt lời từng phần:</strong> 30% ở $0.18–0.19, 30% ở $0.235–0.25. Giữ 40% còn lại và dời dừng lỗ về giá vốn khi giá vượt $0.19.</li>
+            <li><strong>Đòn bẩy thấp hoặc không dùng:</strong> OI perp chỉ khoảng $6.7M, và đã có ngày biên độ gần 50% (30/11: $0.107–0.159).</li>
+          </ul>
+        </div>
+      </div>
+      <div class="card">
+        <h4><svg class="ico" aria-hidden="true"><use href="#i-clock"/></svg>Lịch và tín hiệu cần theo dõi</h4>
+        <ul class="tline">
+          <li class="hot"><span class="when">~14/12/2026</span><span class="what">Hạn eToro mua tối thiểu $1M XTEN</span><span class="why">Lực mua cuối cùng đã được báo trước.</span></li>
+          <li><span class="when">Tháng 12/2026</span><span class="what">Variational TGE</span><span class="why">Polymarket 83% trước 31/12; có thể hút vốn khỏi XTEN.</span></li>
+          <li><span class="when">27–30/12/2026</span><span class="what">LIT hết cliff</span><span class="why">Áp lực lên tâm lý cả nhóm perp.</span></li>
+          <li><span class="when">31/12/2026</span><span class="what">Hạn claim XTEN</span><span class="why">Phần chưa claim về Ecosystem Fund, cung lưu hành giảm.</span></li>
+          <li class="hot"><span class="when">28/1–29/3/2027</span><span class="what">Cửa sổ D60–D120 của XTEN</span><span class="why">Nơi các token airdrop khác thường tạo đáy thật (trung vị D97, tương ứng khoảng 6/3/2027).</span></li>
+          <li class="hot"><span class="when">~9/3/2027</span><span class="what">Chương trình buyback hết 3 tháng</span><span class="why">Muộn nhất 30/4/2027.</span></li>
+          <li><span class="when">~Tháng 12/2027</span><span class="what">Bắt đầu mở khóa team và nhà đầu tư</span></li>
+        </ul>
+        <ul>
+          <li><strong>Báo cáo mua và đốt của Extended:</strong> so khối lượng thực tế với mức khoảng $69k/ngày nếu chia đều.</li>
+          <li><strong>Phí Extended trên DefiLlama:</strong> quay lại từ $50k/ngày trở lên là tín hiệu tốt; dưới $20k/ngày là xấu.</li>
+          <li><strong>Tổng XTEN đang stake:</strong> stake càng nhiều thì float càng co (APR cũng tự giảm theo).</li>
+          <li><strong>Niêm yết Coinbase, Bybit, OKX, Binance:</strong> Polymarket hiện 3–12%.</li>
+          <li><strong>BTC:</strong> có giữ được vùng $45–48k không.</li>
+          <li><strong>Funding XTEN trên Hyperliquid:</strong> trên 0.005%/giờ kèm OI tăng nhanh nghĩa là long quá đông, cẩn thận.</li>
+        </ul>
+      </div>
+    </div>
+    <p class="fn">Đây là phân tích dữ liệu, không phải lời khuyên đầu tư. XTEN có vốn hóa lưu hành chỉ khoảng $48M và thanh khoản mỏng, nên mọi mức giá ở trên có thể bị xuyên thủng trong một cây nến.</p>
+    </div>
+  </section>
 
   <!-- ================= UPDATE 24/11 ================= -->
   <section id="cap-nhat" aria-labelledby="h-upd">
@@ -998,6 +1317,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
           <li><strong>Variational: $0.8–1.3B</strong>, khoảng $24–39/point. Trước đó $0.6–1.0B; nâng vì vòng Series B $1.5B.</li>
           <li><strong>Extended: $140–200M</strong>, khoảng $0.60–0.86/point. TGE ngày 30/11.</li>
           <li>Đối chiếu ngày 24/11: Polymarket VAR median khoảng $1.24B, XTEN khoảng $165M. Pre-market XTEN $0.189 (FDV $189M).</li>
+          <li><strong>Kết quả (10/12):</strong> FDV D1 của XTEN khoảng $133–163M, ở nửa dưới vùng base. Đáy $0.087 ngày 5/12, nay $0.160. Median VAR trên Polymarket giảm về khoảng $0.89B. Xem <a href="#buyback">mục 10/12</a>.</li>
         </ul>
       </article>
       <article class="tl">
@@ -1984,6 +2304,20 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
       <p class="lede">Bấm từng nhóm để mở danh sách liên kết.</p>
     </div>
     <div class="src">
+      <details open>
+        <summary>Cập nhật 10/12: buyback và XTEN<span class="cnt">Extended, tin tức, dữ liệu trực tiếp</span></summary>
+        <ul>
+          <li>Extended: <a href="https://docs.extended.exchange/extended-resources/xten/issuer-and-white-paper">Issuer &amp; white paper (công bố 30/11, 7/12, 9/12)</a>, <a href="https://cryptobriefing.com/extended-xten-buyback-burn-budget/">Crypto Briefing: ngân sách mua và đốt XTEN</a>, <a href="https://wisevoter.com/world/2026/12/09/extended-ecosystem-xten-buyback-program">Wisevoter: chương trình buyback</a>, <a href="https://coinstats.app/news/53cef33323ba137c96413a6dee3e38f24ac64d321e33f5f001815f77105b77cd_XTEN-Unlocks-30-of-Supply-Tomorrow-Staking-Opens-Today-and-the-Exit-Takes-Seven-Days/">BlockchainReporter (qua CoinStats): unlock và staking</a>, <a href="https://airdropalert.com/blogs/xten-tokenomics/">AirdropAlert: tokenomics XTEN</a></li>
+          <li>Polymarket: <a href="https://polymarket.com/event/extended-fdv-above-one-day-after-launch">Extended FDV (đã chốt)</a>, <a href="https://polymarket.com/event/extended-listed-on-within-30-days-of-tge">Extended niêm yết trong 30 ngày</a>, <a href="https://polymarket.com/event/variational-fdv-above-one-day-after-launch">Variational FDV</a></li>
+          <li>Lighter: <a href="https://www.theblock.co/post/384399/lighter-lit-buyback">The Block: LIT bắt đầu buyback</a>, <a href="https://www.kucoin.com/news/flash/lit-surges-40-amid-buybacks-and-telegram-integration">KuCoin: LIT +40% (khóa 10M LIT, Telegram)</a>, <a href="https://beincrypto.com/lighter-lit-token-price-burn-staking-yield/">BeInCrypto: đổi tokenomics, đốt và staking</a>, <a href="https://thedefiant.io/news/markets/lighter-to-burn-repurchased-lit-fund-staking-from-ecosystem-reserve">The Defiant: đốt LIT đã mua lại</a></li>
+          <li>Backpack: <a href="https://www.htx.com/news/bp-price-soars-300-in-2-weeks-what-is-backpack-betting-on-RHis4CUQ/">HTX: BP +300% trong 2 tuần</a>, <a href="https://cryptobriefing.com/backpack-bp-token-surges-spacex-stock/">Crypto Briefing: BP và cổ phiếu SpaceX token hóa</a>, <a href="https://defillama.com/protocol/token-rights/backpack">DefiLlama: quyền của token BP</a>, <a href="https://support.backpack.exchange/exchange/programs/backpack-participant-program/bp-program-faq">Backpack: BP Program FAQ</a></li>
+          <li>edgeX: <a href="https://www.theblock.co/news/defi/2026-06-03-edgex-offers-refunds-200000-usdc-bounty-71-token-flash-crash-403567">The Block: EDGE sập 71%</a>, <a href="https://cointelegraph.com/news/edgex-blames-external-party-for-token-crash-as-zachxbt-points-to-insider-manipulation">Cointelegraph: ZachXBT nghi thao túng nội bộ</a>, <a href="https://coinmarketcap.com/cmc-ai/edgex/latest-updates/">CoinMarketCap: cập nhật edgeX</a></li>
+          <li>Hyperliquid: <a href="https://247wallst.com/investing/2026/09/21/why-is-hyperliquid-up-today/">24/7 Wall St.: HYPE lập đỉnh tháng 9/2026</a>, <a href="https://www.kucoin.com/news/flash/hyperliquid-hype-hits-62-14-ath-on-institutional-and-regulatory-catalysts">KuCoin: ETF và tổ chức</a>, <a href="https://crypto.news/hype-rallies-to-new-ath-at-76-70-as-spacex-futures-fuel-hyperliquid-activity/">crypto.news: futures SpaceX trên Hyperliquid</a></li>
+          <li>Aster: <a href="https://www.fxstreet.com/cryptocurrencies/news/aster-price-forecast-aster-extends-recovery-on-stage-6-buyback-program-202602041112">FXStreet: Stage 6 buyback</a>, <a href="https://www.kucoin.com/blog/aster-token-buyback-burn-staking-rewards-october-2026">KuCoin: buyback và đốt tháng 10/2026</a></li>
+          <li>Thị trường: <a href="https://www.fool.com/investing/2026/12/04/why-bitcoin-keeps-falling/">Motley Fool: vì sao BTC giảm</a>, <a href="https://www.fxstreet.com/cryptocurrencies/news/breaking-bitcoin-breaks-below-50-000-for-the-first-time-since-august-2024-202612041832">FXStreet: BTC thủng $50k</a></li>
+          <li>Dữ liệu trực tiếp: Hyperliquid info API (nến 1h, 4h, 1 ngày; funding; OI), CoinGecko market_chart (giá và vốn hóa lưu hành 365 ngày), DefiLlama summary/fees (dailyFees, dailyRevenue, dailyHoldersRevenue).</li>
+        </ul>
+      </details>
       <details>
         <summary>Dữ liệu thị trường<span class="cnt">Polymarket, CoinGecko, DefiLlama, Castle Labs</span></summary>
         <ul>
@@ -2117,7 +2451,7 @@ footer{border-top:1px solid var(--border);background:var(--surface)}
 
 <footer>
   <div class="foot">
-    <span>Perp DEX: pattern TGE và định giá · dữ liệu gốc 18/11/2026, cập nhật 24/11/2026 (UTC)</span>
+    <span>Perp DEX: pattern TGE và định giá · dữ liệu gốc 18/11/2026, cập nhật 24/11 và 10/12/2026 (UTC)</span>
     <span>Không phải lời khuyên đầu tư. Bản gốc: <code>reports/Phân tích perp DEX - pattern TGE và định giá.md</code></span>
   </div>
 </footer>
@@ -2138,6 +2472,7 @@ const trim = s => s.replace(/(\.\d*?)0+$/, '$1').replace(/\.$/, '');
 const fmtM = v => v >= 1000 ? '$' + trim((v / 1000).toFixed(2)) + 'B' : '$' + Math.round(v) + 'M';
 const fmtRange = (a, b) => (b >= 1000 && a < 1000) ? '$' + (a / 1000).toFixed(1) + '–' + (b / 1000).toFixed(1) + 'B' : (a >= 1000 ? '$' + trim((a / 1000).toFixed(1)) + '–' + trim((b / 1000).toFixed(1)) + 'B' : '$' + a + '–' + b + 'M');
 const fmtPct = v => trim(v >= 10 ? v.toFixed(0) : v.toFixed(1)) + '%';
+const fmtPx = v => v >= 1000 ? '$' + trim((v / 1000).toFixed(1)) + 'k' : v >= 10 ? '$' + trim(v.toFixed(2)) : v >= 0.1 ? '$' + trim(v.toFixed(3)) : '$' + trim(v.toPrecision(3));
 const lin = (d0, d1, r0, r1) => { const f = v => r0 + (v - d0) / (d1 - d0) * (r1 - r0); f.inv = p => d0 + (p - r0) / (r1 - r0) * (d1 - d0); return f; };
 const logS = (d0, d1, r0, r1) => { const a = Math.log(d0), b = Math.log(d1); const f = v => r0 + (Math.log(Math.max(v, 1e-9)) - a) / (b - a) * (r1 - r0); f.inv = p => Math.exp(a + (p - r0) / (r1 - r0) * (b - a)); return f; };
 const toDays = s => Date.parse(s + 'T00:00:00Z') / DAY;
@@ -2201,16 +2536,21 @@ function lineChart(sel, c){
     const y = (c.log ? logS : lin)(c.y[0], c.y[1], m.t + ih, m.t);
     const cy = v => y(Math.min(c.y[1], Math.max(c.y[0], v)));
     const g = S('g', null, svg);
-    (c.bands || []).forEach(bd => { const ya = y(bd.y1), yb = y(bd.y0); S('rect', {x: m.l, y: ya, width: iw, height: Math.max(0, yb - ya), style: 'fill:var(--surface-2)'}, g); S('text', {x: m.l + iw - 6, y: ya + 13, 'text-anchor': 'end', class: 'annot-label', text: bd.label}, g); });
+    (c.bands || []).forEach(bd => { const ya = y(bd.y1), yb = y(bd.y0); S('rect', {x: m.l, y: ya, width: iw, height: Math.max(0, yb - ya), style: 'fill:var(--surface-2)'}, g);
+      const lx = bd.lx != null ? x(bd.lx) : bd.left ? m.l + 6 : m.l + iw - 6, ly = bd.ly != null ? y(bd.ly) : bd.mid ? (ya + yb) / 2 : ya + 13;
+      S('text', {x: lx, y: ly, dy: bd.ly != null || bd.mid ? '0.32em' : null, 'text-anchor': bd.lx != null || bd.left ? 'start' : 'end', class: 'annot-label', text: (narrow && bd.labelN) || bd.label}, g); });
+    (c.vbands || []).forEach(bd => { const xa = x(bd.x0), xb = x(bd.x1); S('rect', {x: xa, y: m.t, width: Math.max(0, xb - xa), height: ih, style: 'fill:var(--surface-2)'}, g); S('text', {x: (xa + xb) / 2, y: m.t + ih - 8, 'text-anchor': 'middle', class: 'annot-label', text: (narrow && bd.labelN) || bd.label}, g); });
     c.yTicks.forEach(v => { const yy = y(v); S('line', {x1: m.l, x2: m.l + iw, y1: yy, y2: yy, class: 'grid'}, g); S('text', {x: m.l - 8, y: yy, dy: '0.32em', 'text-anchor': 'end', class: 'tick', text: c.yFmt(v)}, g); });
     S('line', {x1: m.l, x2: m.l + iw, y1: m.t + ih, y2: m.t + ih, class: 'axis'}, g);
     (narrow && c.xTicksN ? c.xTicksN : c.xTicks).forEach(v => { const xx = x(v); S('line', {x1: xx, x2: xx, y1: m.t + ih, y2: m.t + ih + 4, class: 'axis'}, g); S('text', {x: xx, y: m.t + ih + 19, 'text-anchor': 'middle', class: 'tick', text: c.xFmt(v, narrow)}, g); });
     if (c.ref) {
-      const yy = y(c.ref.y); S('line', {x1: m.l, x2: m.l + iw, y1: yy, y2: yy, class: 'ref'}, g);
-      const rx = c.ref.at != null ? x(c.ref.at) : m.l + 6;
-      S('text', {x: rx, y: c.ref.below ? yy + 15 : yy - 6, 'text-anchor': c.ref.anchor || 'start', class: 'ref-label', text: (narrow && c.ref.labelN) || c.ref.label}, g);
+      const rf = narrow && c.ref.n ? Object.assign({}, c.ref, c.ref.n) : c.ref;
+      const yy = y(rf.y); S('line', {x1: m.l, x2: m.l + iw, y1: yy, y2: yy, class: 'ref'}, g);
+      const rx = rf.at != null ? x(rf.at) : m.l + 6;
+      const rl = (narrow && rf.labelN) || rf.label;
+      if (rl) S('text', {x: rx, y: rf.below ? yy + 15 : yy - 6, 'text-anchor': rf.anchor || 'start', class: 'ref-label', text: rl}, g);
     }
-    (c.annot || []).forEach(a => { const xx = x(a.x); if (xx < m.l || xx > m.l + iw) return; S('line', {x1: xx, x2: xx, y1: m.t, y2: m.t + ih, class: 'annot'}, g); const anchor = (narrow && a.anchorN) || a.anchor || 'start'; S('text', {x: xx + (anchor === 'end' ? -5 : 5), y: m.t + 10 + (a.row || 0) * 15, 'text-anchor': anchor, class: 'annot-label', text: (narrow && a.labelN) || a.label}, g); });
+    (c.annot || []).forEach(a => { const xx = x(a.x); if (xx < m.l || xx > m.l + iw) return; S('line', {x1: xx, x2: xx, y1: m.t, y2: m.t + ih, class: 'annot'}, g); const anchor = (narrow && a.anchorN) || a.anchor || 'start', row = narrow && a.rowN != null ? a.rowN : (a.row || 0); S('text', {x: xx + (anchor === 'end' ? -5 : 5), y: m.t + 10 + row * 15, 'text-anchor': anchor, class: 'annot-label', text: (narrow && a.labelN) || a.label}, g); });
     const sg = S('g', null, svg);
     c.series.forEach(s => {
       let d = '', pen = false;
@@ -2417,6 +2757,58 @@ function rangeChart(sel, rows){
   });
 }
 
+/* ---------- generic horizontal bars (one series, emphasis) ---------- */
+function hbars(sel, rows, o){
+  mount(sel, (host, W) => {
+    const narrow = W < 560;
+    const lw = narrow ? (o.lwN || 84) : (o.lw || 132), vw = narrow ? (o.vwN || 58) : (o.vw || 150), rh = o.rh || 26, bh = 14, top = 6;
+    const Hh = top + rows.length * rh + 26;
+    const svg = svgBase(host, W, Hh, o.aria);
+    const x0 = lw, x1 = W - vw, x = lin(0, o.max, x0, x1);
+    const g = S('g', null, svg);
+    (narrow ? o.ticksN : o.ticks).forEach(v => { const xx = x(v); S('line', {x1: xx, x2: xx, y1: top - 2, y2: Hh - 22, class: 'grid'}, g); S('text', {x: xx, y: Hh - 6, 'text-anchor': 'middle', class: 'tick', text: o.fmt(v)}, g); });
+    S('line', {x1: x0, x2: x0, y1: top - 2, y2: Hh - 22, class: 'axis'}, g);
+    rows.forEach((r, i) => {
+      const yy = top + i * rh + (rh - bh) / 2 - 2, yc = yy + bh / 2;
+      S('text', {x: x0 - 8, y: yc, dy: '0.32em', 'text-anchor': 'end', class: 'rowlabel' + (r.focus ? ' strong' : ''), text: (narrow && r.nN) || r.n}, g);
+      const w = Math.max(2, x(Math.min(o.max, r.v)) - x0);
+      const color = r.focus ? 'var(--s1)' : 'var(--deemph)';
+      const bar = S('path', {d: barPath(x0, yy, w, bh, 4, 'right'), class: 'bar', style: 'fill:' + color}, g);
+      const tg = narrow ? r.tagN : r.tag;
+      const lab = S('text', {x: x0 + w + 6, y: yc, dy: '0.32em', class: 'vlabel', text: o.val(r) + (tg ? ' · ' + tg : '')}, g);
+      if (x0 + w + 6 + lab.getBBox().width > W - 2) { lab.textContent = o.val(r); }
+      const h = S('rect', {x: 0, y: top + i * rh - 2, width: W, height: rh, fill: 'transparent', class: 'hitrow', tabindex: '0', role: 'img', 'aria-label': r.n + ': ' + o.val(r) + (r.tag ? ', ' + r.tag : '')}, g);
+      hoverable(h, bar, t => { tHead(t, r.n); tRow(t, {kt: 'box', color, v: o.val(r), l: o.unit}); if (r.tag) tNote(t, r.tag); if (r.note) tNote(t, r.note); });
+    });
+  });
+}
+
+/* ---------- date dumbbell: bottom -> peak ---------- */
+function spanPlot(sel, rows, o){
+  mount(sel, (host, W) => {
+    const narrow = W < 560;
+    const lw = narrow ? 48 : 60, rp = narrow ? 42 : 54, rh = 34, top = 30;
+    const Hh = top + rows.length * rh + 26;
+    const svg = svgBase(host, W, Hh, o.aria);
+    const x = lin(toDays(o.x0), toDays(o.x1), lw, W - rp);
+    const g = S('g', null, svg);
+    if (o.band) { const a = x(toDays(o.band.from)), b = x(toDays(o.band.to)); S('rect', {x: a, y: top - 24, width: b - a, height: Hh - 22 - (top - 24), style: 'fill:var(--surface-2)'}, g); S('text', {x: (a + b) / 2, y: top - 11, 'text-anchor': 'middle', class: 'annot-label', text: (narrow && o.band.labelN) || o.band.label}, g); }
+    (narrow ? o.ticksN : o.ticks).forEach(v => { const xx = x(toDays(v)); S('line', {x1: xx, x2: xx, y1: top - 2, y2: Hh - 22, class: 'grid'}, g); S('text', {x: xx, y: Hh - 6, 'text-anchor': 'middle', class: 'tick', text: o.tickFmt(toDays(v), narrow)}, g); });
+    const K = [{k: 'Đáy', c: 'var(--o1)'}, {k: 'Đỉnh', c: 'var(--o3)'}];
+    rows.forEach((r, j) => {
+      const yc = top + j * rh + rh / 2;
+      S('text', {x: lw - 8, y: yc, dy: '0.32em', 'text-anchor': 'end', class: 'rowlabel' + (r.bench ? '' : ' strong'), text: r.n}, g);
+      const a = x(toDays(r.lo)), b = x(toDays(r.hi));
+      S('line', {x1: a, x2: b, y1: yc, y2: yc, class: 'conn'}, g);
+      S('circle', {cx: a, cy: yc, r: 6, class: 'dot', style: 'fill:' + K[0].c}, g);
+      const pk = S('circle', {cx: b, cy: yc, r: 6, class: 'dot', style: 'fill:' + K[1].c}, g);
+      S('text', {x: b + 10, y: yc, dy: '0.32em', class: 'vlabel', text: r.x + '×'}, g);
+      const h = S('rect', {x: 0, y: top + j * rh, width: W, height: rh, fill: 'transparent', class: 'hitrow', tabindex: '0', role: 'img', 'aria-label': r.n + ': đáy ' + fmtDate(toDays(r.lo)) + ' ' + fmtPx(r.loP) + ', đỉnh ' + fmtDate(toDays(r.hi)) + ' ' + fmtPx(r.hiP) + ', gấp ' + r.x + ' lần'}, g);
+      hoverable(h, pk, t => { tHead(t, r.n + (r.bench ? ' (tham chiếu)' : '')); tRow(t, {kt: 'dot', color: K[0].c, v: fmtPx(r.loP), l: 'đáy ' + fmtDate(toDays(r.lo))}); tRow(t, {kt: 'dot', color: K[1].c, v: fmtPx(r.hiP), l: 'đỉnh ' + fmtDate(toDays(r.hi))}); tRow(t, {v: r.x + '×', l: 'từ đáy lên đỉnh'}); tNote(t, 'Từ đỉnh đến 10/12/2026: ' + String(r.dd).replace('-', '−') + '%'); });
+    });
+  });
+}
+
 /* ---------- ladder meter list ---------- */
 function ladder(sel, rows){
   const host = doc.querySelector(sel); if (!host) return;
@@ -2512,6 +2904,70 @@ lineChart('#c-xpre', {
     {name: 'Polymarket', color: 'var(--s2)', pts: xPm, label: {at: 'end', text: p => '$' + Math.round(p[1]) + 'M', dy: 10}}
   ],
   tipHead: xv => fmtDate(xv), tipVal: p => '$' + Math.round(p[1]) + 'M', tipLab: (p, s) => s.name === 'Pre-market' ? 'pre-market (giá đóng cửa ngày × 1B)' : 'median Polymarket'
+});
+
+/* ---------- update 10/12 charts: buyback pattern & XTEN ---------- */
+const BBC = {LIT: 'var(--s1)', EDGE: 'var(--s2)', BP: 'var(--s3)', HYPE: 'var(--s4)', XTEN: 'var(--s5)'};
+const bbLab = {LIT: {}, EDGE: {}, BP: {}, HYPE: {}, XTEN: {dy: 16, n: {dy: 16}}};
+const bbSeries = D.bbPaths.map(s => ({name: s.name, color: BBC[s.name], tge: toDays(s.tge), pts: s.points,
+  label: Object.assign({at: 'end', text: p => s.name + ' ' + Math.round(p[1])}, bbLab[s.name])}));
+legend('#lg-bbp', bbSeries);
+lineChart('#c-bb-paths', {
+  aria: 'Giá sau TGE chuẩn hóa D1 bằng 100', x: [0, 400], y: [10, 1500], log: true, h: 360, hN: 300, r: 78, rN: 74,
+  yTicks: [10, 25, 50, 100, 250, 500, 1000], yFmt: v => String(v),
+  xTicks: [0, 30, 60, 90, 120, 180, 240, 300, 360], xTicksN: [0, 90, 180, 270, 360], xFmt: v => v === 0 ? 'TGE' : 'D' + v,
+  vbands: [{x0: 60, x1: 120, label: 'Vùng đáy thường gặp D60–D120', labelN: 'D60–D120'}],
+  ref: {y: 100, label: 'D1 = 100', at: 400, anchor: 'end', below: true, n: {label: ''}}, tol: 1,
+  series: bbSeries,
+  tipHead: xv => 'D' + xv + ' sau TGE',
+  tipVal: p => String(Math.round(p[1])),
+  tipLab: (p, s) => s.name + ' · ' + fmtPx(p[2]) + ' · ' + fmtDate(s.tge + p[0] - 1)
+});
+
+spanPlot('#c-bb-cycle', D.bbCycle, {
+  aria: 'Ngày đáy và ngày đỉnh năm 2026 của HYPE, DRV, LIT, BP, PUMP, DIME và BTC', x0: '2026-01-01', x1: '2026-12-10',
+  ticks: ['2026-01-01', '2026-03-01', '2026-05-01', '2026-07-01', '2026-09-01', '2026-11-01'], ticksN: ['2026-01-01', '2026-05-01', '2026-09-01'], tickFmt: monthFmt,
+  band: {from: '2026-06-30', to: '2026-09-21', label: 'BTC hồi +48% (30/6–21/9)', labelN: 'BTC +48%'}
+});
+
+const BYC = {LIT: 'var(--s1)', HYPE: 'var(--s4)', ASTER: 'var(--deemph)'};
+const byLab = {LIT: {dy: -9}, HYPE: {dy: 9}, ASTER: {dy: 8}};
+const bySeries = D.bbYield.map(s => ({name: s.name, color: BYC[s.name], pts: s.pts.map(p => [toDays(p[0]), p[1]]), label: Object.assign({at: 'end', text: p => s.name + ' ' + fmtPct(p[1])}, byLab[s.name])}));
+legend('#lg-bby', bySeries);
+const ym = ['2025-12-15', '2026-02-15', '2026-04-15', '2026-06-15', '2026-08-15', '2026-10-15'].map(toDays);
+lineChart('#c-bb-yield', {
+  aria: 'Buyback yield theo tháng của LIT, HYPE và ASTER', x: [toDays('2025-12-15'), toDays('2026-11-15')], y: [0, 18], h: 300, hN: 270, r: 94, rN: 86, l: 40, lN: 36,
+  yTicks: [0, 5, 10, 15], yFmt: v => v + '%', xTicks: ym, xTicksN: [ym[0], ym[2], ym[4]], xFmt: monthFmt, tol: 3,
+  bands: [{y0: 10, y1: 18, label: 'Vùng đáy: từ 10%', labelN: 'Vùng đáy ≥10%', lx: toDays('2026-04-05'), ly: 14}, {y0: 3, y1: 5, label: 'Vùng đỉnh: 3–5%', left: true, ly: 1.5}],
+  annot: [{x: toDays('2026-03-30'), label: 'LIT đáy 30/3', row: 0}, {x: toDays('2026-09-22'), label: 'Đỉnh chung 22/9', labelN: 'Đỉnh 22/9', anchor: 'end', row: 1}],
+  series: bySeries,
+  tipHead: xv => 'Tháng ' + monthFmt(xv), tipVal: p => fmtPct(p[1]), tipLab: (p, s) => s.name + ' · yield năm hóa'
+});
+
+hbars('#c-bb-ynow', D.bbYieldNow, {aria: 'Buyback yield hiện tại theo token', max: 60, ticks: [0, 10, 20, 30, 40, 50, 60], ticksN: [0, 20, 40, 60], fmt: v => v + '%', val: r => fmtPct(r.v), unit: 'yield năm hóa', lw: 142, lwN: 86, vw: 52, vwN: 46});
+
+const vpTags = {'0.14': 'POC', '0.13': 'AVWAP $0.132', '0.12': 'giá vốn validator $0.125', '0.085': 'đáy $0.087'};
+const vpTagsN = {'0.14': 'POC', '0.13': 'AVWAP', '0.12': 'vốn validator', '0.085': 'đáy'};
+const vpRows = D.xtenVP.map(r => ({n: '$' + r.lo.toFixed(3) + '–' + r.hi.toFixed(3), nN: '$' + r.lo.toFixed(3), v: r.v, focus: r.lo === 0.14, tag: vpTags[String(r.lo)], tagN: vpTagsN[String(r.lo)]}));
+hbars('#c-xten-vp', vpRows, {aria: 'Volume profile XTEN từ TGE theo khoảng giá', max: 7, ticks: [0, 2, 4, 6], ticksN: [0, 3, 6], fmt: v => '$' + v + 'M', val: r => '$' + r.v.toFixed(1) + 'M', unit: 'volume perp từ TGE', lw: 112, lwN: 58, vw: 190, vwN: 52, rh: 22});
+
+const fmtDT = v => { const t = new Date(Math.round(v * 24) * 3600000); return t.getUTCDate() + '/' + (t.getUTCMonth() + 1) + ' ' + String(t.getUTCHours()).padStart(2, '0') + ':00 UTC'; };
+const xd = ['2026-11-15', '2026-11-20', '2026-11-25', '2026-11-30', '2026-12-05', '2026-12-10'].map(toDays);
+lineChart('#c-xten-lv', {
+  aria: 'Giá XTEN theo nến 4 giờ với các vùng giá', x: [toDays('2026-11-15'), toDays('2026-12-10') + 0.7], y: [0.08, 0.22], h: 380, hN: 330, r: 60, rN: 54, l: 52, lN: 46,
+  yTicks: [0.08, 0.10, 0.12, 0.14, 0.16, 0.18, 0.20, 0.22], yFmt: v => '$' + v.toFixed(2),
+  xTicks: xd, xTicksN: [xd[0], xd[2], xd[4]], xFmt: v => { const d = new Date(v * DAY); return d.getUTCDate() + '/' + (d.getUTCMonth() + 1); }, tol: 0.1,
+  bands: [
+    {y0: 0.180, y1: 0.192, label: 'Kháng cự 2: vùng pre-market $0.18–0.19', labelN: 'KC2 $0.18–0.19', mid: true},
+    {y0: 0.160, y1: 0.165, label: 'Kháng cự 1: đỉnh 1/12 và 10/12 ($0.163)', labelN: 'KC1 $0.163', mid: true, left: true},
+    {y0: 0.142, y1: 0.147, label: 'Vùng A $0.142–0.147', labelN: 'A', mid: true, left: true},
+    {y0: 0.124, y1: 0.134, label: 'Vùng B $0.124–0.134 (vùng chính)', labelN: 'B', mid: true, left: true},
+    {y0: 0.103, y1: 0.117, label: 'Vùng C $0.103–0.117', labelN: 'C', mid: true, left: true}
+  ],
+  ref: {y: 0.086, label: 'Dừng lỗ: đóng ngày dưới $0.086', labelN: 'Dừng lỗ $0.086'},
+  annot: [{x: toDays('2026-11-30'), label: 'TGE 30/11', labelN: 'TGE', row: 0}, {x: toDays('2026-12-09') + 0.73, label: 'Công bố buyback 9/12', labelN: 'Buyback', anchor: 'end', row: 0, rowN: 1}],
+  series: [{name: 'XTEN', color: 'var(--s1)', pts: D.xten4h, label: {at: 'end', text: p => '$' + p[1].toFixed(3)}}],
+  tipHead: fmtDT, tipVal: p => '$' + p[1].toFixed(4), tipLab: p => p[0] < toDays('2026-11-30') ? 'pre-market, giá đóng nến 4h' : 'giá đóng nến 4h'
 });
 
 /* ---------- UI: theme, nav, progress, tables, checklist, copy ---------- */

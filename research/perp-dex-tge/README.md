@@ -1,4 +1,4 @@
-# Perp DEX TGE research (snapshot 2026-11-18)
+# Perp DEX TGE research (snapshot 2026-11-18, cập nhật 24/11 và 10/12/2026)
 
 Báo cáo chính: [`reports/Phân tích perp DEX - pattern TGE và định giá.md`](../../reports/Phân%20tích%20perp%20DEX%20-%20pattern%20TGE%20và%20định%20giá.md)
 
@@ -14,6 +14,11 @@ Bản HTML (responsive, sáng/tối, biểu đồ tương tác): [`reports/Phân
 - `data/polymarket_calibration.csv`: median Polymarket ở các mốc T-90/T-30/T-7/T-2 so với FDV D1 thực tế
   (Lighter, edgeX, Backpack, GRVT, Paradex, cộng Monad và MegaETH để đối chiếu).
 - `data/post_tge_paths.csv`: giá D1/D7/D30/D90/D180, đáy và đỉnh (theo ngày sau TGE) của LIT, EDGE, BP, DIME, GRVT.
+- `data/buyback_cycle_2026.csv` (10/12): đáy, đỉnh năm 2026, bội số đáy→đỉnh và mức giảm từ đỉnh đến 10/12
+  của HYPE, DRV, LIT, BP, PUMP, DIME, BTC (giá đóng cửa ngày; Hyperliquid và CoinGecko).
+- `data/buyback_yield_monthly.csv` (10/12): buyback yield năm hóa theo tháng (% vốn hóa lưu hành) của LIT, HYPE, ASTER.
+  Nguồn: DefiLlama holders revenue; ASTER ước tính từ phí nhân tỷ lệ công bố từng giai đoạn.
+- `data/xten_volume_profile.csv` (10/12): volume perp XTEN trên Hyperliquid theo khoảng giá $0.005, từ TGE 30/11 đến 10/12/2026.
 
 ## Chạy
 
